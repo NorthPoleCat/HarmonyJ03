@@ -1,0 +1,15 @@
+{
+    "character":"同じ漢字で表される言葉でも，漢語か和語かで意味が違うことがある。",
+    "translate":"即使是同样的汉字表示的词，有时也会因为属于汉语词还是和语词而意思不同。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"名[工具・方式・手段・材料・场所]で　动",
+        "grammarNum":"06-02"
+    },{
+        "grammarName":"动[简体]＋名/小句[动词简体]＋名",
+        "grammarNum":"25-01"
+    },{
+        "grammarName":"名　でも",
+        "grammarNum":"35-05"
+    }]
+}

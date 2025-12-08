@@ -1,0 +1,16 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#000000"
+    },
+    {
+      "name": "index_list_header_bg",
+      "value": "#424242"
+    },
+    {
+      "name": "J01_theme",
+      "value": "#66B3FF"
+    }
+  ]
+}

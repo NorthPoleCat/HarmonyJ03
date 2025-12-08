@@ -1,0 +1,12 @@
+{
+    "character":"日本語においても，発音，文法，語彙など，地域による言葉の違いがある。",
+    "translate":"日语也一样，在发音、文法、词汇等方面存在着地域差别。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"名＋において・における",
+        "grammarNum":"60-03"
+    },{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    }]
+}

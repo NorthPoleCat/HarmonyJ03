@@ -1,0 +1,15 @@
+{
+    "character":"李：よろしくお願いいたします。あと，1つ確認させていただきたいのですが。",
+    "translate":"李：拜托了。另外，还有一件事想向您确认一下。",
+    "Tips":["あと：【副词】再，更加。"],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->动词使役形[て形]＋いただきます",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

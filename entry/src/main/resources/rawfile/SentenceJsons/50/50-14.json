@@ -1,0 +1,18 @@
+{
+    "character":"中国ではあいさつをする時，握手をするのが普通ですが，日本人は，握手よりもお辞儀をするのが一般的です。",
+    "translate":"中国人见面问候时通常会握手，但是日本人一般不握手，而是鞠躬。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"小句[简体]＋時",
+        "grammarNum":"27-01"
+    },{
+        "grammarName":"小句[动词简体]＋の",
+        "grammarNum":"26-01"
+    },{
+        "grammarName":"句 が 句",
+        "grammarNum":"16-03"
+    },{
+        "grammarName":"名より　名の　ほうが　一类形/二类形　です",
+        "grammarNum":"12-02"
+    }]
+}

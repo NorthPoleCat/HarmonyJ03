@@ -1,0 +1,18 @@
+{
+    "character":"すべての日本人が名字を持つようになったのは，明治時代になってからです。",
+    "translate":"所有日本人都拥有自己的姓氏，是进入明治时期之后的事。",
+    "Tips":["すべて：【名词・副词】1.一切，全部，所有。2.总共，共计。3.全部，一切，统统，整个。"],
+    "involvedGrammar":[{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    },{
+        "grammarName":"なります・します",
+        "grammarNum":"18-01"
+    },{
+        "grammarName":"小句[动词简体]＋の",
+        "grammarNum":"26-01"
+    },{
+        "grammarName":"～から　～まで",
+        "grammarNum":"05-04"
+    }]
+}

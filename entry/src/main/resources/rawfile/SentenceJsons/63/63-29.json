@@ -1,0 +1,15 @@
+{
+    "character":"では，「キツネうどん」というのはどんな料理だろうか。",
+    "translate":"那么，'キツネうどん(狐狸乌冬面)'又是什么料理呢？",
+    "Tips":[{
+    	"grammarName":"どんな：询问性质的时候使用。相当于汉语中的‘什么样的’。",
+    	"grammarNum":"Tip:55-01"
+	},"～だろう：'～でしょう'的简体形"],
+    "involvedGrammar":[{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"小句[简体形]　でしょうか",
+        "grammarNum":"31-03"
+    }]
+}

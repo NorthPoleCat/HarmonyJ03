@@ -1,0 +1,21 @@
+{
+    "character":"佐藤：ええ。わたしにとっては，初めての海外旅行でしたが，紹興で飲んだ紹興酒の味は今でも覚えていますよ。",
+    "translate":"佐藤：对。对我来说那是第一次出国旅行，在绍兴喝的绍兴酒的味道我至今仍然记得呢。",
+    "Tips":["初めて：【副词】1.初次，第一次。2.才。"],
+    "involvedGrammar":[{
+        "grammarName":"～にとって，～",
+        "grammarNum":"51-01"
+    },{
+        "grammarName":"句 が 句",
+        "grammarNum":"16-03"
+    },{
+        "grammarName":"名[工具・方式・手段・材料・场所]で　动",
+        "grammarNum":"06-02"
+    },{
+        "grammarName":"动[简体]＋名/小句[动词简体]＋名",
+        "grammarNum":"25-01"
+    },{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    }]
+}

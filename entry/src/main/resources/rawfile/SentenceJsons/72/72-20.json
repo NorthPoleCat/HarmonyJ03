@@ -1,0 +1,24 @@
+{
+    "character":"CMを見せる側は，あの手この手を使って，何とか嫌がる視聴者がチャンネルを変えないように努力しなければならないわけだ。",
+    "translate":"这就是播出广告一方不得不绞尽脑汁，为了让讨厌广告的观众不改换频道而努力奋斗的原因。",
+    "Tips":[{
+    	"grammarName":"'あの手この手を使って'惯用表达，'采用各种各样的方法和手段'。",
+    	"grammarNum":"Tip:72-07"
+	},{
+    	"grammarName":"'何とか'是副词，表示事情不简单。恳请对方帮忙时，表示尽管知道对方不会轻易答应，但是强烈要求的意思。",
+    	"grammarNum":"Tip:67-05"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"〜（た）がる",
+        "grammarNum":"72-02"
+    },{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    },{
+        "grammarName":"[动ない形去掉ない] なければなりません",
+        "grammarNum":"19-03"
+    },{
+        "grammarName":"〜わけだ",
+        "grammarNum":"72-03"
+    }]
+}

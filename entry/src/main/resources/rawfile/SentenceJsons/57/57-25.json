@@ -1,0 +1,15 @@
+{
+    "character":"レストランに入ったら，イタリア語ばかりが聞こえてきて，ちょっと緊張する。",
+    "translate":"一进餐馆，听到的尽是意大利语，有点紧张。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    },{
+        "grammarName":"名 ばかり 动",
+        "grammarNum":"36-03"
+    },{
+        "grammarName":"动[て]　いきます・きます",
+        "grammarNum":"39-01"
+    }]
+}

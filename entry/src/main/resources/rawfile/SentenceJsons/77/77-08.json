@@ -1,0 +1,9 @@
+{
+    "character":"李：ありがとう。とってもおいしそう！",
+    "translate":"李：谢谢！看起来味道很不错！",
+    "Tips":["とっても：同'とても'，非常。"],
+    "involvedGrammar":[{
+        "grammarName":"～そうです",
+        "grammarNum":"32-03"
+    }]
+}

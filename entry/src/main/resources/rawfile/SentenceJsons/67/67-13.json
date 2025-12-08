@@ -1,0 +1,12 @@
+{
+    "character":"黒田：いいえ，わざわざ来ていただかなくて結構です。失礼します。",
+    "translate":"黑田：不，用不着劳您大驾。再见！",
+    "Tips":[{
+    	"grammarName":"'わざわざ'是副词，表示原本没有必要，但是仍然特意去办。",
+    	"grammarNum":"Tip:67-07"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

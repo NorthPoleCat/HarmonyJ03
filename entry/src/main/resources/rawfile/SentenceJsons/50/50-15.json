@@ -1,0 +1,12 @@
+{
+    "character":"お辞儀をする時は腰から上を前のほうに傾けます。",
+    "translate":"鞠躬时腰部以上向前倾。",
+    "Tips":["ほう：写作'方'，方向，趋势。"],
+    "involvedGrammar":[{
+        "grammarName":"小句[简体]＋時",
+        "grammarNum":"27-01"
+    },{
+        "grammarName":"～から　～まで",
+        "grammarNum":"05-04"
+    }]
+}

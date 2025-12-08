@@ -1,0 +1,21 @@
+{
+    "character":"気持ちがこもっているかどうかは，予想以上に相手に伝わってしまうものです。",
+    "translate":"问候是否发自内心，对方往往能分毫不差地感受到。",
+    "Tips":[{
+        "grammarName":"'动词[た・基本]+以上に'、'名词+以上に'含有比较之意，表示超出了作为基准事物的量。",
+        "grammarNum":"Tip:50-05"
+    },{
+        "grammarName":"小句【简体】+ものです：有表示感叹的用法。",
+        "grammarNum":"Tip:50-01"
+    }],
+    "involvedGrammar":[{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    },{
+        "grammarName":"[句原形]か　どうか",
+        "grammarNum":"23-02"
+    },{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    }]
+}

@@ -1,0 +1,15 @@
+{
+    "character":"残念なことに，近代化が進み，胡同の数が急激に減ってきてしまった。",
+    "translate":"遗憾的是，随着现代化的推进，胡同的数量急剧减少。",
+    "Tips":["口语中表示顺序发生的'～て，～'的形式，在书面语中一般用动词连用形"],
+    "involvedGrammar":[{
+        "grammarName":"～ことに",
+        "grammarNum":"65-04"
+    },{
+        "grammarName":"动[て]　いきます・きました",
+        "grammarNum":"45-01"
+    },{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    }]
+}

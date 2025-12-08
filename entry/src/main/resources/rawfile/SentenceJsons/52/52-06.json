@@ -1,0 +1,21 @@
+{
+    "character":"青木：お忙しいところ，すみません。実は，上海支社で進めている「金星」プロジェクトが，思ったより大変な仕事になりそうなんです。",
+    "translate":"青木：正忙的时候把您找来，不好意思。是这样，上海分公司正在推进的'金星'项目，似乎比预想的要困难。",
+    "Tips":[{
+        "grammarName":"ところ：除了场所，也表示'在那种情况下'。",
+        "grammarNum":"Tip:52-02"
+    },"思ったより：超出想象。"],
+    "involvedGrammar":[{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    },{
+        "grammarName":"句 が 句",
+        "grammarNum":"16-03"
+    },{
+        "grammarName":"なります・します",
+        "grammarNum":"18-01"
+    },{
+        "grammarName":"～そうです",
+        "grammarNum":"32-03"
+    }]
+}

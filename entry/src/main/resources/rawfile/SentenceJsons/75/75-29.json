@@ -1,0 +1,15 @@
+{
+    "character":"開花すれば，雨が心配だ，風が心配だと，気にするまいと思っても，気にせずにはいられない。",
+    "translate":"一旦花开了，就又担心下雨、担心刮风，纵然想不放在心上也做不到。",
+    "Tips":[{
+    	"grammarName":"'动【基本形】＋まい'表示否定的推测・表示否定的意志。",
+    	"grammarNum":"Tip:75-03"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"小句ば，小句",
+        "grammarNum":"37-02"
+    },{
+        "grammarName":"〜ずにはいられない・ないではいられない",
+        "grammarNum":"75-02"
+    }]
+}

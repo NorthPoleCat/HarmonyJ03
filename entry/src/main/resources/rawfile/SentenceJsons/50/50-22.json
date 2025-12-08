@@ -1,0 +1,12 @@
+{
+    "character":"また，話す内容にも気をつけなければなりません。",
+    "translate":"另外，谈话内容也是必须注意的。",
+    "Tips":["また：又，再，还。"],
+    "involvedGrammar":[{
+        "grammarName":"动[简体]＋名/小句[动词简体]＋名",
+        "grammarNum":"25-01"
+    },{
+        "grammarName":"[动ない形去掉ない] なければなりません",
+        "grammarNum":"19-03"
+    }]
+}

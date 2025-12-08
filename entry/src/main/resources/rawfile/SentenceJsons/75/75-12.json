@@ -1,0 +1,15 @@
+{
+    "character":"佐藤：今回の成功は，彼らの協力なしにはありえなかったと思います。",
+    "translate":"佐藤：这次的成功，没有他们的合作是不可能实现的。",
+    "Tips":[{
+    	"grammarName":"'～ら'前接表示人的名词或代词，表示复数。",
+    	"grammarNum":"Tip:64-04"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"名 ＋ なしに(は)・なしで(は)",
+        "grammarNum":"75-01"
+    },{
+        "grammarName":"动[连用形] ＋ 得(う)る・得(え)ない 【N2拓展】",
+        "grammarNum":"74-03"
+    }]
+}

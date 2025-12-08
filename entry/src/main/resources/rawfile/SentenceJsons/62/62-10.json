@@ -1,0 +1,18 @@
+{
+    "character":"王：はい，とてもやりがいを感じています。今回の日本取材も期間は短かったですが，とても多くのことを学んだような気がします。",
+    "translate":"王：哦，我觉得很值得做。这次在日本采访也是，尽管时间很短，但是我感觉学到了许多东西。",
+    "Tips":["とても：很，非常。",{
+    	"grammarName":"'やりがい'表示实施某种行为时感受到满足感或者有值得那样做的价值。",
+    	"grammarNum":"Tip:62-02"
+	},{
+    	"grammarName":"感じがします",
+    	"grammarNum":"Tip:49-02"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"句 が 句",
+        "grammarNum":"16-03"
+    },{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

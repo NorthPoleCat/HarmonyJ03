@@ -1,0 +1,13 @@
+{
+    "character":"そして，この輪で木にハンモックをつり下げ，自ら乗ってみた。",
+    "translate":"然后用这个环把一张吊床挂在树上，并亲自坐了上去。",
+    "Tips":["そして：表示并列关系的连词。",
+            {
+            "grammarName":"'自ら'表示自己本人。",
+            "grammarNum":"Tip:79-05"
+            }],
+    "involvedGrammar":[{
+        "grammarName":"动[て]　みます",
+        "grammarNum":"34-03"
+    }]
+}

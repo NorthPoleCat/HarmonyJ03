@@ -1,0 +1,18 @@
+{
+    "character":"油揚げの色がキツネのような色だからとか，油揚げがキツネの好物だから，という理由でこんな名前がつけられたという。",
+    "translate":"关于名称的由来，一种说法是油炸豆腐的颜色很像狐狸皮毛的颜色，另一种说法则称油炸豆腐是狐狸爱吃的东西。",
+    "Tips":[{
+    	"grammarName":"こんな：'このような'的比较随便的说法。",
+    	"grammarNum":"Tip:49-07"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    },{
+        "grammarName":"[名/小句]とか [名/小句]とか",
+        "grammarNum":"37-04"
+    },{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    }]
+}

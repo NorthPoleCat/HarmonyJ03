@@ -1,0 +1,15 @@
+{
+    "character":"キリスト教式で結婚式を挙げるからといって，キリスト教の信者であるとは限らない。",
+    "translate":"虽然举行基督教式婚礼，但也不一定就是基督徒。",
+    "Tips":[{
+    	"grammarName":"'小句[简体]+からといって〜ない'表示'作为理由不一定成立'。",
+    	"grammarNum":"Tip:64-02"
+	},{
+    	"grammarName":"'～である'：'〜だ'的书面形式，更加正式。",
+    	"grammarNum":"Tip:62-04"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"〜とは限らない",
+        "grammarNum":"64-01"
+    }]
+}

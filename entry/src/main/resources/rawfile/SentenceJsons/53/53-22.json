@@ -1,0 +1,15 @@
+{
+    "character":"だから「生物を食べる」という文を「せいぶつをたべる」と読むと，意味がよく分からなくなってしまう。",
+    "translate":"所以，如果把'生物を食べる'读成'せいぶつをたべる'，意思就难以理解了。",
+    "Tips":[{
+        "grammarName":"'〜と'有表示假定的意思。",
+        "grammarNum":"Tip:53-03"
+    }],
+    "involvedGrammar":[{
+        "grammarName":"名は　[名/小句]＋という＋名 です",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    }]
+}

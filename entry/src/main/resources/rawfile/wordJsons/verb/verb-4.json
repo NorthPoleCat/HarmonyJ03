@@ -1,0 +1,895 @@
+{
+    "0": {
+        "character": "押さえる",
+        "partOfSpeech": 4,
+        "isAutoVerb": 0,
+        "rome": "おさえる",
+        "translate": "1.压，摁，按。2.堵住，捂。3.抓住，捉住。4.抓住（要点），认识，理解。5.确保，掌握，控制。",
+        "deformation": []
+    },
+    
+    "1": {
+        "character": "数える",
+        "partOfSpeech": 4,
+        "isAutoVerb": 0,
+        "rome": "かぞえる",
+        "translate": "1.数数，算账。2.列举，枚举。3.算数。4.确认范围内的数量。",
+        "deformation": []
+    },
+    
+    "2": {
+        "character": "切れる",
+        "partOfSpeech": 4,
+        "isAutoVerb": 1,
+        "rome": "きれる",
+        "translate": "砍伤；中断；坍塌；用尽；偏斜；腿脚麻痹；到期；不足；洗好牌；脑子好使；锋利；表示在某个限度前完成；表示超越某一限度。",
+        "deformation": []
+    },
+    
+    "3": {
+        "character": "巻く",
+        "partOfSpeech": 3,
+        "isAutoVerb": 0,
+        "rome": "まく",
+        "translate": "1.卷，卷上。2.缠，缠绕，裹。3.围，包围。4.卷起，将连在其自身的网等圈在轴上。5.旋转。6.拧，上。7.（连歌、俳谐的）连吟。8.迂回，登山时从山腰处迂回而上。9.卷，形成漩涡状。",
+        "deformation": []
+    },
+    
+    "4": {
+        "character": "握る",
+        "partOfSpeech": 3,
+        "isAutoVerb": 0,
+        "rome": "にぎる",
+        "translate": "1.握；攥；抓。2.攥饭团。3.掌握；抓住。",
+        "deformation": []
+    },
+    
+    "5": {
+        "character": "応じる",
+        "partOfSpeech": 4,
+        "isAutoVerb": 1,
+        "rome": "おうじる",
+        "translate": "1.回答，答应。2.满足，适应，按照。",
+        "deformation": []
+    },
+    
+    "6": {
+        "character": "漬ける",
+        "partOfSpeech": 4,
+        "isAutoVerb": 0,
+        "rome": "つける",
+        "translate": "1.腌。2.泡。",
+        "deformation": []
+    },
+    
+    "7": {
+        "character":"凝らす",
+        "partOfSpeech":3,
+        "isAutoVerb":0,
+        "rome":"こらす",
+        "translate":"1.使凝固，使凝结。2.集中（五官感觉等）；集中（智慧等）。3.一心钻研。",
+        "deformation":[]
+    },
+    
+    "8": {
+        "character":"足りる",
+        "partOfSpeech":4,
+        "isAutoVerb":1,
+        "rome":"たりる",
+        "translate":"1.足够。2.可以，将就。3.值得。",
+        "deformation":[]
+    },
+    
+    "9": {
+        "character": "気付く",
+        "partOfSpeech": 3,
+        "isAutoVerb": 1,
+        "rome": "きづく",
+        "translate": "1.发觉，注意到。2.恢复意识，苏醒。",
+        "deformation": []
+    },
+    
+    "10": {
+        "character":"起こる",
+        "partOfSpeech":3,
+        "isAutoVerb":1,
+        "rome":"おこる",
+        "translate":"发生；由来；发作。",
+        "deformation":[]
+    },
+
+	"11": {
+        "character":"溶ける",
+        "partOfSpeech":4,
+        "isAutoVerb":1,
+        "rome":"とける",
+        "translate":"溶化，熔化。",
+        "deformation":[]
+   },
+
+	"12": {
+        "character":"保つ",
+        "partOfSpeech":3,
+        "isAutoVerb":0,
+        "rome":"たもつ",
+        "translate":"1.保持，维持。2.保，保住，支持。3.保持不变，保存住。",
+        "deformation":[]
+   },
+
+	"13": {
+        "character":"及ぼす",
+        "partOfSpeech":3,
+        "isAutoVerb":0,
+        "rome":"およぼす",
+        "translate":"使达到，影响到，波及。",
+        "deformation":[]
+   },
+
+	"14": {
+        "character":"増やす",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"ふやす",
+         "translate":"繁殖，增殖，增加。",
+         "deformation":[]
+   },
+
+	"15": {
+         "character":"講じる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"こうじる",
+         "translate":"1.同「講ずる」。2.讲授。3.朗诵（诗歌）。4.寻求，谋求，采取（手段、措施等）。",
+         "deformation":[]
+   },
+
+	"16": {
+         "character":"飾る",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"かざる",
+         "translate":"1.装饰。装点。2.粉饰。只装饰表面。3.排列（得整齐漂亮）。4.增光。润色。生色。",
+         "deformation":[]
+   },
+
+	"17": {
+         "character":"組む",
+         "partOfSpeech":3,
+         "isAutoVerb":2,
+         "rome":"くむ",
+         "translate":"1.合伙，联合，组织起来，组成组，配成对。2.互相揪打，扭成一团。3.交叉在一起，交叉起来。4.编，织。5.交叉搭成。",
+         "deformation":[]
+   },
+
+	"18": {
+         "character":"揉む",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"もむ",
+         "translate":"1.搓，揉。用双手夹住东西并使反复相互摩擦。2.捏，推拿，按摩。用指尖或手等抓住后反复用力按压。3.（许多人）互相推挤，乱成一团。许多人混在一起身体相互接触而互相挤住。4.争论，争辩。针对某一事情，相互提出意见，进行充分讨论。5.（经过）锤炼，磨练，锻炼。犹在体育运动、对抗性比赛中使用。6.猛烈地摇动，用力摆动。使神與剧烈晃动。7.心神不定，不安，不平静。使情绪产生动摇。",
+         "deformation":[]
+   },
+
+	"19": {
+         "character":"臨む",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"のぞむ",
+         "translate":"1.面临，面对，临。2.临近，面临，遇到某种机会、场面。3.亲临，莅临，出席；（隆重的集会等），也指参加。4.对待，处理。",
+         "deformation":[]
+   },
+
+	"20": {
+         "character":"当て嵌める",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"あてはめる",
+         "translate":"适用，应用。",
+         "deformation":[]
+   },
+
+	"21": {
+         "character":"導き出す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"みちびきだす",
+         "translate":"导出，引出，推导。",
+         "deformation":[]
+   },
+
+	"22": {
+         "character":"相次ぐ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"あいつぐ",
+         "translate":"相继发生，连续不断。",
+         "deformation":[]
+   },
+
+	"23": {
+         "character":"咲く",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"さく",
+         "translate":"花蕾开放，花开。",
+         "deformation":[]
+   },
+
+	"24": {
+         "character":"飛び交う",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"とびかう",
+         "translate":"飞来飞去，交错乱飞。",
+         "deformation":[]
+   },
+
+	"25": {
+         "character":"浴びる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"あびる",
+         "translate":"1.浇，淋，浴。2.照，晒，满身受到。3.受，蒙，遭。",
+         "deformation":[]
+   },
+
+	"26": {
+         "character":"崩れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"くずれる",
+         "translate":"1.崩溃，坍塌，倒塌。2.零乱，变形，走样。3.变天，天气变坏。4.换成零钱，破开。5.行市下跌，行市跌落。",
+         "deformation":[]
+   },
+
+	"27": {
+         "character":"潜る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"もぐる",
+         "translate":"1.潜水。2.躲入，藏入，钻进。3.潜入。",
+         "deformation":[]
+   },
+
+	"28": {
+         "character":"助ける",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"たすける",
+         "translate":"1.助，帮助，援助。2.救，救助，搭救，拯救，救命，饶命，饶恕。3.辅佐。4.救济，资助。",
+         "deformation":[]
+   },
+
+	"29": {
+         "character":"生む",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"うむ",
+         "translate":"分娩，母体把胎儿或卵产出体外；新生，产出，产生；屈服。",
+         "deformation":[]
+   },
+
+	"30": {
+         "character":"捧げる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"ささげる",
+         "translate":"1.献出，贡献。2.献，供，供奉。3.双手擎举，捧举。",
+         "deformation":[]
+   },
+
+	"31": {
+         "character":"起こす",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"おこす",
+         "translate":"立起，扶起；唤醒；闹事，掀起；引起；翻土；剥下；把扑克牌等的背面翻成正面；（把速记或磁带录音）改成文字。",
+         "deformation":[]
+   },
+
+	"32": {
+         "character":"滅ぼす",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"ほろぼす",
+         "translate":"使灭亡；毁灭。",
+         "deformation":[]
+   },
+
+	"33": {
+         "character":"即す",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"そくす",
+         "translate":"即，就，适应，结合，切合。",
+         "deformation":[]
+   },
+
+	"34": {
+         "character":"伸びる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"のびる",
+         "translate":"1.伸长，变长，长长。2.舒展。3.扩大，增加，发展。4.倒下，不能动弹。5.失去弹性。乏，糟。",
+         "deformation":[]
+   },
+
+	"35": {
+         "character":"上げる",
+         "partOfSpeech":4,
+         "isAutoVerb":2,
+         "rome":"あげる",
+         "translate":"【自动词】1.潮水上涨。【他动词】1.举起，使升高。2.抬起，扬起。3.提高，改善，进步。4.得到，产生效果。5.使上学，提升级别。6.做完，建成。7.对付过去，够用。8.呕吐。9.给神明上供。",
+         "deformation":[]
+   },
+
+	"36": {
+         "character":"行ける",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"いける",
+         "translate":"1.能行。能办。能干得好。2.相当好。很好。相当不错。相当不赖。3.会喝酒。海量。",
+         "deformation":[]
+   },
+
+	"37": {
+         "character":"飛び散る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"とびちる",
+         "translate":"飞散；飘落，四处乱飞；（突然）四散，跑散。",
+         "deformation":[]
+   },
+
+	"38": {
+         "character":"詰まる",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"つまる",
+         "translate":"困窘；缩短；塞满；堵塞。",
+         "deformation":[]
+   },
+
+	"39": {
+         "character":"博す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"はくす",
+         "translate":"博得，获得，赢得。",
+         "deformation":[]
+   },
+
+	"40": {
+         "character":"炒める",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"いためる",
+         "translate":"炒，煎，爆。",
+         "deformation":[]
+   },
+
+	"41": {
+         "character":"通す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"とおす",
+         "translate":"1.穿出，透过。2.引入房内。3.让……通过。4.导热，使火或热到达物体里层。5.透过，让声或光通过。6.贯彻，强行推行意志或主张。遇事不作改变 地做到底。7.保持，自始至终维持相同状态。8.通过（考试、审查等），使考试合格。9.【接续词】（接动词连用形后）做完，继续到最后。",
+         "deformation":[]
+   },
+
+	"42": {
+         "character":"見慣れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"みなれる",
+         "translate":"看惯，看熟；司空见惯、常见。",
+         "deformation":[]
+   },
+
+	"43": {
+         "character":"切り離す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"きりはなす",
+         "translate":"切开，分开。",
+         "deformation":[]
+   },
+
+	"44": {
+         "character":"倒れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"たおれる",
+         "translate":"1.倒下，跌倒。2.覆灭，垮台，被推翻。3.破产，倒闭。4.病倒，死。",
+         "deformation":[]
+   },
+
+	"45": {
+         "character":"折れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"おれる",
+         "translate":"1.折，折叠。2.折断。3.拐弯，道路转弯。4.屈服，让步。5.操劳，操心。",
+         "deformation":[]
+   },
+
+	"46": {
+         "character":"押し寄せる",
+         "partOfSpeech":4,
+         "isAutoVerb":2,
+         "rome":"おしよせる",
+         "translate":"1.涌来，涌过来，涌上来，蜂拥而至，麇集而来。2.推到一旁，挪到一边。",
+         "deformation":[]
+   },
+
+	"47": {
+         "character":"齎す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"もたらす",
+         "translate":"带来；招致；造成。",
+         "deformation":[]
+   },
+
+	"48": {
+         "character":"潜り込む",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"もぐりこむ",
+         "translate":"潜入，钻入",
+         "deformation":[]
+   },
+
+	"49": {
+         "character":"押し合う",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"おしあう",
+         "translate":"推挤，冲撞。",
+         "deformation":[]
+   },
+
+	"50": {
+         "character":"溜まる",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"たまる",
+         "translate":"1.积攒，积存；积压，停滞。2.（金钱、财产）攒，积存。",
+         "deformation":[]
+   },
+
+	"51": {
+         "character":"耐える",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"たえる",
+         "translate":"1.堪，耐，抗，经受，承受。2.值得。3.胜任，担当，堪。",
+         "deformation":[]
+   },
+
+	"52": {
+         "character":"割れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"われる",
+         "translate":"破碎；分裂；裂开；暴露；（用除法）除尽，整除。",
+         "deformation":[]
+   },
+
+	"53": {
+         "character":"ずれる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "translate":"偏离；错离。",
+         "deformation":[]
+   },
+
+	"54": {
+         "character":"歪む",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"ゆがむ",
+         "translate":"1.歪，歪扭。2.心术不正，乖僻。",
+         "deformation":[]
+   },
+
+	"55": {
+         "character":"生じる",
+         "partOfSpeech":4,
+         "isAutoVerb":2,
+         "rome":"しょうじる",
+         "translate":"【自动词】生，长，发，长大，生长。【他动词】产生，生出，造成。",
+         "deformation":[]
+   },
+
+	"56": {
+         "character":"戻す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"もどす",
+         "translate":"归还；泡发；呕吐。",
+         "deformation":[]
+   },
+
+	"57": {
+         "character":"慰める",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"なぐさめる",
+         "translate":"1.轻松，使愉快。2.安慰。",
+         "deformation":[]
+	},
+
+	"58": {
+         "character":"発つ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"たつ",
+         "translate":"出发，动身，启程，离开。",
+         "deformation":[]
+   },
+
+	"59": {
+         "character":"断つ",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"たつ",
+         "translate":"1.切，断。2.断绝，遮断；消灭。3.戒，忌。",
+         "deformation":[]
+   },
+
+	"60": {
+         "character":"奢る",
+         "partOfSpeech":3,
+         "isAutoVerb":2,
+         "rome":"おごる",
+         "translate":"1.奢，奢侈，奢华，铺张浪费，过于讲究。2.请客，做东。",
+         "deformation":[]
+   },
+
+	"61": {
+         "character":"苦しむ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"くるしむ",
+         "translate":"1.感到痛苦，感到难受。2.受折磨，呻吟。3.烦恼，伤脑筋。",
+         "deformation":[]
+   },
+
+	"62": {
+         "character":"上る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"のぼる",
+         "translate":"1.上，登；攀登。2.进京。3.达到，高达；上升。4.逆流而上，上溯。5.兴奋，气的发蒙。6.端上，摆上。",
+         "deformation":[]
+   },
+
+	"63": {
+         "character":"支える",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"ささえる",
+         "translate":"1.支，支撑。2.支持，维持。3.阻止，防止。",
+         "deformation":[]
+   },
+
+	"64": {
+         "character":"束ねる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"たばねる",
+         "translate":"1.包，捆；扎，束。2.管理，整饬，整顿；统领，统率，召集。",
+         "deformation":[]
+   },
+
+	"65": {
+         "character":"つり下げる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"つりさげる",
+         "translate":"挂，悬挂",
+         "deformation":[]
+   },
+
+	"66": {
+         "character":"揺らす",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"ゆらす",
+         "translate":"摇晃，晃动。",
+         "deformation":[]
+   },
+
+	"67": {
+         "character":"落ち着く",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"おちつく",
+         "translate":"1.平静下来；稳定；平息。2.长期居住；定居。3.有头绪；有眉目；有着落。4.谐调；调和；匀称。5.沉着；稳重；平心静气；安详。6.稳坐；坐得稳；稳当。7.素净；朴素；不花哨；不刺眼。",
+         "deformation":[]
+   },
+
+	"68": {
+         "character":"励ます",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"はげます",
+         "translate":"鼓励，激励，勉励；厉声，提高嗓门。",
+         "deformation":[]
+   },
+
+	"69": {
+         "character":"頼る",
+         "partOfSpeech":3,
+         "isAutoVerb":2,
+         "rome":"たよる",
+         "translate":"借助；依靠（门路、人情等）。",
+         "deformation":[]
+   },
+
+	"70": {
+         "character":"恐れる",
+         "partOfSpeech":4,
+         "isAutoVerb":2,
+         "rome":"おそれる",
+         "translate":"1.怕，害怕，恐惧，畏惧。2.惟恐，担心。",
+         "deformation":[]
+   },
+
+	"71": {
+         "character":"募る",
+         "partOfSpeech":3,
+         "isAutoVerb":2,
+         "rome":"つのる",
+         "translate":"【自动词】激化；越来越严重。【他动词】招；招募；募集。",
+         "deformation":[]
+   },
+
+	"72": {
+         "character":"深める",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"ふかめる",
+         "translate":"加深，加强。",
+         "deformation":[]
+   },
+
+	"73": {
+         "character":"試みる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"こころみる",
+         "translate":"试验一下。",
+         "deformation":[]
+   },
+
+	"74": {
+         "character":"差し伸べる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"さしのべる",
+         "translate":"伸出。",
+         "deformation":[]
+   },
+
+	"75": {
+         "character":"救う",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"すくう",
+         "translate":"1.救，拯救，搭救，救援。2.救济，赈济。3.挽救。",
+         "deformation":[]
+   },
+
+	"76": {
+         "character":"飛ぶ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"とぶ",
+         "translate":"飞，飞翔，飞行，吹起，刮跑，飘飞，飘落，飞散，溅，迸；赶快跑，快跑，飞跑；越过，跳过，[离题]很远，远离；跑到很远的地方，逃往远方；传播，传开；断，化为乌有，尽。",
+         "deformation":[]
+   },
+
+	"77": {
+         "character":"断る",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"ことわる",
+         "translate":"不应允，拒绝；事先打招呼，预告。",
+         "deformation":[]
+	},
+
+	"78": {
+         
+	},
+
+	"79": {
+         "character":"映る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"うつる",
+         "translate":"1.反射。2.相称。3.看，觉得。",
+         "deformation":[]
+	},
+
+	"80": {
+         "character":"積む",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"つむ",
+         "translate":"堆积，积垒；装载；积累，积攒；（为某一特定目的而）提供（金钱）。",
+         "deformation":[]
+	},
+
+	"81": {
+         "character":"栄える",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"さかえる",
+         "translate":"（得到金钱或权力后）势力变强；繁荣昌盛。",
+         "deformation":[]
+	},
+
+	"82": {
+         "character":"載る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"のる",
+         "translate":"1.参与，加入伙伴，受邀参加。2.趁势，随大流。3.合着拍子、调子。4.站上，踩上。5.载，装，可放置上，亦指交通工具可容纳。6.登载，记载。7.放（着）。",
+         "deformation":[]
+	},
+
+	"83": {
+         "character":"立ち寄る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"たちよる",
+         "translate":"靠近，走近；顺便到，顺路到，中途落脚。",
+         "deformation":[]
+	},
+
+	"84": {
+         "character":"沿う",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"そう",
+         "translate":"沿，顺；按照。",
+         "deformation":[]
+	},
+
+	"85": {
+         "character":"巡る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"めぐる",
+         "translate":"旋转一周；绕行；巡游；循环，再次回到原处；围，环绕；围绕。",
+         "deformation":[]
+	},
+
+	"86": {
+         "character":"施す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"ほどこす",
+         "translate":"1.施舍，周济。2.施，施行，为大众做事。3.施加，（为期待某种效果而）加上。4.遍布，遍及。",
+         "deformation":[]
+	},
+
+	"87": {
+         "character":"渡る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"わたる",
+         "translate":"1.渡过，过；去（远处）。2.度日，生活，生存。3.转让（钱物、权利、地位等），转手。4.到达（各个角落），普及。5.〈接动词连用形后〉表示做得完全、全面之意。",
+         "deformation":[]
+	},
+
+   "88": {
+         "character":"見張る",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"みはる",
+         "translate":"1.睁大眼睛直看，瞠目而视。2.看守，监视，戒备，警戒。",
+         "deformation":[]
+   },
+
+   "89": {
+         "character":"見飽きる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"みあきる",
+         "translate":"看够，看厌。",
+         "deformation":[]
+   },
+
+   "90": {
+         "character":"眺める",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"ながめる",
+         "translate":"凝视，注视，目不转睛地看；眺望（远方）；旁观，呆视，心不在焉地看；注视，观察。",
+         "deformation":[]
+   },
+
+   "91": {
+         "character":"外す",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"はずす",
+         "translate":"1.打开，解开，取下，摘下。2.没抓住（目标），错过。3.避开，躲开。4.退（席），离（席）。5.（从原定计划或预定事项中）去掉。",
+         "deformation":[]
+   },
+
+   "92": {
+         "character":"嫌がる",
+         "partOfSpeech":3,
+         "isAutoVerb":0,
+         "rome":"いやがる",
+         "translate":"嫌，讨厌；不愿意，逃避。",
+         "deformation":[]
+   },
+
+   "93": {
+         "character":"親しむ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"したしむ",
+         "translate":"1.亲近，亲密，接近。2.爱好，喜好。3.接近，不离。持续不断地，职业般地做某事。",
+         "deformation":[]
+   },
+
+   "94": {
+         "character":"作り上げる",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"つくりあげる",
+         "translate":"1.造成，做完。2.伪造，虚构，炮制。",
+         "deformation":[]
+   },
+
+   "95": {
+         "character":"優れる",
+         "partOfSpeech":4,
+         "isAutoVerb":1,
+         "rome":"すぐれる",
+         "translate":"1.好，佳，爽朗，舒畅。2.出色，优越，优秀，卓越，杰出，精湛，好，强。",
+         "deformation":[]
+   },
+
+   "96": {
+         "character":"訴える",
+         "partOfSpeech":4,
+         "isAutoVerb":0,
+         "rome":"うったえる",
+         "translate":"1.起诉，向法院提出申请，请求判决是非。2.申诉，向他人诉说不平或痛苦。3.依靠，求助。4.诉之于（感觉或心灵）。",
+         "deformation":[]
+   },
+
+   "97": {
+         "character":"足る",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"たる",
+         "translate":"1.足。够。充分。2.值得，足以。有与之相称的资格或价值。3.满足，心满意足。",
+         "deformation":[]
+   },
+
+   "98": {
+         "character":"勝つ",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"かつ",
+         "translate":"胜，赢；胜过；克制；超过。",
+         "deformation":[]
+   },
+
+   "99": {
+         "character":"超す",
+         "partOfSpeech":3,
+         "isAutoVerb":1,
+         "rome":"こす",
+         "translate":"1.超过，高出某一基准或数值之上。2.胜过，超越，强过他人。3.穿过，越过，度过，通过障碍物或边界线到对面去。4.越过，经过某一时刻或时期。5.抢先，占先，在别人之前做某一动作。6.迁居，搬家。7.（以「おこし」的形式表示）「行く」「来る」的敬语。",
+         "deformation":[]
+   }
+}

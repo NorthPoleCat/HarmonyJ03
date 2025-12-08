@@ -1,0 +1,15 @@
+{
+    "character":"宇宙食は宇宙開発の発展に伴ってこれからも進化し続けていくことだろう。",
+    "translate":"随着宇宙开发的深入，太空食品今后还将不断发展下去。",
+    "Tips":["～だろう：'～でしょう'的简体形"],
+    "involvedGrammar":[{
+        "grammarName":"〜に伴って・に伴い・に伴う",
+        "grammarNum":"67-04"
+    },{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    },{
+        "grammarName":"动[て]　いきます・きました",
+        "grammarNum":"45-01"
+    }]
+}

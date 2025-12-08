@@ -1,0 +1,15 @@
+{
+    "character":"山田：いいえ。今回のプロジェクトが忙しくて，どうしても中国を離れられないそうです。",
+    "translate":"山田：不会的。听说这次项目很忙，她无法离开中国。",
+    "Tips":[{
+    	"grammarName":"'どうしても〜ない'表示尽管采用了各种各样的方法还是不能做成某事。",
+    	"grammarNum":"Tip:61-02"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"[小句て]も，小句",
+        "grammarNum":"35-02"
+    },{
+        "grammarName":"～そうです",
+        "grammarNum":"32-03"
+    }]
+}

@@ -1,0 +1,18 @@
+{
+    "character":"店員：ありがとうございます。今ご用意いたしますので，少々お待ちください。",
+    "translate":"店员：谢谢！马上为您准备，请稍等。",
+    "Tips":["少々：少许，一点，一些，稍微，稍稍，些微。"],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"小句＋ので",
+        "grammarNum":"30-02"
+    },{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    }]
+}

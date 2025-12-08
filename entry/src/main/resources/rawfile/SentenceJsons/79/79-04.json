@@ -1,0 +1,21 @@
+{
+    "character":"佐藤：いや。中国を担当するという条件なら引き受けるけど，そうじゃなければ別の人を選んでほしいって返事をしたよ。",
+    "translate":"佐藤：没有。我说，如果条件是负责中国地区我就接受，如果不是的话希望另选别的人。",
+    "Tips":[{
+            "grammarName":"って：1.表示传闻。2.是'〜と','〜とは','〜という人は'等在会话中的缩略形式。",
+            "grammarNum":"Tip:53-04"
+            }],
+    "involvedGrammar":[{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"小句[简体]なら，小句",
+        "grammarNum":"37-03"
+    },{
+        "grammarName":"句けど　句",
+        "grammarNum":"22-02"
+    },{
+        "grammarName":"动[て]　欲しいです",
+        "grammarNum":"17-01"
+    }]
+}

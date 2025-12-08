@@ -1,0 +1,12 @@
+{
+    "character":"榎本：あの，すみません，ちょっとお電話が遠いようなんですが…。",
+    "translate":"榎本：嗯，对不起，电话有些听不清楚。",
+    "Tips":[{
+    	"grammarName":"'電話が遠い'指好像对方在远处说话一样听不清楚。",
+    	"grammarNum":"Tip:70-01"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

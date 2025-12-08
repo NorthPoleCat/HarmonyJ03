@@ -1,0 +1,15 @@
+{
+    "character":"手荷物係：申し訳ございません。ただ今お調べしております。もう少しお待ちいただけませんか。",
+    "translate":"行李员：非常抱歉！现在正在查找。请您在等一会儿好吗？",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->动[て]いただけますか",
+        "grammarNum":"48-01"
+    }]
+}

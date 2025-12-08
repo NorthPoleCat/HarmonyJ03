@@ -1,0 +1,15 @@
+{
+    "character":"仕事で初対面の人に会った時は，名刺を出します。",
+    "translate":"在工作中与人初次见面时要递名片。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"名[工具・方式・手段・材料・场所]で　动",
+        "grammarNum":"06-02"
+    },{
+        "grammarName":"名[人]に　会います",
+        "grammarNum":"08-03"
+    },{
+        "grammarName":"小句[简体]＋時",
+        "grammarNum":"27-01"
+    }]
+}

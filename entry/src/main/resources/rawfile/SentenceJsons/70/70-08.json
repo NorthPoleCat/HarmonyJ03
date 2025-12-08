@@ -1,0 +1,12 @@
+{
+    "character":"李：そうですか。では，伝言をお願いしたいんですが，よろしいですか。",
+    "translate":"李：是吗？那，我想麻烦您帮忙转个口信，可以吗？",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

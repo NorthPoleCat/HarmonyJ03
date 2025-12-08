@@ -1,0 +1,15 @@
+{
+    "character":"できるだけ早くご説明に伺いたいと思います。",
+    "translate":"希望能尽快去贵处说明。",
+    "Tips":["できるだけ：尽量"],
+    "involvedGrammar":[{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    },{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/xunliu/Downloads/Release_Cert.cer",
+          "keyAlias": "developer_liuxun_japanese",
+          "keyPassword": "000000189E2DCB237E33851CE0478753BCB3F31B44294BEBF5FDBCC28A53009B21C56B88DEAB2945",
+          "profile": "/Users/xunliu/Downloads/Japanese02ProfileRelease.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/xunliu/KeyStore.p12",
+          "storePassword": "0000001890DDAC3E573D3EDE6DDB886D905E8EA4221AA33649C383A13C7A9F58EF7B7AE41D233D45"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}

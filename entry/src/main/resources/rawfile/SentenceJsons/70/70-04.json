@@ -1,0 +1,12 @@
+{
+    "character":"李：JC企画の李秀麗と申します。佐藤様か大山様はいらっしゃいますか。",
+    "translate":"李：我是JC策划公司的李秀丽。佐藤先生或者大山先生在吗？",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"尊他语->特殊尊他语",
+        "grammarNum":"47-01"
+    }]
+}

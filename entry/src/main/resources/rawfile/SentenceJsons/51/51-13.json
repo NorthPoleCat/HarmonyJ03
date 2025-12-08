@@ -1,0 +1,15 @@
+{
+    "character":"それまで名字を持っていたのは武士や貴族だけでした。",
+    "translate":"在那之前，只有武士和贵族才有姓氏。",
+    "Tips":["だけ：1.只，仅，表示程度和范围。2.只，仅，表示限于某种范围。3.越……越……。"],
+    "involvedGrammar":[{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    },{
+        "grammarName":"小句[动词简体]＋の",
+        "grammarNum":"26-01"
+    },{
+        "grammarName":"名 や 名",
+        "grammarNum":"11-03"
+    }]
+}

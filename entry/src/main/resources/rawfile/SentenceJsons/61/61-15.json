@@ -1,0 +1,15 @@
+{
+    "character":"世界の人口は増加する一方だが，日本の人口は減り始めている。",
+    "translate":"世界人口不断增长，而日本人口却开始减少。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"一方",
+        "grammarNum":"51-04"
+    },{
+        "grammarName":"句 が 句",
+        "grammarNum":"16-03"
+    },{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    }]
+}

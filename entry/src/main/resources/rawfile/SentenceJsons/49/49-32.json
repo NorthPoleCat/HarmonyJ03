@@ -1,0 +1,15 @@
+{
+    "character":"東京駅は「上り」の最終の駅になっているからです。",
+    "translate":"因为东京站是'上行'的终点站。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"なります・します",
+        "grammarNum":"18-01"
+    },{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    },{
+        "grammarName":"から・だから",
+        "grammarNum":"11-04"
+    }]
+}

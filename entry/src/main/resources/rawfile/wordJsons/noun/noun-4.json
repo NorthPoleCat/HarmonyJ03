@@ -1,0 +1,648 @@
+{
+    "0":{
+    	"character":"ガイド",
+        "partOfSpeech":0,
+        "translate":"【英】guide；向导，导游。"
+    },
+
+    "1":{
+        "character":"見学",
+        "partOfSpeech":0,
+        "rome":"けんがく",
+        "translate":"参观学习。" 
+	},
+
+	"2":{
+         "character":"レストラン",
+         "partOfSpeech":0,
+         "translate":"restaurant ;餐厅，西餐馆。"
+	},
+
+	"3":{
+         "character":"グループ",
+         "partOfSpeech":0,
+         "translate":"【英】group ;根据共通点组成的集团；共同行动的集合，伙伴，企业组织的通称。"
+	},
+
+	"4":{
+         "character":"隅",
+         "partOfSpeech":0,
+         "rome":"すみ",
+         "translate":"角落，旮旯。"
+	},
+
+	"5":{
+         "character":"ファッション",
+         "partOfSpeech":0,
+         "translate":"【英】fashion;流行，时兴。"
+	},
+
+	"6":{
+         "character":"銭湯",
+         "partOfSpeech":0,
+         "rome":"せんとう",
+         "translate":"澡堂，浴池。"
+	},
+
+	"7":{
+         "character":"リラックス",
+         "partOfSpeech":0,
+         "translate":"【英】relax ；放松，松弛，轻松，缓和。"
+	},
+
+	"8":{
+         "character":"プラン",
+         "partOfSpeech":0,
+         "translate":"【英】plan；1.计划，方案。2.设计图，平面图。"
+	},
+
+	"9":{
+         "character":"頃",
+         "partOfSpeech":0,
+         "rome":"ころ",
+         "translate":"时候，时期。" 
+	},
+
+   "10":{
+         "character":"マッサージ",
+         "partOfSpeech":0,
+         "translate":"【英】massage;按摩，推拿。" 
+   },
+
+	"11":{
+         "character":"エステ",
+         "partOfSpeech":0,
+         "translate":"【英】aesthetic ;全身美容，美体养生理疗。美容院。"
+	},
+
+	"12":{
+         "character":"ポスター",
+         "partOfSpeech":0,
+         "translate":"【英】poster ;招贴；广告画，宣传画；海报。"
+	},
+
+	"13":{
+         "character":"トップ",
+         "partOfSpeech":0,
+         "translate":"【英】top；1.最高层，最高级，领导阶层。2.最前头，首位。"
+	},
+
+	"14":{
+         "character":"スター",
+         "partOfSpeech":0,
+         "translate":"【英】star ;星，星状物；明星，名演员，主角。"
+	},
+
+	"15":{
+         "character":"アクション",
+         "partOfSpeech":0,
+         "translate":"【英】action；1.动作，活动。2.武打戏，武打、格斗、追踪等的演技和场面。"
+	},
+
+	"16":{
+         "character":"ドラマ",
+         "partOfSpeech":0,
+         "translate":"【英】drama；戏，戏剧；剧本；戏曲，戏剧文学。"
+	},
+
+	"17":{
+         "character":"口コミ",
+         "partOfSpeech":0,
+         "rome":"くちコミ",
+         "translate":"口碑。街谈巷议。也包括网络评论等。大宅壮一自创的词语。一般用于世俗性的话题，不用于政治话题。"
+	},
+
+	"18":{
+         "character":"アニメ",
+         "partOfSpeech":0,
+         "translate":"【英】animation；（简称）动漫，动画片。"
+	},
+
+	"19":{
+         "character":"デジタル",
+         "partOfSpeech":0,
+         "translate":"【英】digital；数字（的），计数（的）。用离散的数字，文字等的信号来表示物质，系统等的状态。"
+	},
+
+	"20":{
+         "character":"番組",
+         "partOfSpeech":0,
+         "rome":"ばんぐみ",
+         "translate":"（广播，演剧，比赛等的）节目。"
+	},
+
+	"21":{
+         "character":"スクリーン",
+         "partOfSpeech":0,
+         "translate":"【英】screen；屏风；银幕，电影界；玻璃板，网线板；〈写〉滤色片，滤光镜；荧光屏，银幕，电影，钢网。"
+   },
+
+	"22":{
+         "character":"神隠し",
+         "partOfSpeech":0,
+         "rome":"かみかくし",
+         "translate":"突然失踪，下落不明。"
+	},
+
+	"23":{
+         "character":"アクセント",
+         "partOfSpeech":0,
+         "translate":"【英】accent；重音。；语调，口音。；重点，强调之点；突出；突出点，着重点。"
+	},
+
+	"24":{
+         "character":"塵・芥",
+         "partOfSpeech":0,
+         "rome":"ごみ",
+         "translate":"垃圾，废物，尘埃。"
+	},
+
+	"25":{
+         "character":"スピーチ",
+         "partOfSpeech":0,
+         "translate":"【英】speech；讲话，演说，致词。"
+	},
+
+	"26":{
+         "character":"思い出",
+         "partOfSpeech":0,
+         "rome":"おもいで",
+         "translate":"1.回忆，回想。2.纪念，成为想起过去的载体事项。"
+   },
+
+	"27":{
+         "character":"遣り甲斐",
+         "partOfSpeech":0,
+         "rome":"やりがい",
+         "translate":"有价值；值得。"
+   },
+
+	"28":{
+         "character":"面接",
+         "partOfSpeech":0,
+         "rome":"めんせつ",
+         "translate":"接见，面试。"
+	},
+
+	"29":{
+         "character":"ガイドブック",
+         "partOfSpeech":0,
+         "translate":"【英】guidebook；1.指南；入门；旅行指南。2.指导书；参考手册。"
+	},
+
+	"30":{
+         "character":"リクルートスーツ",
+         "partOfSpeech":0,
+         "translate":"【英】recruitsuit ;求职服装、求职套装、面试套装、面试服装。"
+	},
+
+	"31":{
+         "character":"おすすめ",
+         "partOfSpeech":0,
+         "translate":"推荐品"
+	},
+
+	"32":{
+         "character":"カクテル",
+         "partOfSpeech":0,
+         "translate":"【英】cocktail；1.鸡尾酒，混合酒，用几种洋酒加香料、果汁等混合起来的饮料。2.（装在鸡尾酒杯里的）开胃混合凉拌冷菜。3.混合物。"
+	},
+
+	"33":{
+         "character":"タコ",
+         "partOfSpeech":0,
+         "translate":"章鱼"
+	},
+
+	"34":{
+         "character":"盛り合わせ",
+         "partOfSpeech":0,
+         "rome":"もりあわせ",
+         "translate":"什锦拼盘"
+	},
+
+	"35":{
+         "character":"刺し身",
+         "partOfSpeech":0,
+         "rome":"さしみ",
+         "translate":"生鱼片"
+	},
+
+	"36":{
+         "character":"サラダ",
+         "partOfSpeech":0,
+         "translate":"【英】salad ;色拉，凉拌菜。"
+	},
+
+	"37":{
+         "character":"大根",
+         "partOfSpeech":0,
+         "rome":"だいこん",
+         "translate":"1.萝卜。2.蹩脚演员。"
+	},
+
+	"38":{
+         "character":"おしぼり",
+         "partOfSpeech":0,
+         "translate":"热毛巾；（拧干的）湿毛巾。"
+	},
+
+	"39":{
+         "character":"注文",
+         "partOfSpeech":0,
+         "rome":"ちゅうもん",
+         "translate":"1.订货，定货，订〔定〕购，订〔定〕做。2.要求，愿望，向对方表示自己的希望或条件。"
+	},
+
+	"40":{
+         "character":"メニュー",
+         "partOfSpeech":0,
+         "translate":"【英】menu ；菜单，菜谱。"
+	},
+
+	"41":{
+         "character":"キツネ",
+         "partOfSpeech":0,
+         "translate":"狐狸" 
+	},
+
+	"42":{
+         "character":"豚肉",
+         "partOfSpeech":0,
+         "rome":"ぶたにく",
+         "translate":"猪肉"
+	},
+
+	"43":{
+         "character":"油揚げ",
+         "partOfSpeech":0,
+         "rome":"あぶらあげ",
+         "translate":"油炸豆腐。油炸食品。"
+	},
+
+	"44":{
+         "character":"スタイル",
+         "partOfSpeech":0,
+         "translate":"【英】 style ;风格，风采，姿势，姿态；样式，型，式"
+	},
+
+	"45":{
+         "character":"キリスト",
+         "partOfSpeech":0,
+         "translate":"【葡】Cristo ;基督，耶稣。"
+	},
+
+	"46":{
+         "character":"挙式",
+         "partOfSpeech":0,
+         "rome":"きょしき",
+         "translate":"仪式。" 
+	},
+
+	"47":{
+         "character":"好み",
+         "partOfSpeech":0,
+         "rome":"このみ",
+         "translate":"1.爱好，喜欢，嗜好。2.要求，希望。3.流行，时尚。"
+	},
+
+	"48":{
+         "character":"ウエディングドレス",
+         "partOfSpeech":0,
+         "translate":"【英】wedding dress ;婚纱。"
+	},
+
+	"49":{
+         "character":"グラフ",
+         "partOfSpeech":0,
+         "translate":"【英】 graph；1.图表，图解，座标图。2.画报，照片。"
+	},
+
+	"50":{
+         "character":"アンケート",
+         "partOfSpeech":0,
+         "translate":"通讯调查；征询意见。"
+	},
+
+	"51":{
+         "character":"ターゲット",
+         "partOfSpeech":0,
+         "translate":"1.【英】target ；目标，靶子，指标。2.【英】target ；对电极，对阴极。"   
+	},
+
+	"52":{
+         "character":"お世辞",
+         "partOfSpeech":0,
+         "rome":"おせじ",
+         "translate":"恭维，奉承，献殷勤；应酬话。"
+	},
+
+	"53":{
+         "character":"バー",
+         "partOfSpeech":0,
+         "translate":"1.横杠。横木。2.【英】bar ;酒吧。"
+	},
+
+	"54":{
+         "character":"キャンペーン",
+         "partOfSpeech":0,
+         "translate":"【英】campaign；宣传运动，宣传活动，对群众展开的有目的有组织的各种运动、活动。"
+	},
+
+	"55":{
+         "character":"アイデア",
+         "partOfSpeech":0,
+         "translate":"【英】idea ;主意，点子。"
+	},
+
+	"56":{
+         "character":"ラベル",
+         "partOfSpeech":0,
+         "translate":"【英】label; 标签，签条。"
+	},
+
+	"57":{
+         "character":"家族連れ",
+         "partOfSpeech":0,
+         "rome":"かぞくづれ",
+         "translate":"带着家人，带着家属。"
+	},
+
+	"58":{
+         "character":"カップル",
+         "partOfSpeech":0,
+         "translate":"1.【英】couple；成双成对的东西。2.【英】couple；一对男女，情侣。"
+	},
+
+	"59":{
+         "character":"憩い",
+         "partOfSpeech":0,
+         "rome":"いこい",
+         "translate":"休息。"
+	},
+
+	"60":{
+         "character":"周囲",
+         "partOfSpeech":0,
+         "rome":"しゅうい",
+         "translate":"1.四周，周边。2.外界，环境。3.周长。"
+	},
+
+	"61":{
+         "character":"石垣",
+         "partOfSpeech":0,
+         "rome":"いしがき",
+         "translate":"石垣，石墙，石围墙。"
+	},
+
+	"62":{
+         "character":"路地",
+         "partOfSpeech":0,
+         "rome":"ろじ",
+         "translate":"胡同，小巷。"
+	},
+
+	"63":{
+         "character":"屋台",
+         "partOfSpeech":0,
+         "rome":"やたい",
+         "translate":"1.（可移动的）带棚的售货摊。2.（庙会、节日等搭起的带棚的）临时舞台。3.简陋的小房。" 
+	},
+
+	"64":{
+         "character":"置き場",
+         "partOfSpeech":0,
+         "rome":"おきば",
+         "translate":"存放处"
+	},
+
+	"65":{
+         "character":"役割",
+         "partOfSpeech":0,
+         "rome":"やくわり",
+         "translate":"分配的（任务），担当的职务。"
+	},
+
+	"66":{
+         "character":"取引所",
+         "partOfSpeech":0,
+         "rome":"とりひきじょ",
+         "translate":"交易所"
+	},
+
+	"67":{
+         "character":"刃物",
+         "partOfSpeech":0,
+         "rome":"はもの",
+         "translate":"刀剑，刃具。"
+	},
+
+	"68":{
+         "character":"職人",
+         "partOfSpeech":0,
+         "rome":"しょくにん",
+         "translate":"1.手艺人，工匠，匠人。2.行家，专家。" 
+	},
+
+	"69":{
+         "character":"ベース",
+         "partOfSpeech":0,
+         "translate":"1.【英】base；基本，根基，基础，基准。；基地，根据地。；垒。2.【英】bass；低音吉他。；乐器，贝司。；男低音。"
+	},
+
+	"70":{
+         "character":"サンプル",
+         "partOfSpeech":0,
+         "translate":"【英】sample；样品，货样，样书，商品小样。"
+	},
+
+	"71":{
+         "character":"パール",
+         "partOfSpeech":0,
+         "translate":"【英】 pearl ;珍珠。"
+	},
+
+	"72":{
+         "character":"ルージュ",
+         "partOfSpeech":0,
+         "translate":"1.【法】rouge ;红色。2.口红。唇膏。"
+	},
+
+	"73":{
+         "character":"申し訳",
+         "partOfSpeech":0,
+         "rome":"もうしわけ",
+         "translate":"申辩，辩解。"
+	},
+
+	"74":{
+         "character":"拝啓",
+         "partOfSpeech":0,
+         "rome":"はいけい",
+         "translate":"（写在书信的开头）敬启。"
+	},
+
+	"75":{
+         "character":"候",
+         "partOfSpeech":0,
+         "rome":"こう",
+         "translate":"季节"
+	},
+
+	"76":{
+         "character":"ルート",
+         "partOfSpeech":0,
+         "translate":"【英】route;道路；渠道，门路；【英】root;根源；根号，平方根。"
+	},
+
+	"77":{
+         "character":"折",
+         "partOfSpeech":0,
+         "rome":"おり",
+         "translate":"1.折，折叠。2.折叠物；折缝。3.小盒，小匣。4.时候，当口儿。5.机会，时机。"
+	},
+
+	"78":{
+         "character":"敬具",
+         "partOfSpeech":0,
+         "rome":"けいぐ",
+         "translate":"敬启，谨上，谨启，敬上。"
+	},
+
+	"79":{
+         "character":"罅",
+         "partOfSpeech":0,
+         "rome":"ひび",
+         "translate":"1.（陶瓷器、玻璃等的）裂纹，裂痕，裂缝，裂口。2.（人际关系）发生裂痕。3.（身体）发生毛病，受损伤。"
+	},
+
+	"80":{
+         "character":"次第",
+         "partOfSpeech":0,
+         "rome":"しだい",
+         "translate":"【名词】1.顺序。2.情况，缘由。事物发展至今的情况、情由。3.定场诗。谣曲词章名称，由七五、返句、七四或七五句组成，多作为配角登场时的引子，叙述角色的作用及感想。【接头/接尾】1.要看……而定。表示根据其人的意向或事物的情况而定之意。2.听其自然，听任。表示完全依其动作所向之意。3.（接其动作后）立刻，马上。" 
+	},
+
+	"81":{
+         "character":"怒り",
+         "partOfSpeech":0,
+         "rome":"いかり",
+         "translate":"怒，愤怒，生气。"
+	},
+
+	"82":{
+         "character":"水道水",
+         "partOfSpeech":0,
+         "rome":"すいどうすい",
+         "translate":"自来水"
+	},
+
+	"83":{
+         "character":"メーカー",
+         "partOfSpeech":0,
+         "translate":"【英】maker ;制造厂，厂商；制造者。"
+	},
+
+	"84":{
+         "character":"ミネラルウォーター",
+         "partOfSpeech":0,
+         "translate":"【英】mineral water;矿泉水，矿质水，碳酸水。"  
+	},
+
+	"85":{
+         "character":"かび",
+         "partOfSpeech":0,
+         "translate":"1.霉。2.陈旧，陈腐。"
+	},
+
+	"86":{
+         "character":"苦情",
+         "partOfSpeech":0,
+         "rome":"くじょう",
+         "translate":"1.请求，要求，索赔，催询，交涉。2.苦情，抱怨，不满意，意见。"
+	},
+
+	"87":{
+         "character":"オゾン",
+         "partOfSpeech":0,
+         "translate":"【英】ozone ;臭氧。"
+	},
+
+   "88":{
+         "character":"ダム",
+         "partOfSpeech":0,
+         "translate":"【英】dam ;水坝，拦河坝，水库。"
+   },
+
+   "89":{
+         "character":"元",
+         "partOfSpeech":0,
+         "rome":"もと",
+         "translate":"1.起源。2.原状。3.原因。4.成本，资本。5.出身。6.原料。7.酵母。"
+   },
+
+   "90":{
+         "character":"考え事",
+         "partOfSpeech":0,
+         "rome":"かんがえごと",
+         "translate":"思考的事，烦心事。"
+   },
+
+   "91":{
+         "character":"クレーム",
+         "partOfSpeech":0,
+         "translate":"【英】claim ;1.索赔，要求赔偿损失。2.不平，不满。"
+   },
+
+   "92":{
+         "character":"諺",
+         "partOfSpeech":0,
+         "rome":"ことわざ",
+         "translate":"谚语"
+   },
+
+   "93":{
+         "character":"イメージキャラクター",
+         "partOfSpeech":0,
+         "translate":"【英】image character ;形象代言人。"
+   },
+
+   "94":{
+         "character":"エネルギー",
+         "partOfSpeech":0,
+         "translate":"【德】Energie;1.精力，活力，干劲。2.能量。3.能源。"
+   },
+
+   "95":{
+         "character":"肩こり",
+         "partOfSpeech":0,
+         "rome":"かたこり",
+         "translate":"肩酸，肩周炎。"
+   },
+
+   "96":{
+         "character":"ストレス",
+         "partOfSpeech":0,
+         "translate":"【英】stress;1.强弱型音调中的强声部，重音，重读。2.应激反应，（精神）压力，紧张状态。由常见的精神紧张、操心劳累、痛苦、寒冷、感染等刺激引起的集体功能性变化。一般指成为精神上、肉体上负担的刺激或状况。3.给物体施加的压力。"
+   },
+
+   "97":{
+         "character":"ブーム",
+         "partOfSpeech":0,
+         "translate":"【英】boom;流行，暂时的景气，突然繁荣，过分繁荣。"
+   },
+
+   "98":{
+         "character":"実",
+         "partOfSpeech":0,
+         "rome":"み",
+         "translate":"1.果实;水果。2.种子。3.汤里的青菜。4.内容。5.结果。6.成功；实现。"
+   },
+
+   "99":{
+         "character":"本家",
+         "partOfSpeech":0,
+         "rome":"ほんけ",
+         "translate":"1.本家，正支，嫡系的家庭。2.正宗，嫡派。"
+   }
+}

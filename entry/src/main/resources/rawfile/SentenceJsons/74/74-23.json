@@ -1,0 +1,12 @@
+{
+    "character":"海面が上昇すれば，低い土地は水につかってしまう。",
+    "translate":"如果海平面上升的话，低洼的陆地就会被海水淹没。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"小句ば，小句",
+        "grammarNum":"37-02"
+    },{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    }]
+}

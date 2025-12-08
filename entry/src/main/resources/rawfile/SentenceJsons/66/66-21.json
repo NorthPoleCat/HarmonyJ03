@@ -1,0 +1,18 @@
+{
+    "character":"なお，資料の内容についてご不明の点がございましたら，お気軽にお問い合わせください。",
+    "translate":"另外，如对资料内容有不清楚的地方，请随时垂询。",
+    "Tips":[{
+    	"grammarName":"'なお'用于需要再叙述别的事情时，含有补充必要事项的语气。",
+    	"grammarNum":"Tip:66-08"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"〜に　ついて",
+        "grammarNum":"24-04"
+    },{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    },{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    }]
+}

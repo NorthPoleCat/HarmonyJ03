@@ -1,0 +1,12 @@
+{
+    "character":"中国のはしは長くて，先端が丸く太さがあまり変わらない。",
+    "translate":"中国的筷子较长，前端是圆的，筷身粗细变化不大。",
+    "Tips":[],
+    "involvedGrammar":[{
+        "grammarName":"形[て] 形",
+        "grammarNum":"16-02"
+    },{
+        "grammarName":"あまり　一类形（否定）/二类形（否定）／动（否定）",
+        "grammarNum":"09-02"
+    }]
+}

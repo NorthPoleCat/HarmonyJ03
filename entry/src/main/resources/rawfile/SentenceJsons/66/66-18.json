@@ -1,0 +1,18 @@
+{
+    "character":"勝手なお願いで，ご迷惑をおかけいたしますが，よろしくご検討くださいますようお願い申し上げます。",
+    "translate":"我的一厢情愿恐给贵方添麻烦了，不过恳请予以考虑。",
+    "Tips":[{
+    	"grammarName":"'迷惑をかける'表示某种行为对别人不利或让别人不愉快。",
+    	"grammarNum":"Tip:66-07"
+}	],
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    },{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    }]
+}

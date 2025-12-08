@@ -1,0 +1,15 @@
+{
+    "character":"森林は，水道水のもとになるきれいな水を作る一方で，土砂がダムに流れ込まないようにする働きをしている。",
+    "translate":"森林一方面起到净化自来水水源的作用，另一方面也避免了泥砂流入水库。",
+    "Tips":[{
+    	"grammarName":"'～のもとになる'指作为某种东西的原料。",
+    	"grammarNum":"Tip:67-10"
+	}],
+    "involvedGrammar":[{
+        "grammarName":"一方 【N2拓展】",
+        "grammarNum":"51-04"
+    },{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    }]
+}

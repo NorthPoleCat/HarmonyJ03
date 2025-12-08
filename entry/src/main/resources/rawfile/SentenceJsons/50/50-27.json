@@ -1,0 +1,24 @@
+{
+    "character":"いくら丁寧な言葉であいさつしても，怖い顔をしていては，相手にいい印象を与えることはできません。",
+    "translate":"无论用多么礼貌地语言问候，凶神恶煞的表情是不可能给对方留下好印象的。",
+    "Tips":[{
+        "grammarName":"'いくら'的汉字是'幾ら'，除了询问价钱以外，还有'无论如何'的含义。",
+        "grammarNum":"Tip:50-04"
+    }],
+    "involvedGrammar":[{
+        "grammarName":"名[工具・方式・手段・材料・场所]で　动",
+        "grammarNum":"06-02"
+    },{
+        "grammarName":"[小句て]も，小句",
+        "grammarNum":"35-02"
+    },{
+        "grammarName":"动[て] います",
+        "grammarNum":"15-01"
+    },{
+        "grammarName":"～ては・では",
+        "grammarNum":"50-01"
+    },{
+        "grammarName":"动[简体]＋名/小句[动词简体]＋名",
+        "grammarNum":"25-01"
+    }]
+}

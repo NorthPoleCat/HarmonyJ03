@@ -118,7 +118,6 @@ function selectTipsExtension(e) {
 
 function displayTipsExtension(tip, lesson) {
     document.body.style.backgroundColor = '#ececec';
-    alert(tip)
     var target = document.getElementsByName(tip)[0];
     target.style.display = 'block';
 }

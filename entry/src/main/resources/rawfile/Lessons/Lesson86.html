@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -225,6 +248,21 @@
                     <p class="ch">秀丽：也是。那，我回头问问望。</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="86-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar86-01" onclick="grammarClick(this);">名 ＋ (だけ・のみ) ＋ にとどまらず <span style="color:#ff3333;font-weight: 600;">N1</span></p><br>
@@ -391,7 +429,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="86-31" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><ruby>今回<rt>こんかい</rt></ruby>，お<ruby>客<rt>きゃく</rt></ruby><ruby>様<rt>さま</rt></ruby>からの<span class="noun" wordNum="noun-712" onclick="wordClick(this);">リクエスト</span>に<span class="verb1" wordNum="verb-539" onclick="wordClick(this);"><ruby>応<rt>こた</rt></ruby>えて</span>，<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>古<rt>こ</rt></ruby><ruby>典<rt>てん</rt></ruby>の<ruby>名<rt>めい</rt></ruby><ruby>曲<rt>きょく</rt></ruby>「二泉映月」を<ruby>演奏<rt>えんそう</rt></ruby><ruby><span class="verb5" wordNum="verb-199" onclick="wordClick(this);">いたします</span>。ぜひ<span class="noun" wordNum="noun-756" onclick="wordClick(this);">おいで</span>ください！<img src="../img/warning.png" senNum="86-31" onclick="sentenceClick(this);"></p>
+                    <p><ruby>今回<rt>こんかい</rt></ruby>，お<ruby>客<rt>きゃく</rt></ruby><ruby>様<rt>さま</rt></ruby>からの<span class="noun" wordNum="noun-712" onclick="wordClick(this);">リクエスト</span>に<span class="verb1" wordNum="verb-539" onclick="wordClick(this);"><ruby>応<rt>こた</rt></ruby>えて</span>，<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>古<rt>こ</rt></ruby><ruby>典<rt>てん</rt></ruby>の<ruby>名<rt>めい</rt></ruby><ruby>曲<rt>きょく</rt></ruby>「二泉映月」を<ruby>演奏<rt>えんそう</rt></ruby><span class="verb5" wordNum="verb-199" onclick="wordClick(this);">いたします</span>。ぜひ<span class="noun" wordNum="noun-756" onclick="wordClick(this);">おいで</span>ください！<img src="../img/warning.png" senNum="86-31" onclick="sentenceClick(this);"></p>
                     <p class="ch">应观众要求，本场将演奏中国古典名曲《二泉映月》。敬请光临。</p>
                 </div>
             </div>
@@ -478,7 +516,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="86-36" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p>さらに，<span class="noun" wordNum="noun-700" onclick="wordClick(this);">バイオリン</span>は<ruby>弓<rt>ゆみ</rt></ruby>の<ruby>片面<rt>かためん</rt></ruby>しか<ruby>使<rt>し</rt></ruby><ruby>用<rt>よう</rt></ruby>しませんが，<ruby>二胡<rt>にこ</rt></ruby>は<ruby>弓<rt>ゆみ</rt></ruby>の<ruby>表<rt>おもて</rt></ruby>，<ruby>裏<rt>うら</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>方<rt>ほう</rt></ruby>を<span class="verb5" wordNum="verb-42" onclick="wordClick(this);"><ruby>使<rt>つか</rt></ruby>って</span><ruby>演奏<rt>えんそう</rt></ruby><ruby>します。<img src="../img/warning.png" senNum="86-36" onclick="sentenceClick(this);"></p>
+                    <p>さらに，<span class="noun" wordNum="noun-700" onclick="wordClick(this);">バイオリン</span>は<ruby>弓<rt>ゆみ</rt></ruby>の<ruby>片面<rt>かためん</rt></ruby>しか<ruby>使<rt>し</rt></ruby><ruby>用<rt>よう</rt></ruby>しませんが，<ruby>二胡<rt>にこ</rt></ruby>は<ruby>弓<rt>ゆみ</rt></ruby>の<ruby>表<rt>おもて</rt></ruby>，<ruby>裏<rt>うら</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>方<rt>ほう</rt></ruby>を<span class="verb5" wordNum="verb-42" onclick="wordClick(this);"><ruby>使<rt>つか</rt></ruby>って</span><ruby>演奏<rt>えんそう</rt></ruby>します。<img src="../img/warning.png" senNum="86-36" onclick="sentenceClick(this);"></p>
                     <p class="ch">另外，小提琴的琴弓只能使用一面，而二胡用琴弓的正反两面演奏。</p>
                 </div>
             </div>
@@ -606,6 +644,21 @@
                     <p><ruby>二胡<rt>にこ</rt></ruby><ruby>独特<rt>どくとく</rt></ruby>の<ruby>音<rt>ね</rt></ruby><ruby>色<rt>いろ</rt></ruby>をたっぷりと<span class="adj2" wordNum="adj-228" onclick="wordClick(this);"><ruby>堪能<rt>たんのう</rt></ruby></span><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">できる</span><span class="adj1" wordNum="adj-10" onclick="wordClick(this);">すばらしい</span><ruby>作品<rt>さくひん</rt></ruby>だと<span class="verb5" wordNum="verb-71" onclick="wordClick(this);"><ruby>思<rt>おも</rt></ruby>います</span>。（<ruby>大阪<rt>おおさか</rt></ruby><ruby>市<rt>し</rt></ruby>　<ruby>中<rt>なか</rt></ruby><ruby>田<rt>だ</rt></ruby><ruby>寛<rt>ひろし</rt></ruby>）<img src="../img/warning.png" senNum="86-47" onclick="sentenceClick(this);"></p>
                     <p class="ch">是一张能让人充分享受二胡独特音色的精彩之作。（大阪市 中田宽）</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="86-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

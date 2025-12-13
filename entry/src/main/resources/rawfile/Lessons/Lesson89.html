@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -115,7 +138,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="89-09" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><ruby>緑<rt>みどり</rt></ruby>の<ruby>母<rt>はは</rt></ruby>：<ruby>先<rt>せん</rt></ruby><ruby><ruby>週<rt>しゅう</rt></ruby><ruby>末<rt>まつ</rt></ruby>よ。<span class="noun" wordNum="noun-43" onclick="wordClick(this);"><ruby>日曜<rt>にちよう</rt></ruby><ruby>日<rt>び</rt></ruby></span>。</p>
+                    <p><ruby>緑<rt>みどり</rt></ruby>の<ruby>母<rt>はは</rt></ruby>：<ruby>先<rt>せん</rt></ruby><ruby>週<rt>しゅう</rt></ruby><ruby>末<rt>まつ</rt></ruby>よ。<span class="noun" wordNum="noun-43" onclick="wordClick(this);"><ruby>日曜<rt>にちよう</rt></ruby><ruby>日<rt>び</rt></ruby></span>。</p>
                     <p class="ch">绿母：就上周末嘛！星期天。</p>
                 </div>
             </div>
@@ -217,6 +240,21 @@
                     <p><ruby>緑<rt>みどり</rt></ruby>：うん。<ruby>電<rt>でん</rt></ruby><ruby>話<rt>わ</rt></ruby>ありがとう。じゃあね。</p>
                     <p class="ch">绿：好。谢谢您来电话。再见。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="89-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -676,6 +714,21 @@
                     <p><ruby>常<rt>つね</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>に，<ruby>飲<rt>いん</rt></ruby><ruby>料<rt>りょう</rt></ruby><ruby>水<rt>すい</rt></ruby>や<ruby>食料<rt>しょくりょう</rt></ruby>，<ruby>薬<rt>くすり</rt></ruby>，<span class="noun" wordNum="noun-207" onclick="wordClick(this);">ラジオ</span>，<ruby>防寒<rt>ぼうかん</rt></ruby><ruby>具<rt>ぐ</rt></ruby>など，<ruby>避<rt>ひ</rt></ruby><ruby>難<rt>なん</rt></ruby><ruby>生活<rt>せいかつ</rt></ruby>に<span class="adj2" wordNum="adj-98" onclick="wordClick(this);"><ruby>必要<rt>ひつよう</rt></ruby></span>なものを<ruby>用<rt>よう</rt></ruby><ruby>意<rt>い</rt></ruby>しておく。<img src="../img/warning.png" senNum="89-58" onclick="sentenceClick(this);"></p>
                     <p class="ch">提前准备好饮用水、食物、药品、收音机、御寒用品等避难生活所需用品。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="89-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

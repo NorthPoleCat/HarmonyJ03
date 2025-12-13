@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -196,6 +219,21 @@
                     <p class="ch">入江：是啊，这倒也是一个办法。嗯，这个问题，我们再找机会讨论吧。</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="104-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar104-01" onclick="grammarClick(this);">〜とは思ってもみなかった・〜なんて考えてもみなかった</p>
@@ -287,7 +325,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="104-25" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p>その<ruby>後<rt>あと</rt></ruby>，<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>の<ruby>漫<rt>まん</rt></ruby><ruby>画<rt>が</rt></ruby>もわたしの<ruby>先生<rt>せんせい</rt></ruby>になりました。やはり，<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>語<rt>ご</rt></ruby>の<span class="noun" wordNum="noun-984" onclick="wordClick(this);"><ruby>翻訳<rt>ほんやく</rt></ruby>だったのですが，やがて<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby><ruby>版<rt>ばん</rt></ruby>を<ruby>入<rt>にゅう</rt></ruby><ruby>手<rt>しゅ</rt></ruby>して<span class="verb5" wordNum="verb-16" onclick="wordClick(this);"><ruby>読<rt>よ</rt></ruby>む</span>ようになりました。<img src="../img/warning.png" senNum="104-25" onclick="sentenceClick(this);"></p>
+                    <p>その<ruby>後<rt>あと</rt></ruby>，<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>の<ruby>漫<rt>まん</rt></ruby><ruby>画<rt>が</rt></ruby>もわたしの<ruby>先生<rt>せんせい</rt></ruby>になりました。やはり，<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>中<rt>ちゅう</rt></ruby><ruby>国<rt>ごく</rt></ruby><ruby>語<rt>ご</rt></ruby>の<span class="noun" wordNum="noun-984" onclick="wordClick(this);"><ruby>翻訳<rt>ほんやく</rt></ruby></span>だったのですが，やがて<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>語<rt>ご</rt></ruby><ruby>版<rt>ばん</rt></ruby>を<ruby>入<rt>にゅう</rt></ruby><ruby>手<rt>しゅ</rt></ruby>して<span class="verb5" wordNum="verb-16" onclick="wordClick(this);"><ruby>読<rt>よ</rt></ruby>む</span>ようになりました。<img src="../img/warning.png" senNum="104-25" onclick="sentenceClick(this);"></p>
                     <p class="ch">那以后，日本的漫画也成了我的老师。跟动漫一样，最开始也是看翻译成汉语的，后来就找来日文版读起来了。</p>
                 </div>
             </div>
@@ -642,6 +680,21 @@
                     <p>ご<span class="noun" wordNum="noun-990" onclick="wordClick(this);"><ruby>清<rt>せい</rt></ruby><ruby>聴<rt>ちょう</rt></ruby></span>ありがとうございました。</p>
                     <p class="ch">感谢现场的各位听众！</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="104-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

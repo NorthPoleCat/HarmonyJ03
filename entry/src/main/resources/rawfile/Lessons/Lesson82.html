@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -245,6 +268,21 @@
                     <p><ruby>秀<rt>しゅう</rt></ruby><ruby>麗<rt>れい</rt></ruby>：いいね。ぜひ。</p>
                     <p class="ch">秀丽：好啊，一定一定。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="82-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -653,6 +691,21 @@
 
             <p>6<ruby>月<rt>がつ</rt></ruby><ruby>5日<rt>いつか</rt></ruby>　<ruby>王<rt>ワン</rt></ruby><ruby>府井<rt>フーチン</rt></ruby>のカフェにて</p>
             <p class="ch">6月5日 于王府井某咖啡馆</p>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="82-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="TipsExtension">
             <div class="Tip" name="82-01" onclick="foldTip(this);">

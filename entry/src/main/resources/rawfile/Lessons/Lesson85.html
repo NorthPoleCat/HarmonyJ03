@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -220,6 +243,21 @@
                     <p class="ch">秀丽：好像有点意思！咱借来看看？</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="85-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar85-01" onclick="grammarClick(this);">动[连用形] ＋ に ＋ 动[た形・て形]</p></br>
@@ -370,7 +408,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="85-29" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><span class="verb1" wordNum="verb-179" onclick="wordClick(this);"><ruby>例<rt>たと</rt></ruby>えば</span>，<ruby>古<rt>こ</rt></ruby><ruby>代<rt>だい</rt></ruby><ruby>活<rt>かっ</rt></ruby><ruby>版<rt>ぱ</rt></ruby><ruby>印刷<rt>いんさつ</rt></ruby>を<span class="noun" wordNum="noun-690" onclick="wordClick(this);">モチーフ</span>に<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>の「<ruby>和<rt>わ</rt></ruby>」を<span class="verb5" wordNum="verb-42" onclick="wordClick(this);"><ruby>使<rt>つか</rt></ruby>い</span>ながら2<ruby>千年<rt>せんねん</rt></ruby>に<span class="verb5" wordNum="verb-519" onclick="wordClick(this);"><ruby>及<rt>およ</rt></ruby>ぶ</span><ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>の<ruby>変遷<rt>へんせん</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby><ruby>現<rt>げん</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したり</span>，<ruby>花<rt>はな</rt></ruby><ruby>火<rt>び</rt></ruby>によって「<ruby>火<rt>か</rt></ruby><ruby>薬<rt>やく</rt></ruby>」<ruby><ruby>発明<rt>はつめい</rt></ruby>への<ruby>敬<rt>けい</rt></ruby><ruby>意<rt>い</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したり</span>といった<span class="noun" wordNum="noun-605" onclick="wordClick(this);"><ruby>具<rt>ぐ</rt></ruby><ruby>合<rt>あい</rt></ruby></span>だ。<img src="../img/warning.png" senNum="85-29" onclick="sentenceClick(this);"></p>
+                    <p><span class="verb1" wordNum="verb-179" onclick="wordClick(this);"><ruby>例<rt>たと</rt></ruby>えば</span>，<ruby>古<rt>こ</rt></ruby><ruby>代<rt>だい</rt></ruby><ruby>活<rt>かっ</rt></ruby><ruby>版<rt>ぱ</rt></ruby><ruby>印刷<rt>いんさつ</rt></ruby>を<span class="noun" wordNum="noun-690" onclick="wordClick(this);">モチーフ</span>に<ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>の「<ruby>和<rt>わ</rt></ruby>」を<span class="verb5" wordNum="verb-42" onclick="wordClick(this);"><ruby>使<rt>つか</rt></ruby>い</span>ながら2<ruby>千年<rt>せんねん</rt></ruby>に<span class="verb5" wordNum="verb-519" onclick="wordClick(this);"><ruby>及<rt>およ</rt></ruby>ぶ</span><ruby>漢<rt>かん</rt></ruby><ruby>字<rt>じ</rt></ruby>の<ruby>変遷<rt>へんせん</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby><ruby>現<rt>げん</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したり</span>，<ruby>花<rt>はな</rt></ruby><ruby>火<rt>び</rt></ruby>によって「<ruby>火<rt>か</rt></ruby><ruby>薬<rt>やく</rt></ruby>」<ruby>発明<rt>はつめい</rt></ruby>への<ruby>敬<rt>けい</rt></ruby><ruby>意<rt>い</rt></ruby>を<ruby>表<rt>ひょう</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したり</span>といった<span class="noun" wordNum="noun-605" onclick="wordClick(this);"><ruby>具<rt>ぐ</rt></ruby><ruby>合<rt>あい</rt></ruby></span>だ。<img src="../img/warning.png" senNum="85-29" onclick="sentenceClick(this);"></p>
                     <p class="ch">例如：在古代活版印刷主题中，通过汉字“和”，表现了汉字长达两千年的发展变迁，通过焰火表达对“火药”发明的敬意。</p>
                 </div>
             </div>
@@ -505,6 +543,21 @@
                     <p>それは，<span class="adj2" wordNum="adj-219" onclick="wordClick(this);"><ruby>表<rt>ひょう</rt></ruby><ruby>面<rt>めん</rt></ruby><ruby>的<rt>てき</rt></ruby></span>な<ruby>映像<rt>えいぞう</rt></ruby><ruby>美<rt>び</rt></ruby>ということではなく，<ruby>悠<rt>ゆう</rt></ruby><ruby>久<rt>きゅう</rt></ruby>の<ruby>歴<rt>れき</rt></ruby><ruby>史<rt>し</rt></ruby>を<span class="verb5" wordNum="verb-47" onclick="wordClick(this);"><ruby>持<rt>も</rt></ruby>つ</span><ruby>伝統<rt>でんとう</rt></ruby>·<ruby>文<rt>ぶん</rt></ruby><ruby>化<rt>か</rt></ruby>への<ruby>尊敬<rt>そんけい</rt></ruby>に<span class="verb1" wordNum="verb-532" onclick="wordClick(this);"><ruby>裏<rt>うら</rt></ruby><ruby>付<rt>づ</rt></ruby>け</span><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">された</span><ruby>彼<rt>かれ</rt></ruby>らの<span class="adj2" wordNum="adj-220" onclick="wordClick(this);"><ruby>巧<rt>たく</rt></ruby>み</span>な<ruby>演<rt>えん</rt></ruby><ruby>出<rt>しゅつ</rt></ruby>により，<span class="verb1" wordNum="verb-49" onclick="wordClick(this);"><ruby>見<rt>み</rt></ruby>る</span><ruby>人<rt>ひと</rt></ruby>の<ruby>心<rt>こころ</rt></ruby>に<span class="adj2" wordNum="adj-171" onclick="wordClick(this);"><ruby>強<rt>きょう</rt></ruby><ruby>烈<rt>れつ</rt></ruby></span>な<span class="noun" wordNum="noun-395" onclick="wordClick(this);">イメージ</span>を<span class="verb5" wordNum="verb-324" onclick="wordClick(this);"><ruby>残<rt>のこ</rt></ruby>した</span>からである。<img src="../img/warning.png" senNum="85-41" onclick="sentenceClick(this);"></p>
                     <p class="ch">这场开幕式不单纯是表面的视觉盛宴，张艺谋和他的团队出于对悠久历史传统和文化的敬仰向人们展示了独具匠心的精彩阐释，在观众心灵中留下了强烈的印象。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="85-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

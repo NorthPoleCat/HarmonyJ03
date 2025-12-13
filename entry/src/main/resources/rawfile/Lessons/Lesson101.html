@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table">
@@ -282,6 +305,21 @@
                     <p style="font-weight: 500; color: #c0c0c0;">（<ruby>緑<rt>みどり</rt></ruby>と<ruby>秀<rt>しゅう</rt></ruby><ruby>麗<rt>れい</rt></ruby>は<ruby>顔<rt>かお</rt></ruby>を<span class="verb5" wordNum="verb-646" onclick="wordClick(this);"><ruby>見合<rt>みあ</rt></ruby>わせて</span><span class="verb5" wordNum="verb-185" onclick="wordClick(this);"><ruby>笑<rt>わら</rt></ruby>う</span>）</p>
                     <p class="ch">（绿和秀丽相视而笑）</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="101-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -587,6 +625,21 @@
                     <p>そんな<ruby>旅行者<rt>りょこうしゃ</rt></ruby>が<ruby>異口<rt>いく</rt></ruby><ruby>同音<rt>どうおん</rt></ruby>に<span class="verb5" wordNum="verb-72" onclick="wordClick(this);"><ruby>言<rt>い</rt></ruby>う</span>。「1200<ruby>年<rt>ねん</rt></ruby><ruby>以<rt>い</rt></ruby><ruby>上<rt>じょう</rt></ruby>も<ruby>前<rt>まえ</rt></ruby>から<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>は<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby>に<span class="verb5" wordNum="verb-307" onclick="wordClick(this);">つながって</span>いたのだ」と。その<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby>と<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby>を<span class="verb5" wordNum="verb-332" onclick="wordClick(this);">つないで</span>いたのが<span class="noun" wordNum="noun-714" onclick="wordClick(this);">シルクロード</span>だと<span class="verb5" wordNum="verb-71" onclick="wordClick(this);"><ruby>思<rt>おも</rt></ruby>う</span>と，<span class="adj2" wordNum="adj-305" onclick="wordClick(this);"><ruby>壮大<rt>そうだい</rt></ruby></span>な<span class="noun" wordNum="noun-928" onclick="wordClick(this);">ロマン</span>を<span class="verb1" wordNum="verb-144" onclick="wordClick(this);"><ruby>感<rt>かん</rt></ruby>じる</span>ではないか。<img src="../img/warning.png" senNum="101-52" onclick="sentenceClick(this);"></p>
                     <p class="ch">这些旅行者异口同声地说：“1200年以前，日本就与世界联系在一起了！”想到将日本与世界联系在一起的正是这丝绸之路，不禁令人感到一种宏大的浪漫。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="101-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

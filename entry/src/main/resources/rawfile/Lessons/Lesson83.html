@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -234,6 +257,21 @@
                     <p><ruby>望<rt>のぞみ</rt></ruby>：<ruby>着<rt>き</rt></ruby><ruby>物<rt>もの</rt></ruby>？ママも<span class="verb1" wordNum="verb-141" onclick="wordClick(this);"><ruby>着<rt>き</rt></ruby>る</span>の？<span class="verb1" wordNum="verb-141" onclick="wordClick(this);"><ruby>着<rt>き</rt></ruby>る<ruby>着<rt>き</rt></ruby>る</span>！</p>
                     <p class="ch">望：和服？妈妈也穿？我要穿，我要穿！</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="83-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -562,6 +600,21 @@
                     <p><ruby>少<rt>すこ</rt></ruby>しでも<ruby>着<rt>き</rt></ruby><ruby>物<rt>もの</rt></ruby>を<span class="verb1" wordNum="verb-141" onclick="wordClick(this);"><ruby>着<rt>き</rt></ruby>る</span><ruby>人<rt>ひと</rt></ruby>が<span class="verb1" wordNum="verb-187" onclick="wordClick(this);"><ruby>増<rt>ふ</rt></ruby>えて</span>，その<ruby>伝統<rt>でんとう</rt></ruby>が<span class="verb1" wordNum="verb-504" onclick="wordClick(this);"><ruby>途絶<rt>とだ</rt></ruby>える</span>ことのないように<span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したい</span>ものです。<img src="../img/warning.png" senNum="83-47" onclick="sentenceClick(this);"></p>
                     <p class="ch">真心希望能有更多的人穿和服，不能让该传统在我们手中断绝。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="83-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

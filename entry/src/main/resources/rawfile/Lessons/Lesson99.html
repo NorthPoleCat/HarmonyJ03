@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -228,6 +251,21 @@
                     <p><span class="noun" wordNum="noun-871" onclick="wordClick(this);"><ruby>八百屋<rt>やおや</rt></ruby></span>：<span class="noun" wordNum="noun-881" onclick="wordClick(this);">おつり</span>11<ruby>円<rt>えん</rt></ruby>ね。<ruby>毎<rt>まい</rt></ruby><ruby>度<rt>ど</rt></ruby>ありがとうございます！またお<span class="verb5" wordNum="verb-1" onclick="wordClick(this);"><ruby>願<rt>ねが</rt></ruby>い</span><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">します</span>！</p>
                     <p class="ch">店主：找您11日元。多谢常来光顾！请再来啊！</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="99-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -560,6 +598,21 @@
                     <p>いずれにしても，<ruby>遅<rt>おそ</rt></ruby>かれ<ruby>早<rt>はや</rt></ruby>かれ，LEDが<ruby>照<rt>しょう</rt></ruby><ruby>明<rt>めい</rt></ruby><ruby>材<rt>ざい</rt></ruby><ruby>料<rt>りょう</rt></ruby>の<ruby>主<rt>しゅ</rt></ruby><ruby>流<rt>りゅう</rt></ruby>となる<ruby>日<rt>ひ</rt></ruby>が<span class="verbS" wordNum="verb-10" onclick="wordClick(this);"><ruby>来<rt>く</rt></ruby>る</span>ことは<span class="verb5" wordNum="verb-296" onclick="wordClick(this);"><ruby>間<rt>ま</rt></ruby><ruby>違<rt>ちが</rt></ruby>い</span>ないだろう。<img src="../img/warning.png" senNum="99-50" onclick="sentenceClick(this);"></p>
                     <p class="ch">无论如何，LED成为主流照明材料的日子终将到来，这是毫无疑问的。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="99-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

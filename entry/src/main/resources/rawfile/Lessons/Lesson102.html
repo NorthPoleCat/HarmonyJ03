@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -239,6 +262,21 @@
                     <p><ruby>健<rt>けん</rt></ruby><ruby>太<rt>た</rt></ruby><ruby>郎<rt>ろう</rt></ruby>：いいですね。ぜひお<span class="verb5" wordNum="verb-1" onclick="wordClick(this);"><ruby>願<rt>ねが</rt></ruby>い</span><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">します</span>。</p>
                     <p class="ch">健太郎：好啊！说定了。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="102-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -599,6 +637,21 @@
                     <p>それを<ruby>安心<rt>あんしん</rt></ruby>に<span class="verb1" wordNum="verb-278" onclick="wordClick(this);"><ruby>変<rt>か</rt></ruby>える</span>ためにも，<ruby>人々<rt>ひとびと</rt></ruby>の<span class="noun" wordNum="noun-946" onclick="wordClick(this);"><ruby>英<rt>えい</rt></ruby><ruby>知<rt>ち</rt></ruby></span>と<span class="noun" wordNum="noun-947" onclick="wordClick(this);"><ruby>愛<rt>あい</rt></ruby><ruby>情<rt>じょう</rt></ruby></span>，<ruby>自<rt>し</rt></ruby><ruby>然<rt>ぜん</rt></ruby>を<span class="verb5" wordNum="verb-700" onclick="wordClick(this);"><ruby>守<rt>まも</rt></ruby>り<ruby>抜<rt>ぬ</rt></ruby>く</span>という<span class="adj1" wordNum="adj-189" onclick="wordClick(this);"><ruby>強<rt>つよ</rt></ruby>い</span><ruby>信念<rt>しんねん</rt></ruby>が，<ruby>今<rt>いま</rt></ruby>，<span class="adj2" wordNum="adj-98" onclick="wordClick(this);"><ruby>必要<rt>ひつよう</rt></ruby></span>と<span class="verbS" wordNum="verb-14" onclick="wordClick(this);">されて</span>いるのである。<img src="../img/warning.png" senNum="102-53" onclick="sentenceClick(this);"></p>
                     <p class="ch">为了让不安转变为安心，现在需要人们的智慧和爱心，以及将自然守护到底的坚定信念。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="102-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

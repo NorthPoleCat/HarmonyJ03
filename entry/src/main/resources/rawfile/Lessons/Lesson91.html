@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -182,7 +205,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="91-14" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><ruby>鈴<rt>すず</rt></ruby><ruby>木<rt>き</rt></ruby>：そう<span class="verb5" wordNum="verb-72" onclick="wordClick(this);"><ruby>言<rt>い</rt></ruby>えば</span>，この<ruby>間<rt>あいだ</rt></ruby>，<ruby>北<rt>ぺ</rt></ruby><ruby>京<rt>キン</rt></ruby>に<span class="verb5" wordNum="verb-9" onclick="wordClick(this);"><ruby>行<rt>い</rt></ruby>った</span>んですけどね，その<ruby>時<rt>とき</rt></ruby>に<span class="verb5" wordNum="verb-40" onclick="wordClick(this);"><ruby>乗<rt>の</rt></ruby>った</span>パスが<ruby>電<rt>でん</rt></ruby><ruby>気自<rt>きじ</rt></ruby><ruby>動車<rt>どうしゃ</rt></ruby><ruby>でしたよ。</p>
+                    <p><ruby>鈴<rt>すず</rt></ruby><ruby>木<rt>き</rt></ruby>：そう<span class="verb5" wordNum="verb-72" onclick="wordClick(this);"><ruby>言<rt>い</rt></ruby>えば</span>，この<ruby>間<rt>あいだ</rt></ruby>，<ruby>北<rt>ぺ</rt></ruby><ruby>京<rt>キン</rt></ruby>に<span class="verb5" wordNum="verb-9" onclick="wordClick(this);"><ruby>行<rt>い</rt></ruby>った</span>んですけどね，その<ruby>時<rt>とき</rt></ruby>に<span class="verb5" wordNum="verb-40" onclick="wordClick(this);"><ruby>乗<rt>の</rt></ruby>った</span>パスが<ruby>電<rt>でん</rt></ruby><ruby>気自<rt>きじ</rt></ruby><ruby>動車<rt>どうしゃ</rt></ruby>でしたよ。</p>
                     <p class="ch">铃木：您这么一说我想起来了，我最近去了趟北京，当时坐的巴士就是电动汽车呀！</p>
                 </div>
             </div>
@@ -208,12 +231,27 @@
                     <p class="ch">铃木：是呀，因为环境问题是需要全社会共同对付的大问题嘛！</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="91-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar91-01" onclick="grammarClick(this);">动[意志形] ＋ にも ＋ 动[ない形] <span style="color:#ff3333;font-weight: 600;">N1</span></p><br>
             <p class="tooltip" grammar="grammar91-02" onclick="grammarClick(this);">〜きり・きりだ <span style="color:#3399ff;font-weight: 600;">N2</span></p><br>
             <p class="tooltip" grammar="grammar91-03" onclick="grammarClick(this);">二类形容词・名 ＋ 極まる・極まりない <span style="color:#ff3333;font-weight: 600;">N1</span></p><br>
-            <p class="tooltip" grammar="grammar67-04" onclick="grammarClick(this);">〜に伴って・に伴い・に伴う <span style="color:#009900;font-weight: 600;">【复习】</p><br>
+            <p class="tooltip" grammar="grammar67-04" onclick="grammarClick(this);">〜に伴って・に伴い・に伴う <span style="color:#009900;font-weight: 600;">【复习】</span></p><br>
         </div>
         <div id="Situation">
             <p><ruby>次世<rt>じせ</rt></ruby><ruby>代<rt>だい</rt></ruby><ruby>送電網<rt>そうでんもう</rt></ruby>と<ruby>再生<rt>さいせい</rt></ruby><ruby>可<rt>か</rt></ruby><ruby>能<rt>のう</rt></ruby><span class="noun" wordNum="noun-494" onclick="wordClick(this);">エネルギー</span></p>
@@ -525,6 +563,21 @@
                     <p><ruby>日<rt>にっ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby><ruby>両<rt>りょう</rt></ruby><ruby>国<rt>ごく</rt></ruby>には，<ruby>次世<rt>じせ</rt></ruby><ruby>代<rt>だい</rt></ruby><ruby>送電網<rt>そうでんもう</rt></ruby>や<ruby>再生<rt>さいせい</rt></ruby><ruby>可<rt>か</rt></ruby><ruby>能<rt>のう</rt></ruby><span class="noun" wordNum="noun-494" onclick="wordClick(this);">エネルギー</span><ruby>活用<rt>かつよう</rt></ruby>の<ruby>技<rt>ぎ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby><ruby>開発<rt>かいはつ</rt></ruby>の<span class="noun" wordNum="noun-607" onclick="wordClick(this);"><ruby>分<rt>ぶん</rt></ruby><ruby>野<rt>や</rt></ruby></span>に<span class="verb5" wordNum="verb-115" onclick="wordClick(this);">おいて</span>，<ruby>主導的<rt>しゅどうてき</rt></ruby>な<span class="noun" wordNum="noun-465" onclick="wordClick(this);"><ruby>役割<rt>やくわり</rt></ruby></span>を<span class="verb5" wordNum="verb-360" onclick="wordClick(this);"><ruby>果<rt>は</rt></ruby>たす</span>ことが<span class="verb5" wordNum="verb-608" onclick="wordClick(this);"><ruby>望<rt>のぞ</rt></ruby>まれて</span>いる。<img src="../img/warning.png" senNum="91-44" onclick="sentenceClick(this);"></p>
                     <p class="ch">中日两国在下一代输电网和可再生能源利用的技术开发领域有望发挥主导作用。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="91-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

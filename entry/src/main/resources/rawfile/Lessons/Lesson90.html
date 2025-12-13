@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -246,6 +269,21 @@
                     <p><ruby>緑<rt>みどり</rt></ruby>：そうなの？<span class="verb5" wordNum="verb-134" onclick="wordClick(this);"><ruby>困<rt>こま</rt></ruby>った</span>お<ruby>父<rt>とう</rt></ruby>さんねえ。</p>
                     <p class="ch">绿：真的？看你这爸爸怎么当的！</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="90-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -616,6 +654,21 @@
                     <p><ruby>節水<rt>せっすい</rt></ruby>は<span class="verb5" wordNum="verb-72" onclick="wordClick(this);"><ruby>言<rt>い</rt></ruby>う</span>に<span class="verb5" wordNum="verb-519" onclick="wordClick(this);"><ruby>及<rt>およ</rt></ruby>ばず</span>，<ruby>排水<rt>はいすい</rt></ruby>への<span class="noun" wordNum="noun-777" onclick="wordClick(this);"><ruby>配慮<rt>はいりょ</rt></ruby></span>，そして<span class="verb5" wordNum="verb-593" onclick="wordClick(this);"><ruby>食<rt>た</rt></ruby>べ<ruby>残<rt>のこ</rt></ruby>し</span>や<ruby>食<rt>しょく</rt></ruby><ruby>品<rt>ひん</rt></ruby><ruby>廃<rt>はい</rt></ruby><ruby>棄<rt>き</rt></ruby>をしないことが，<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby>の<ruby>水<rt>みず</rt></ruby>の<ruby>保護<rt>ほご</rt></ruby>に<span class="verb5" wordNum="verb-307" onclick="wordClick(this);">つながって</span>いくということを<span class="verb1" wordNum="verb-52" onclick="wordClick(this);"><ruby>忘<rt>わす</rt></ruby>れて</span>はならない。<img src="../img/warning.png" senNum="90-52" onclick="sentenceClick(this);"></p>
                     <p class="ch">节约用水自不必说，小心地排水、不剩饭菜、不丢弃食品与全世界水的保护密切相关，这一点我们应当谨记不忘。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="90-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

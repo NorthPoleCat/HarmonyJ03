@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -183,6 +206,21 @@
                     <p><ruby>健<rt>けん</rt></ruby><ruby>太<rt>た</rt></ruby><ruby>郎<rt>ろう</rt></ruby>：<ruby>当選<rt>とうせん</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">したら</span><ruby>国会<rt>こっかい</rt></ruby><ruby>議<rt>ぎ</rt></ruby><ruby>員<rt>いん</rt></ruby>。JC<ruby>企<rt>き</rt></ruby><ruby>画<rt>かく</rt></ruby>から<ruby>政<rt>せい</rt></ruby><ruby>治家 <rt>じか</rt></ruby>かあ…。<ruby>想像<rt>そうぞう</rt></ruby>しただけでもわくわくしてくるよ。<img src="../img/warning.png" senNum="94-15" onclick="sentenceClick(this);"></p>
                     <p class="ch">健太郎：要是当选了，那就是国会议员啦。咱JC策划公司要出政治家啦...光这么想想都够让人兴奋的啊！</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="94-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="GrammarExp">
@@ -645,6 +683,21 @@
                     <p>2009<ruby>年<rt>ねん</rt></ruby>に「<ruby>裁判員<rt>さいばんいん</rt></ruby><ruby>制<rt>せい</rt></ruby><ruby>度<rt>ど</rt></ruby>」が<ruby>導<rt>どう</rt></ruby><ruby>入<rt>にゅう</rt></ruby><span class="verbS" wordNum="verb-14" onclick="wordClick(this);">されて</span>からは，<ruby>特定<rt>とくてい</rt></ruby>の<ruby>刑<rt>けい</rt></ruby><ruby>事<rt>じ</rt></ruby><ruby>裁判<rt>さいばん</rt></ruby>に<span class="verb5" wordNum="verb-317" onclick="wordClick(this);"><ruby>限<rt>かぎ</rt></ruby>り</span>，<ruby>満<rt>まん</rt></ruby>20<ruby>歳<rt>さい</rt></ruby><ruby>以<rt>い</rt></ruby><ruby>上<rt>じょう</rt></ruby>の<ruby>日<rt>に</rt></ruby><ruby>本<rt>ほん</rt></ruby><ruby>国民<rt>こくみん</rt></ruby>から<span class="noun" wordNum="noun-831" onclick="wordClick(this);"><ruby>無<rt>む</rt></ruby><ruby>作<rt>さく</rt></ruby><ruby>為<rt>い</rt></ruby></span>に<span class="verb5" wordNum="verb-36" onclick="wordClick(this);"><ruby>選<rt>えら</rt></ruby>ばれた</span><ruby>人<rt>ひと</rt></ruby>が<ruby>裁判員<rt>さいばんいん</rt></ruby>となり，<ruby>事<rt>じ</rt></ruby><ruby>件<rt>けん</rt></ruby>ごとに<ruby>裁判官<rt>さいばんかん</rt></ruby>と<ruby>審<rt>しん</rt></ruby><ruby>理<rt>り</rt></ruby>に<ruby>参<rt>さん</rt></ruby><ruby>加<rt>か</rt></ruby>している。<img src="../img/warning.png" senNum="94-57" onclick="sentenceClick(this);"></p>
                     <p class="ch">自从2009年导入”审判员制度“以来，限于特定的刑事判决，从满20岁以上的日本国民中随机抽取几位作为审判员，与法官一起参与个案的审理。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="94-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

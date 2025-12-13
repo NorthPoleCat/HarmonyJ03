@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -216,6 +239,21 @@
                     <p class="ch">秀丽：不客气。</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="97-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar55-01" onclick="grammarClick(this);">名词＋のうえで <span style="color:#009900;font-weight: 600;">【复习】</span></p><br>
@@ -249,7 +287,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="97-18" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><ruby>上<rt>シャン</rt></ruby><ruby>海<rt>ハイ</rt></ruby><span class="verb1" wordNum="verb-257" onclick="wordClick(this);"><ruby>生<rt>う</rt></ruby>まれ</span>。2000<ruby>年<rt>ねん</rt></ruby>に<ruby>来日<rt>らいにち</rt></ruby>。2005<ruby>年<rt>ねん</rt></ruby>に1<ruby>級<rt>きゅう</rt></ruby><ruby>建築<rt>けんちく</rt></ruby><ruby>士<rt>し</rt></ruby>の<ruby>資<rt>し</rt></ruby><ruby>格<rt>かく</rt></ruby>を<ruby><ruby>取得<rt>しゅとく</rt></ruby>。<ruby>同年<rt>どうねん</rt></ruby>，<ruby>横浜<rt>よこはま</rt></ruby>に<span class="noun" wordNum="noun-238" onclick="wordClick(this);">デザイン</span><ruby>事務<rt>じむ</rt></ruby><ruby>所<rt>しょ</rt></ruby>を<ruby>設立<rt>せつりつ</rt></ruby><span class="verb5" wordNum="verb-199" onclick="wordClick(this);">いたしました</span>。</p>
+                    <p><ruby>上<rt>シャン</rt></ruby><ruby>海<rt>ハイ</rt></ruby><span class="verb1" wordNum="verb-257" onclick="wordClick(this);"><ruby>生<rt>う</rt></ruby>まれ</span>。2000<ruby>年<rt>ねん</rt></ruby>に<ruby>来日<rt>らいにち</rt></ruby>。2005<ruby>年<rt>ねん</rt></ruby>に1<ruby>級<rt>きゅう</rt></ruby><ruby>建築<rt>けんちく</rt></ruby><ruby>士<rt>し</rt></ruby>の<ruby>資<rt>し</rt></ruby><ruby>格<rt>かく</rt></ruby>を<ruby>取得<rt>しゅとく</rt></ruby>。<ruby>同年<rt>どうねん</rt></ruby>，<ruby>横浜<rt>よこはま</rt></ruby>に<span class="noun" wordNum="noun-238" onclick="wordClick(this);">デザイン</span><ruby>事務<rt>じむ</rt></ruby><ruby>所<rt>しょ</rt></ruby>を<ruby>設立<rt>せつりつ</rt></ruby><span class="verb5" wordNum="verb-199" onclick="wordClick(this);">いたしました</span>。</p>
                     <p class="ch">出生于上海。2000年来到日本。2005年取得1级建筑师资格。同年，在横滨成立了设计事务所。</p>
                 </div>
             </div>
@@ -628,6 +666,21 @@
                     <p><ruby>昔<rt>むかし</rt></ruby>の<ruby>技<rt>ぎ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>と<span class="verb5" wordNum="verb-71" onclick="wordClick(this);"><ruby>思<rt>おも</rt></ruby>い</span>きや，なんと<ruby>東<rt>とう</rt></ruby><ruby>京<rt>きょう</rt></ruby>スカイツリーにも<ruby>応用<rt>おうよう</rt></ruby>して<span class="verb5" wordNum="verb-42" onclick="wordClick(this);"><ruby>使<rt>つか</rt></ruby>われて</span>いる<ruby>技<rt>ぎ</rt></ruby><ruby>術<rt>じゅつ</rt></ruby>らしいですね。こうやって，<ruby>後世<rt>こうせい</rt></ruby>に<span class="verb5" wordNum="verb-525" onclick="wordClick(this);"><ruby>受<rt>う</rt></ruby>け<ruby>継<rt>つ</rt></ruby>いで</span><span class="verb5" wordNum="verb-9" onclick="wordClick(this);">いきたい</span>ものです。<img src="../img/warning.png" senNum="97-52" onclick="sentenceClick(this);"></p>
                     <p class="ch">原以为这是古时候的技术，谁知据说在“东京天空树”的建设中也得到了应用。希望古代技术能像这样被一代代传承下去。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="97-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

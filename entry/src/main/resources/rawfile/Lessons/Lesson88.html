@@ -4,11 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" type="text/css" href="../StaticFiles/Lession.css">
+    <link id="tabCss" rel="stylesheet" type="text/css" href="../StaticFiles/Basic.css">
     <script type="text/javascript" src="../StaticFiles/Lession.js"></script>
     <script type="text/javascript" src="../StaticFiles/Style.js"></script>
 </head>
 
 <body>
+    <div class="top_tabbarboxs">
+        <div tabType="Basic" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Basicitemtxt">基本课文</div>
+            <div class="top_tabbarboxs_Basicitemcolorbar"></div>
+        </div>
+        <div tabType="GrammarExp" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_GrammarExpitemtxt">语法解释</div>
+            <div class="top_tabbarboxs_GrammarExpitemcolorbar"></div>
+        </div>
+        <div tabType="Situation" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_Situationitemtxt">应用课文</div>
+            <div class="top_tabbarboxs_Situationitemcolorbar"></div>
+        </div>
+        <div tabType="TipsExtension" class="top_tabbarboxs_itemboxs" onclick="fold(this);">
+            <div class="top_tabbarboxs_TipsExtensionitemtxt">词组详解</div>
+            <div class="top_tabbarboxs_TipsExtensionitemcolorbar"></div>
+        </div>
+    </div>
+    <div class="fillBox">
+        <div class="fillTxt">XXX</div>
+        <div class="fillColorBar"></div>
+    </div>
     <div id="Content">
         <div id="Basic">
             <div style="display: table;">
@@ -255,6 +278,21 @@
                     <p class="ch">小栗：好的。嗯...，我想...，西班牙队虽然是排名在我们之上的对手，但是只要全队团结一致，充分发挥每个人的作用，就肯定有取胜的机会。日本队必胜！请一定为我们加油！</p>
                 </div>
             </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="88-01" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
+            </div>
         </div>
         <div id="GrammarExp">
             <p class="tooltip" grammar="grammar88-01" onclick="grammarClick(this);">动[可能形] ＋ ものなら <span style="color:#3399ff;font-weight: 600;">N2</span></p><br>
@@ -316,7 +354,7 @@
                     <img class="senAudio" src="../img/sound-sus.png" senNum="88-24" onclick="sentenceAudio(this);">
                 </div>
                 <div class="table_cell_right">
-                    <p><ruby>木<rt>き</rt></ruby><ruby>村<rt>むら</rt></ruby>：でも，<ruby>後半<rt>こうはん</rt></ruby>はやっぱり<span class="noun" wordNum="noun-744" onclick="wordClick(this);">ディフェンス</span><ruby>一辺倒<rt>いっぺんとう</rt></ruby><ruby>に<span class="verb5" wordNum="verb-50" onclick="wordClick(this);">なって</span>しまったなあ。<img src="../img/warning.png" senNum="88-24" onclick="sentenceClick(this);"></p>
+                    <p><ruby>木<rt>き</rt></ruby><ruby>村<rt>むら</rt></ruby>：でも，<ruby>後半<rt>こうはん</rt></ruby>はやっぱり<span class="noun" wordNum="noun-744" onclick="wordClick(this);">ディフェンス</span><ruby>一辺倒<rt>いっぺんとう</rt></ruby>に<span class="verb5" wordNum="verb-50" onclick="wordClick(this);">なって</span>しまったなあ。<img src="../img/warning.png" senNum="88-24" onclick="sentenceClick(this);"></p>
                     <p class="ch">木村：不过，后半场还是变成了一边倒的防守了。</p>
                 </div>
             </div>
@@ -407,6 +445,21 @@
                     <p><ruby>木<rt>き</rt></ruby><ruby>村<rt>むら</rt></ruby>：うん，それはあると<span class="verb5" wordNum="verb-71" onclick="wordClick(this);"><ruby>思<rt>おも</rt></ruby>う</span>な。</p>
                     <p class="ch">木村：嗯！我想有这方面的因素。</p>
                 </div>
+            </div>
+
+            <div class="fillBox">
+                <div class="fillTxt">XXX</div>
+                <div class="fillColorBar"></div>
+                <div></div>
+                <p style="color:white;font-size:0.1em;">XXX</p>
+            </div>
+            <div class="bottom_audio">
+                <div class="bottom_audio_child">
+                    <img class="playImg" audioNum="88-02" src="../img/play.png" onclick="playClick(this);">
+                    <img src="../img/reset.png" onclick="resetClick(this);">
+                    <img src="../img/anti-recycle.png" onclick="recycleClick(this);">
+                </div>
+                <p style="visibility: hidden;font-size:0.1em;">XXX</p>
             </div>
         </div>
         <div id="TipsExtension">

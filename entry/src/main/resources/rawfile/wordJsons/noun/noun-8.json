@@ -1,0 +1,664 @@
+{
+   "0":{
+    	  "character":"プレゼン",
+        "partOfSpeech":0,
+        "translate":"【英】presentation；在会议等场合，提出或发表自己的规划、提案、意见等。"
+   },
+
+   "1":{
+        "character":"出前",
+        "partOfSpeech":0,
+        "rome":"でまえ",
+        "translate":"送菜，（送）外卖。"  
+	},
+
+	"2":{
+        "character":"ゴルフ",
+        "partOfSpeech":0,
+        "translate":"【英】golf；高尔夫球。"
+	},
+
+	"3":{
+         "character":"ハイブリッドカー",
+         "partOfSpeech":0,
+         "translate":"【英】Hybrid Vehicle；混合动力汽车。"
+	},
+
+	"4":{
+         "character":"見応え",
+         "partOfSpeech":0,
+         "rome":"みごたえ",
+         "translate":"值得看。"
+	},
+
+	"5":{
+         "character":"立ちっぱなし",
+         "partOfSpeech":0,
+         "rome":"たちっぱなし",
+         "translate":"一直没坐下，一直站着。"
+	},
+
+	"6":{
+         "character":"スイミングクラブ",
+         "partOfSpeech":0,
+         "translate":"【英】swimming club ;スイミング是外来语swimming的片假名，中文意思是游泳。クラブ是外来语club的片假名，中文意思是俱乐部。スイミングクラブ解释成“游泳俱乐部”。"
+	},
+
+	"7":{
+         "character":"サークル",
+         "partOfSpeech":0,
+         "translate":"【英】circle;1.圆，圆圈；圆周。2.小组，班；圈子，社会。3.（田径比赛）投掷圈。4.（冰球）争球圈。5.（花样滑冰所划的）圆，圈。6.旱冰的花样滑行基本图形之一。"
+	},
+
+	"8":{
+         "character":"定年",
+         "partOfSpeech":0,
+         "rome":"ていねん",
+         "translate":"退休年龄。"
+	},
+
+	"9":{
+         "character":"台所",
+         "partOfSpeech":0,
+         "rome":"だいどころ",
+         "translate":"1.厨房，伙房。烧饭做菜的屋子。2.经济状况，钱款筹划，生计，家计。"
+	},
+
+   "10":{
+         "character":"見物",
+         "partOfSpeech":0,
+         "rome":"けんぶつ",
+         "translate":"观赏，游览，观光，游客。"
+   },
+
+	"11":{
+         "character":"ゆとり",
+         "partOfSpeech":0,
+         "translate":"宽裕，余裕，余地。"
+	},
+
+	"12":{
+         "character":"切り盛り",
+         "partOfSpeech":0,
+         "rome":"きりもり",
+         "translate":"1.（适当地）切开盛上，（把定量食品按人数）分开盛上。2.（妥善地）安排，处理。"
+	},
+
+	"13":{
+         "character":"役所",
+         "partOfSpeech":0,
+         "rome":"やくしょ",
+         "translate":"政府机关，官署，官厅，衙门。"
+	},
+
+	"14":{
+         "character":"魅了",
+         "partOfSpeech":0,
+         "rome":"みりょう",
+         "translate":"夺人魂魄，使……入迷。"
+	},
+
+	"15":{
+         "character":"夜明け",
+         "partOfSpeech":0,
+         "rome":"よあけ",
+         "translate":"1.天亮的时候，拂晓，天明。2.（新时代的）黎明。"
+	},
+
+	"16":{
+         "character":"トマト",
+         "partOfSpeech":0,
+         "translate":"【英】tomato ;西红柿，番茄。"
+	},
+
+	"17":{
+         "character":"キュウリ",
+         "partOfSpeech":0,
+         "translate":"黄瓜。"
+	},
+
+	"18":{
+         "character":"市場",
+         "partOfSpeech":0,
+         "rome":"いちば",
+         "translate":"1.集市，市场。2.副食杂货店。"
+	},
+
+	"19":{
+         "character":"手抜き",
+         "partOfSpeech":0,
+         "rome":"てぬき",
+         "translate":"偷工；手头空闲；腾出手来。"
+	},
+
+	"20":{
+         "character":"御菜",
+         "partOfSpeech":0,
+         "rome":"おかず",
+         "translate":"菜，菜肴。"
+	},
+
+	"21":{
+         "character":"生き方",
+         "partOfSpeech":0,
+         "rome":"いきかた",
+         "translate":"生活方式，生活方法，生活态度。"
+   },
+
+	"22":{
+         "character":"味噌汁",
+         "partOfSpeech":0,
+         "rome":"みそしる",
+         "translate":"酱汤，大酱汤，味增汤。汤汁中溶入豆酱，再放些青菜、豆腐、肉等材料做成的汤。"
+	},
+
+	"23":{
+         "character":"漬物",
+         "partOfSpeech":0,
+         "rome":"つけもの",
+         "translate":"腌制品，盐渍，腌菜，咸菜，酱菜。腌渍在盐、醋、酱、曲子等里面的储藏食品的总称，尤指把蔬菜腌渍在盐或米糠酱等中制成的食品。"
+	},
+
+	"24":{
+         "character":"ボランティア",
+         "partOfSpeech":0,
+         "translate":"【英】volunteer ;义勇军；志愿军；社会事业义务工作人员"
+	},
+
+	"25":{
+         "character":"奴",
+         "partOfSpeech":0,
+         "rome":"やつ",
+         "translate":"1.家伙。2.那个家伙。"
+	},
+
+	"26":{
+         "character":"互い",
+         "partOfSpeech":0,
+         "rome":"たがい",
+         "translate":"彼此，互相，双方；彼此相同。"
+   },
+
+	"27":{
+         "character":"行き過ぎ",
+         "partOfSpeech":0,
+         "rome":"いきすぎ",
+         "translate":"走过，做得太过分，过火。"
+   },
+
+	"28":{
+         "character":"仕組み",
+         "partOfSpeech":0,
+         "rome":"しくみ",
+         "translate":"1.（戏剧、小说等的）结构，情节。2.结构，构造。3.（事物的）结构，构成，策划，安排。"
+	},
+
+	"29":{
+         "character":"ダブルチェック",
+         "partOfSpeech":0,
+         "translate":"双重把关；再次确认。"
+	},
+
+	"30":{
+         "character":"要件",
+         "partOfSpeech":0,
+         "rome":"ようけん",
+         "translate":"1.要紧的事情。2.必要条件。"
+	},
+
+	"31":{
+         "character":"無作為",
+         "partOfSpeech":0,
+         "rome":"むさくい",
+         "translate":"非人为，没有意志，不是捏造，随意、随机。"
+	},
+
+	"32":{
+         "character":"支度",
+         "partOfSpeech":0,
+         "rome":"したく",
+         "translate":"1.准备；预备。2.打扮；外出服。"
+	},
+
+	"33":{
+         "character":"共働き",
+         "partOfSpeech":0,
+         "rome":"ともばたらき",
+         "translate":"(夫妇)共同赚钱。"
+	},
+
+	"34":{
+         "character":"世帯",
+         "partOfSpeech":0,
+         "rome":"せたい",
+         "translate":"1.家庭，共同居住和处理生计问题的团体，可以有亲戚以外的人加入，也可以是一个人生活。2.自立门户独立生活。3.生活所必须的房子和用具。"
+	},
+
+	"35":{
+         "character":"内訳",
+         "partOfSpeech":0,
+         "rome":"うちわけ",
+         "translate":"细目，细项，详细内容，将金钱、物品按用途等分类成项。"
+	},
+
+	"36":{
+         "character":"割合",
+         "partOfSpeech":0,
+         "rome":"わりあい",
+         "translate":"【副词】比较。【名词】1.比起，比。2.分配。3.比例。"
+	},
+
+	"37":{
+         "character":"フルタイム",
+         "partOfSpeech":0,
+         "translate":"【英】full time;整班儿，全班时间；全职（工作）。"
+	},
+
+	"38":{
+         "character":"余儀",
+         "partOfSpeech":0,
+         "rome":"よぎ",
+         "translate":"其他办法，其他事情。"
+	},
+
+	"39":{
+         "character":"ライフステージ",
+         "partOfSpeech":0,
+         "translate":"人生阶段。"
+	},
+
+	"40":{
+         "character":"末子",
+         "partOfSpeech":0,
+         "rome":"まっし",
+         "translate":"最幼的儿子，小儿子。"
+	},
+
+	"41":{
+         "character":"子育て",
+         "partOfSpeech":0,
+         "rome":"こそだて",
+         "translate":"育儿。抚育、抚养孩子。"
+	},
+
+	"42":{
+         "character":"担い手",
+         "partOfSpeech":0,
+         "rome":"にないて",
+         "translate":"1.挑东西的人。2.肩负重任的人。"
+	},
+
+	"43":{
+         "character":"ビジネスレベル",
+         "partOfSpeech":0,
+         "translate":"商务水平。"
+	},
+
+	"44":{
+         "character":"当方",
+         "partOfSpeech":0,
+         "rome":"とうほう",
+         "translate":"我（们），我方。"
+	},
+
+	"45":{
+         "character":"エントリーシート",
+         "partOfSpeech":0,
+         "translate":"【英】entry-sheet;应聘申请表。"
+	},
+
+	"46":{
+         "character":"ダウンロード",
+         "partOfSpeech":0,
+         "translate":"【英】download;下载。"
+	},
+
+	"47":{
+         "character":"手数",
+         "partOfSpeech":0,
+         "rome":"てすう",
+         "translate":"1.费心，麻烦。2.费事。"
+	},
+
+	"48":{
+         "character":"コミュニケーション",
+         "partOfSpeech":0,
+         "translate":"【英】communication;沟通，交流；通信，报导。"
+	},
+
+	"49":{
+         "character":"ゼミ",
+         "partOfSpeech":0,
+         "translate":"【德】Seminar ;「ゼミナール」的省略语。研讨会、研究会等。"
+	},
+
+	"50":{
+         "character":"マーケティング",
+         "partOfSpeech":0,
+         "translate":"【英】(marketing);[经营]市场学；销售学。"
+	},
+
+	"51":{
+         "character":"インターンシップ",
+         "partOfSpeech":0,
+         "translate":"【英】internship；实习，学生在企业短期间体验业务工作。"
+	},
+
+	"52":{
+         "character":"すすめ",
+         "partOfSpeech":0,
+         "translate":"推荐"
+	},
+
+	"53":{
+         "character":"インフォメーションカウンター",
+         "partOfSpeech":0,
+         "translate":"咨询台"
+   },
+
+	"54":{
+         "character":"ブログ",
+         "partOfSpeech":0,
+         "translate":"【英】blog；网络日记，博客。"
+	},
+
+	"55":{
+         "character":"一見",
+         "partOfSpeech":0,
+         "rome":"いっけん",
+         "translate":"一见，乍一看，见过一次。"
+	},
+
+	"56":{
+         "character":"隙間",
+         "partOfSpeech":0,
+         "rome":"すきま",
+         "translate":"1.物体与物体之间不大的空隙。也指时间或工作中间的短暂空隙。2.轴承游隙。游隙。"
+	},
+
+	"57":{
+         "character":"コメント",
+         "partOfSpeech":0,
+         "translate":"【英】comment;评语；解说；注释；说明。"
+	},
+
+   "58":{
+         "character":"早朝",
+         "partOfSpeech":0,
+         "rome":"そうちょう",
+         "translate":"早晨，清晨。"
+   },
+
+
+	"59":{
+         "character":"禁物",
+         "partOfSpeech":0,
+         "rome":"きんもつ",
+         "translate":"1.切忌。2.严禁，忌讳。"
+	},
+
+	"60":{
+         "character":"喉",
+         "partOfSpeech":0,
+         "rome":"のど",
+         "translate":"1.咽喉，喉咙，嗓子。2.嗓音，歌声。3.要害，致命处。"
+	},
+
+	"61":{
+         "character":"咳",
+         "partOfSpeech":0,
+         "rome":"せき",
+         "translate":"咳嗽"
+	},
+
+	"62":{
+         "character":"嚔",
+         "partOfSpeech":0,
+         "rome":"くしゃみ",
+         "translate":"喷嚏"
+	},
+
+	"63":{
+         "character":"ウイルス",
+         "partOfSpeech":0,
+         "translate":"【英】virus；病毒，滤过性病毒。" 
+	},
+
+	"64":{
+         "character":"一口",
+         "partOfSpeech":0,
+         "rome":"ひとくち",
+         "translate":"1.一口。2.吃一口，喝一口。3.总的来说，简单地说。4.一股，一份。"
+	},
+
+	"65":{
+         "character":"ソ連",
+         "partOfSpeech":0,
+         "rome":"ソれん",
+         "translate":"苏联"
+	},
+
+	"66":{
+         "character":"ワクチン",
+         "partOfSpeech":0,
+         "translate":"【英】vaccine；疫苗，菌苗。"
+	},
+
+	"67":{
+         "character":"マスク",
+         "partOfSpeech":0,
+         "translate":"【英】mask；1.面具，假面。2.（棒球，击剑等的）面罩。3.口罩。4.防毒面具。5.面貌，相貌，模样，面容。"
+	},
+
+	"68":{
+         "character":"石鹸",
+         "partOfSpeech":0,
+         "rome":"せっけん",
+         "translate":"肥皂；香皂。"
+	},
+
+	"69":{
+         "character":"人混み",
+         "partOfSpeech":0,
+         "rome":"ひとごみ",
+         "translate":"人群。人多拥挤的地方。"
+	},
+
+	"70":{
+         "character":"ルール",
+         "partOfSpeech":0,
+         "translate":"【英】rule；规则，章程。"
+	},
+
+	"71":{
+         "character":"八百屋",
+         "partOfSpeech":0,
+         "rome":"やおや",
+         "translate":"菜铺，蔬菜店，蔬菜水果商店，蔬菜商；万事通，多面手，多做为贬义词用。"
+	},
+
+	"72":{
+         "character":"顔馴染み",
+         "partOfSpeech":0,
+         "rome":"かおなじみ",
+         "translate":"熟人"
+	},
+
+	"73":{
+         "character":"旬",
+         "partOfSpeech":0,
+         "rome":"しゅん",
+         "translate":"1.旺季，时令。2.最佳时机。" 
+	},
+
+	"74":{
+         "character":"葱",
+         "partOfSpeech":0,
+         "rome":"ねぎ",
+         "translate":"葱"
+	},
+
+	"75":{
+         "character":"春菊",
+         "partOfSpeech":0,
+         "rome":"しゅんぎく",
+         "translate":"苘蒿，蓬蒿。"
+	},
+
+	"76":{
+         "character":"柿",
+         "partOfSpeech":0,
+         "rome":"かき",
+         "translate":"柿子，柿子树。"
+	},
+
+	"77":{
+         "character":"桃",
+         "partOfSpeech":0,
+         "rome":"もも",
+         "translate":"桃子"
+	},
+
+	"78":{
+         "character":"ビニールハウス",
+         "partOfSpeech":0,
+         "translate":"塑料简易温室，塑料大棚。"
+	},
+
+	"79":{
+         "character":"地べた",
+         "partOfSpeech":0,
+         "rome":"じべた",
+         "translate":"地面"
+	},
+
+	"80":{
+         "character":"代金",
+         "partOfSpeech":0,
+         "rome":"だいきん",
+         "translate":"价款；货款；款。"
+	},
+
+	"81":{
+         "character":"お釣り",
+         "partOfSpeech":0,
+         "rome":"おつり",
+         "translate":"找的零钱，找头。"
+	},
+
+	"82":{
+         "character":"頭文字",
+         "partOfSpeech":0,
+         "rome":"かしらもじ",
+         "translate":"首字，首字母，大写字头。"
+	},
+
+	"83":{
+         "character":"ダイオード",
+         "partOfSpeech":0,
+         "translate":"【英】diode ;二极管。"
+	},
+
+	"84":{
+         "character":"インジケータ",
+         "partOfSpeech":0,
+         "translate":"【英】indicator ;指示灯，指示器。"
+	},
+
+	"85":{
+         "character":"リモコン",
+         "partOfSpeech":0,
+         "translate":"遥控器。"
+	},
+
+	"86":{
+         "character":"輝度",
+         "partOfSpeech":0,
+         "rome":"きど",
+         "translate":"辉度，亮度。"
+	},
+
+	"87":{
+         "character":"フルカラー",
+         "partOfSpeech":0,
+         "translate":"【英】fullcolor ;全色，所有顔色。"
+	},
+
+	"88":{
+         "character":"バックライト",
+         "partOfSpeech":0,
+         "translate":"【英】backlight ;1.（舞台）后照光，后退光，逆光，逆光照明。2.液晶显示屏用背光源。"
+	},
+
+   "89":{
+         "character":"レタス",
+         "partOfSpeech":0,
+         "translate":"【英】lettuce；生菜。叶用莴苣。"
+   },
+
+   "90":{
+         "character":"ビタミン",
+         "partOfSpeech":0,
+         "translate":"【英】Vitamin；维他命，维生素。"
+   },
+
+   "91":{
+         "character":"スーパー",
+         "partOfSpeech":0,
+         "translate":"【英】super；1.超，上，高级，超级。2.超市。"
+   },
+
+   "92":{
+         "character":"ショーケース",
+         "partOfSpeech":0,
+         "translate":"【英】showcase ;陈列橱，玻璃柜。"
+   },
+
+   "93":{
+         "character":"見方",
+         "partOfSpeech":0,
+         "rome":"みかた",
+         "translate":"1.看事物的立场。2.见解，看法；想法。3.看法。"
+   },
+
+   "94":{
+         "character":"開店休業",
+         "partOfSpeech":0,
+         "rome":"かいてんきゅうぎょう",
+         "translate":"开门停业，开门营业没有顾客。"
+   },
+
+   "95":{
+         "character":"取れたて",
+         "partOfSpeech":0,
+         "rome":"とれたて",
+         "translate":"新摘，刚摘"
+   },
+
+   "96":{
+         "character":"思いやり",
+         "partOfSpeech":0,
+         "rome":"おもいやり",
+         "translate":"关怀，体谅，同情，体贴。"
+   },
+
+   "97":{
+         "character":"リビングルーム",
+         "partOfSpeech":0,
+         "translate":"【英】living room；生活间，起居室。"
+   },
+
+   "98":{
+         "character":"就活",
+         "partOfSpeech":0,
+         "rome":"しゅうかつ",
+         "translate":"'就职活动'的简称。指大学生等为了就职而收集资料、参加考试等的活动。"
+   },
+
+   "99":{
+         "character":"大卒者",
+         "partOfSpeech":0,
+         "rome":"だいそつしゃ",
+         "translate":"大学毕业生。"
+   }
+}

@@ -1,0 +1,664 @@
+{
+   "0":{
+    	  "character":"道のり",
+        "partOfSpeech":0,
+        "rome":"みちのり",
+        "translate":"路程，距离。"
+   },
+
+   "1":{
+        "character":"イグサ",
+        "partOfSpeech":0,
+        "translate":"灯心草、蔺草"
+    },
+
+    "2":{
+        "character":"スポンジ",
+        "partOfSpeech":0,
+        "translate":"【英】 sponge ;1.海绵。海绵体。海绵制成的仅剩角质骨骼之物，因多孔而极富吸水性。2.搓澡用的海绵揩。海绵状制品。模仿海绵制成的橡胶，合成树脂制品。"
+    },
+
+    "3":{
+        "character":"披露目",
+        "partOfSpeech":0,
+        "rome":"ひろめ",
+        "translate":"宣传，披露。"
+    },
+
+    "4":{
+         "character":"発泡スチロール",
+         "partOfSpeech":0,
+         "rome":"はっぽうスチロール",
+         "translate":"泡沫苯乙烯，多孔苯乙烯。可用于保温容器、防护用材料。"
+    },
+
+    "5":{
+         "character":"蓋",
+         "partOfSpeech":0,
+         "rome":"ふた",
+         "translate":"盖儿，盖子"
+    },
+
+    "6":{
+         "character":"レンタカー",
+         "partOfSpeech":0,
+         "translate":"【英】rent-a-car ;租车，租用汽车，向汽车租赁公司承租的汽车。"
+    },
+
+    "7":{
+        "character":"ペルシャ",
+        "partOfSpeech":0,
+        "translate":"【英】persia ;1.波斯。伊朗的旧称。1935年改名为伊朗。2.波斯猫。该品种是在阿富汗土著长毛猫的基础上，同土耳其或亚美尼亚地区的安哥拉猫杂交培育而成。"
+    },
+
+    "8":{
+        "character":"インド",
+        "partOfSpeech":0,
+        "translate":"【英】india ;印度。"
+    },
+
+    "9":{
+        "character":"ウルムチ",
+        "partOfSpeech":0,
+        "translate":"乌鲁木齐"
+    },
+
+   "10":{
+         "character":"縁・縁り・所縁",
+         "partOfSpeech":0,
+         "rome":"ゆかり",
+         "translate":"因缘，关系"
+   },
+
+    "11":{
+         "character":"品々",
+         "partOfSpeech":0,
+         "rome":"しなじな",
+         "translate":"1.各种物品（或种类）。2.各个等级（阶级）。"
+    },
+
+    "12":{
+         "character":"ガラス",
+         "partOfSpeech":0,
+         "translate":"【荷】glas ;玻璃；光玻璃。"
+    },
+
+    "13":{
+         "character":"イラン",
+         "partOfSpeech":0,
+         "translate":"【英】Iran ;伊朗。"
+    },
+
+    "14":{
+         "character":"駱駝",
+         "partOfSpeech":0,
+         "rome":"らくだ",
+         "translate":"1.骆驼。2.（织物）驼绒。"
+    },
+
+    "15":{
+         "character":"細工",
+         "partOfSpeech":0,
+         "rome":"さいく",
+         "translate":"1.手工艺，工艺品。2.想办法，耍花招。"
+    },
+
+    "16":{
+         "character":"アフリカ",
+         "partOfSpeech":0,
+         "translate":"【英】 Africa；非洲。"
+    },
+
+    "17":{
+         "character":"行き来",
+         "partOfSpeech":0,
+         "rome":"いきき・ゆきき",
+         "translate":"来去，来往"
+    },
+
+    "18":{
+         "character":"ローマ",
+         "partOfSpeech":0,
+         "translate":"【英】Roma；罗马，意大利首都。"
+    },
+
+    "19":{
+         "character":"オアシス",
+         "partOfSpeech":0,
+         "translate":"【英】oasis ;绿洲。"
+    },
+
+    "20":{
+         "character":"ウイグル",
+         "partOfSpeech":0,
+         "translate":"维吾尔族"
+    },
+
+    "21":{
+         "character":"ユーラシア",
+         "partOfSpeech":0,
+         "translate":"【英】Eurasia ;欧亚（大陆）。"
+   },
+
+    "22":{
+         "character":"ステップ",
+         "partOfSpeech":0,
+         "translate":"【英】step;1.踏板，阶磴。2.舞步。3.阶段。"
+    },
+
+    "23":{
+         "character":"アラビア",
+         "partOfSpeech":0,
+         "translate":"【英】Arabia ;阿拉伯。亚洲大陆西南部，为红海、波斯湾、印度洋所围的半岛。中央部分多沙漠。居民大部分为阿拉伯人。伊斯兰教的中心地区。"
+    },
+
+    "24":{
+         "character":"泊まり掛け",
+         "partOfSpeech":0,
+         "rome":"とまりがけ",
+         "translate":"(出门时)预定在去处住上一宿"
+    },
+
+    "25":{
+         "character":"ギリシャ",
+         "partOfSpeech":0,
+         "translate":"【拉丁语】（Graecia）;希腊"
+    },
+
+    "26":{
+         "character":"拠点",
+         "partOfSpeech":0,
+         "rome":"きょてん",
+         "translate":"据点，基地；依据。"
+   },
+
+    "27":{
+         "character":"トルファン",
+         "partOfSpeech":0,
+         "translate":"吐魯番"
+   },
+
+    "28":{
+         "character":"ロマン",
+         "partOfSpeech":0,
+         "translate":"【仏】roman ；1.长篇小说〔故事〕，浪漫史，传奇。2.梦，浪漫。浪漫色彩。"
+    },
+
+    "29":{
+         "character":"パンダ",
+         "partOfSpeech":0,
+         "translate":"【英】panda；熊猫。"
+    },
+
+    "30":{
+         "character":"嫁さん",
+         "partOfSpeech":0,
+         "rome":"よめさん",
+         "translate":"（多称呼他人的）新娘，妻子。"
+    },
+
+    "31":{
+         "character":"乗り気",
+         "partOfSpeech":0,
+         "rome":"のりき",
+         "translate":"起劲，感兴趣，热心。"
+    },
+
+    "32":{
+         "character":"ジェットコースター",
+         "partOfSpeech":0,
+         "translate":"1.【英】jet coaster ;（游乐园里的）云霄飞车（roller coaster），轨道飞车，快速滑行车。（遊園地にある乗り物の一種。急な起伏やカーブのあるレール上を高速で走る遊戯用の列車。）2.同：ローラーコースター"
+    },
+
+    "33":{
+         "character":"赤ちゃん",
+         "partOfSpeech":0,
+         "rome":"あかちゃん",
+         "translate":"小宝宝，小宝贝，小娃娃，婴儿。"
+    },
+
+    "34":{
+         "character":"仕草",
+         "partOfSpeech":0,
+         "rome":"しぐさ",
+         "translate":"1.做派，做功，身段，表情。2.动作，举止，态度。"
+    },
+
+    "35":{
+         "character":"お猪口",
+         "partOfSpeech":0,
+         "rome":"おちょこ",
+         "translate":"酒盅，小瓷酒杯。"
+    },
+
+    "36":{
+         "character":"ジャイアント",
+         "partOfSpeech":0,
+         "translate":"【英】giant ;巨人，巨物，怪物。"
+    },
+
+    "37":{
+         "character":"シンボルマーク",
+         "partOfSpeech":0,
+         "translate":"象征性标记，象征性图案"
+    },
+
+    "38":{
+         "character":"捻出",
+         "partOfSpeech":0,
+         "rome":"ねんしゅつ",
+         "translate":"1.想出。2.挤出，筹措出来。"
+    },
+
+    "39":{
+         "character":"愛嬌・愛敬",
+         "partOfSpeech":0,
+         "rome":"あいきょう",
+         "translate":"1.和蔼可亲，可爱之处。2.殷勤。3.（卖货送的）小赠品。"
+    },
+
+    "40":{
+         "character":"洞窟",
+         "partOfSpeech":0,
+         "rome":"どうくつ・ほらあな",
+         "translate":"洞窟，洞穴。"
+    },
+
+    "41":{
+         "character":"行方",
+         "partOfSpeech":0,
+         "rome":"ゆくえ",
+         "translate":"1.去向，目的地，下落，行踪。2.将来。"
+    },
+
+    "42":{
+         "character":"かかりっきり",
+         "partOfSpeech":0,
+         "translate":"一直在（做某事）"
+    },
+
+    "43":{
+         "character":"片時",
+         "partOfSpeech":0,
+         "rome":"かたとき",
+         "translate":"一刻，片刻，瞬间。"
+    },
+
+    "44":{
+         "character":"見世物",
+         "partOfSpeech":0,
+         "rome":"みせもの",
+         "translate":"1.出洋相，当众出丑，耍活宝，被看笑话。2.杂耍，把戏，杂技，技巧节目，稀罕物或曲艺、戏法儿等让人看的演出节目。"
+    },
+
+    "45":{
+         "character":"剥製",
+         "partOfSpeech":0,
+         "rome":"はくせい",
+         "translate":"剥制（标本）"
+    },
+
+    "46":{
+         "character":"英知・叡智・叡知",
+         "partOfSpeech":0,
+         "rome":"えいち",
+         "translate":"睿智，才智，有洞察力。"
+    },
+
+    "47":{
+         "character":"愛情",
+         "partOfSpeech":0,
+         "rome":"あいじょう",
+         "translate":"1.爱情，爱恋之情。恋慕异性的心情。2.爱心。从心里觉得某人或某物很重要、很宝贵的心情，慈爱（怜爱、疼爱）的心情。"
+    },
+
+    "48":{
+         "character":"真っ只中",
+         "partOfSpeech":0,
+         "rome":"まっただなか",
+         "translate":"1.正当中，正中央。2.正盛时。"
+    },
+
+    "49":{
+         "character":"団欒",
+         "partOfSpeech":0,
+         "rome":"だんらん",
+         "translate":"团栾，团圆，团聚。人们聚在一起欢度时光。"
+    },
+
+    "50":{
+         "character":"行事",
+         "partOfSpeech":0,
+         "rome":"ぎょうじ",
+         "translate":"仪式；活动。"
+    },
+
+    "51":{
+         "character":"雑煮",
+         "partOfSpeech":0,
+         "rome":"ぞうに",
+         "translate":"杂煮。煮年糕汤。烩年糕。"
+    },
+
+    "52":{
+         "character":"着物",
+         "partOfSpeech":0,
+         "rome":"きもの",
+         "translate":"衣服；和服。"
+    },
+
+    "53":{
+         "character":"改札",
+         "partOfSpeech":0,
+         "rome":"かいさつ",
+         "translate":"检（剪）票。"
+    },
+
+    "54":{
+         "character":"ツール",
+         "partOfSpeech":0,
+         "translate":"【英】tool;工具，刀具。"
+    },
+
+    "55":{
+         "character":"エピソード",
+         "partOfSpeech":0,
+         "translate":"【英】episode；插曲；花絮，轶事；轶闻；插话；间调。"
+    },
+
+    "56":{
+         "character":"酷評",
+         "partOfSpeech":0,
+         "rome":"こくひょう",
+         "translate":"严厉批评。"
+    },
+
+    "57":{
+         "character":"仲間入り",
+         "partOfSpeech":0,
+         "rome":"なかまいり",
+         "translate":"参加到一伙当中，入伙，合伙，加入。"
+    },
+
+   "58":{
+         "character":"下宿",
+         "partOfSpeech":0,
+         "rome":"げしゅく",
+         "translate":"1.寄宿在别人家中的房间里，租房间住，住公寓。2.供膳宿的公寓。"
+   },
+
+
+    "59":{
+         "character":"平生",
+         "partOfSpeech":0,
+         "rome":"へいぜい",
+         "translate":"平日，平素，平时。"
+    },
+
+    "60":{
+         "character":"セルフサービス",
+         "partOfSpeech":0,
+         "translate":"【英】self-service;购物或饮食等自助式，自选式。"
+    },
+
+    "61":{
+         "character":"方角",
+         "partOfSpeech":0,
+         "rome":"ほうがく",
+         "translate":"1.方位。2.方向。"
+    },
+
+    "62":{
+         "character":"手作り",
+         "partOfSpeech":0,
+         "rome":"てづくり",
+         "translate":"自己做，手制。"
+    },
+
+    "63":{
+         "character":"生粋",
+         "partOfSpeech":0,
+         "rome":"きっすい",
+         "translate":"纯粹；地道。"
+    },
+
+    "64":{
+         "character":"ウェイトレス",
+         "partOfSpeech":0,
+         "translate":"【英】waitress ;女服务生。"
+    },
+
+    "65":{
+         "character":"非常勤講師",
+         "partOfSpeech":0,
+         "rome":"ひじょうきんこうし",
+         "translate":"外聘教师"
+    },
+
+    "66":{
+         "character":"月給",
+         "partOfSpeech":0,
+         "rome":"げっきゅう",
+         "translate":"（一个月的）工资，薪水，月薪。"
+    },
+
+    "67":{
+         "character":"金詰り",
+         "partOfSpeech":0,
+         "rome":"かねづまり",
+         "translate":"手头拮据，经济拮据，手头紧张。"
+    },
+
+    "68":{
+         "character":"オムレツ",
+         "partOfSpeech":0,
+         "translate":"【仏】omelette；菜肉蛋卷，煎鸡蛋卷。"
+    },
+
+    "69":{
+         "character":"勘定",
+         "partOfSpeech":0,
+         "rome":"かんじょう",
+         "translate":"1.数，计数，计算。2.算账，计算收支。3.账，账款；账目；账单；户头，科目；结账，付款。4.考虑；估计；顾及。"
+    },
+
+    "70":{
+         "character":"人差し指",
+         "partOfSpeech":0,
+         "rome":"ひとさしゆび",
+         "translate":"食指"
+    },
+
+    "71":{
+         "character":"底冷え",
+         "partOfSpeech":0,
+         "rome":"そこびえ",
+         "translate":"寒冷彻骨"
+    },
+
+    "72":{
+         "character":"湯気",
+         "partOfSpeech":0,
+         "rome":"ゆげ",
+         "translate":"热气，蒸汽。"
+    },
+
+    "73":{
+         "character":"瞳",
+         "partOfSpeech":0,
+         "rome":"ひとみ",
+         "translate":"瞳孔，瞳仁儿；眼珠子，眼睛。"
+    },
+
+    "74":{
+         "character":"学芸",
+         "partOfSpeech":0,
+         "rome":"がくげい",
+         "translate":"学业和技艺，文艺。"
+    },
+
+    "75":{
+         "character":"スケール",
+         "partOfSpeech":0,
+         "translate":"【英】scale；1.规模程度，度量大小。2.图尺，标尺，标度。测量长度、角度、浓淡的器具，地图或图纸的比例尺刻度。3.秤盘。4.（音乐）音阶。5.锅炉内侧的水垢6.钢材表面的黑色氧化铁"
+    },
+
+    "76":{
+         "character":"行きずり",
+         "partOfSpeech":0,
+         "rome":"ゆきずり",
+         "translate":"迎面错过，偶然路，路过。"
+    },
+
+    "77":{
+         "character":"スピーチコンテスト",
+         "partOfSpeech":0,
+         "translate":"【英】speech contest；讲演比赛"
+    },
+
+    "78":{
+         "character":"優勝者",
+         "partOfSpeech":0,
+         "rome":"ゆうしょうしゃ",
+         "translate":"优胜者，冠军。"
+    },
+
+    "79":{
+         "character":"司会",
+         "partOfSpeech":0,
+         "rome":"しかい",
+         "translate":"主持会议，掌握会场（的人）。"
+    },
+
+    "80":{
+         "character":"本選",
+         "partOfSpeech":0,
+         "rome":"ほんせん",
+         "translate":"(比赛等的)正式选拔,正式评选,最后评选"
+    },
+
+    "81":{
+         "character":"アップロード",
+         "partOfSpeech":0,
+         "translate":"【英】upload ;上传。"
+    },
+
+    "82":{
+         "character":"添付",
+         "partOfSpeech":0,
+         "rome":"てんぷ",
+         "translate":"添上，付上；（民法上）添附，亦称“附和”。"
+    },
+
+    "83":{
+         "character":"吹き替え",
+         "partOfSpeech":0,
+         "rome":"ふきかえ",
+         "translate":"1.回炉,重铸。2.代演,替角。3.配音。4.替身木偶。"
+    },
+
+    "84":{
+         "character":"翻訳",
+         "partOfSpeech":0,
+         "rome":"ほんやく",
+         "translate":"1.翻译；笔译。2.翻译的东西,译本。"
+    },
+
+    "85":{
+         "character":"ストーリー",
+         "partOfSpeech":0,
+         "translate":"【英】story ;1.故事，小说。2.（小说、电影、戏剧的）情节。"
+    },
+
+    "86":{
+         "character":"レベル",
+         "partOfSpeech":0,
+         "translate":"level ;水平仪；水准，标准；级别，等级。"
+    },
+
+    "87":{
+         "character":"感心",
+         "partOfSpeech":0,
+         "rome":"かんしん",
+         "translate":"1.钦佩，赞佩，佩服。2.值得赞美，应该夸奖。3.令人吃惊。"
+    },
+
+    "88":{
+         "character":"目下",
+         "partOfSpeech":0,
+         "rome":"めした",
+         "translate":"部下，属下；后辈，晚辈。"
+    },
+
+   "89":{
+         "character":"ブラッシュアップ",
+         "partOfSpeech":0,
+         "translate":"【英】brush up ;擦亮。刷新。打扮。复习。精益求精。"
+   },
+
+   "90":{
+         "character":"清聴",
+         "partOfSpeech":0,
+         "rome":"せいちょう",
+         "translate":"垂闻，垂听，倾听。"
+   },
+
+   "91":{
+         "character":"一説",
+         "partOfSpeech":0,
+         "rome":"いっせつ",
+         "translate":"1.一说，一种说法。2.某种，另一种说法。3.一种传说，一说，一种说法，某种说法，另一种说法。"
+   },
+
+   "92":{
+         
+   },
+
+   "93":{
+         "character":"見方",
+         "partOfSpeech":0,
+         "rome":"みかた",
+         "translate":"1.看事物的立场。2.见解，看法；想法。3.看法。"
+   },
+
+   "94":{
+         "character":"開店休業",
+         "partOfSpeech":0,
+         "rome":"かいてんきゅうぎょう",
+         "translate":"开门停业，开门营业没有顾客。"
+   },
+
+   "95":{
+         "character":"取れたて",
+         "partOfSpeech":0,
+         "rome":"とれたて",
+         "translate":"新摘，刚摘"
+   },
+
+   "96":{
+         "character":"思いやり",
+         "partOfSpeech":0,
+         "rome":"おもいやり",
+         "translate":"关怀，体谅，同情，体贴。"
+   },
+
+   "97":{
+         "character":"リビングルーム",
+         "partOfSpeech":0,
+         "translate":"【英】living room；生活间，起居室。"
+   },
+
+   "98":{
+         "character":"就活",
+         "partOfSpeech":0,
+         "rome":"しゅうかつ",
+         "translate":"'就职活动'的简称。指大学生等为了就职而收集资料、参加考试等的活动。"
+   },
+
+   "99":{
+         "character":"大卒者",
+         "partOfSpeech":0,
+         "rome":"だいそつしゃ",
+         "translate":"大学毕业生。"
+   }
+}

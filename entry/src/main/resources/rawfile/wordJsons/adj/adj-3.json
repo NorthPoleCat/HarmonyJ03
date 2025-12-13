@@ -1,0 +1,796 @@
+{
+    "0": {
+         "character":"高度",
+         "partOfSpeech":2,
+         "rome":"こうど",
+         "translate":"1.高度，海拔。2.角，距离，仰角。3.高度，高级，高速度。",
+         "deformation":[]
+    },
+
+    "1": {
+         "character":"広大",
+         "partOfSpeech":2,
+         "rome":"こうだい",
+         "translate":"广大，宏大。",
+         "deformation":[]
+    },
+
+	"2": {
+         "character":"複雑",
+         "partOfSpeech":2,
+         "rome":"ふくざつ",
+         "translate":"复杂。结构或关系错综繁杂。",
+         "deformation":[]
+	},
+
+	"3": {
+         "character":"エキゾチック",
+         "partOfSpeech":2,
+         "translate":"【英】exotic ;异国情调，外国风味。",
+         "deformation":[]
+   },
+
+	"4": {
+         "character":"有数",
+         "partOfSpeech":2,
+         "rome":"ゆうすう",
+         "translate":"有数，屈指可数，为数不多。",
+         "deformation":[]
+   },
+
+	"5": {
+         "character":"壮大",
+         "partOfSpeech":2,
+         "rome":"そうだい",
+         "translate":"雄壮，宏大。",
+         "deformation":[]
+   },
+
+    "6": {
+         "character":"よくよく",
+         "partOfSpeech":2,
+         "isAdv":1,
+         "translate":"【副词】1.好好地，认真地。仔仔细细地。2.实在万不得已。此外别无他法。【形容动词/ナ形容词】慎重的样子，战战兢兢的样子。",
+         "deformation":[]
+   },
+
+    "7": {
+         "character":"大好き",
+         "partOfSpeech":2,
+         "rome":"だいすき",
+         "translate":"顶喜欢，非常喜爱，最爱好。",
+         "deformation":[]
+   },
+
+    "8": {
+         "character":"生意気",
+         "partOfSpeech":2,
+         "rome":"なまいき",
+         "translate":"自大，傲慢，不逊，臭美；神气活现；狂妄。",
+         "deformation":[]
+   },
+
+    "9": {
+        "character":"希少",
+        "partOfSpeech":2,
+        "rome":"きしょう",
+        "translate":"稀少，稀罕，罕见。",
+        "deformation":[]
+   },
+
+    "10": {
+         "character":"定か",
+         "partOfSpeech":2,
+         "rome":"さだか",
+         "translate":"清楚；明确，确实。",
+         "deformation":[]
+   },
+
+    "11": {
+         "character":"極端",
+         "partOfSpeech":2,
+         "rome":"きょくたん",
+         "translate":"极限；极端。",
+         "deformation":[]
+   },
+
+    "12": {
+         "character":"丸っこい",
+         "partOfSpeech":1,
+         "rome":"まるっこい",
+         "translate":"圆圆的，溜圆的。",
+         "deformation":[]
+   },
+
+    "13": {
+         "character":"無邪気",
+         "partOfSpeech":2,
+         "rome":"むじゃき",
+         "translate":"1.天真无邪，单纯，天真，纯朴，老实，听话。2.天真烂漫，幼稚，孩子气。",
+         "deformation":[]
+   },
+
+    "14": {
+         "character":"散り散り",
+         "partOfSpeech":2,
+         "rome":"ちりぢり",
+         "translate":"四散，离散，分散",
+         "deformation":[]
+   },
+
+    "15": {
+         "character":"満たない",
+         "partOfSpeech":1,
+         "rome":"みたない",
+         "translate":"没有达到的，未满的。",
+         "deformation":[]
+   },
+
+    "16": {
+         "character":"難儀",
+         "partOfSpeech":2,
+         "rome":"なんぎ",
+         "translate":"1.困难；麻烦。2.痛苦；苦恼。",
+         "deformation":[]
+   },
+
+    "17": {
+         "character":"並大抵",
+         "partOfSpeech":2,
+         "rome":"なみたいてい",
+         "translate":"（下接否定）（不）一般，（不）普通。",
+         "deformation":[]
+   },
+
+    "18": {
+         "character":"悲惨",
+         "partOfSpeech":2,
+         "rome":"ひさん",
+         "translate":"悲惨，凄惨。",
+         "deformation":[]
+   },
+
+    "19": {
+         "character":"無節操",
+         "partOfSpeech":2,
+         "rome":"むせっそう",
+         "translate":"无节操，没有气节操守",
+         "deformation":[]
+   },
+
+    "20": {
+         "character":"たわいない",
+         "partOfSpeech":1,
+         "translate":"不老成；傻乎乎的。邋遢的。没有反应的。纯真的；不省人事",
+         "deformation":[]
+   },
+
+    "21": {
+         "character":"自然",
+         "partOfSpeech":2,
+         "isAdv":1,
+         "rome":"しぜん",
+         "translate":"【名词】1.人类的制造物以外的一切物质，也指这些物质构成的世界。尤其指山川草木等。自然，自然界；未经过人工的，事物本来的状态。自然。2.未经过人工的，事物本来的状态。自然。【形容动词/ナ形容词】本来面目毫不造作的样子。自然，质朴。【副词】不故意造作。也不经人工的样子。在进展上顺其自然。自然。",
+         "deformation":[]
+   },
+
+    "22": {
+         "character":"貴重",
+         "partOfSpeech":2,
+         "rome":"きちょう",
+         "translate":"贵重；珍贵。",
+         "deformation":[]
+   },
+
+    "23": {
+         "character":"信じがたい",
+         "partOfSpeech":1,
+         "rome":"しんじがたい",
+         "translate":"难以相信。",
+         "deformation":[]
+   },
+
+    "24": {
+         "character":"平和",
+         "partOfSpeech":2,
+         "rome":"へいわ",
+         "translate":"和平。平静。",
+         "deformation":[]
+   },
+
+    "25": {
+         "character":"独善的",
+         "partOfSpeech":2,
+         "rome":"どくぜんてき",
+         "translate":"自以为是，孤芳自赏",
+         "deformation":[]
+   },
+
+    "26": {
+         "character":"謙虚",
+         "partOfSpeech":2,
+         "rome":"けんきょ",
+         "translate":"谦虚",
+         "deformation":[]
+   },
+
+    "27": {
+         "character":"惨め",
+         "partOfSpeech":2,
+         "rome":"みじめ",
+         "translate":"惨，凄惨，悲惨，惨痛。",
+         "deformation":[]
+   },
+
+    "28": {
+         "character":"仕方ない",
+         "partOfSpeech":1,
+         "rome":"しかたない",
+         "translate":"没办法，不得已，无可奈何。",
+         "deformation":[]
+   },
+
+    "29": {
+         "character":"貧相",
+         "partOfSpeech":2,
+         "rome":"ひんそう",
+         "translate":"贫寒相，贫寒的相貌。",
+         "deformation":[]
+   },
+
+    "30": {
+         "character":"贅沢",
+         "partOfSpeech":2,
+         "rome":"ぜいたく",
+         "translate":"1.奢侈，奢华；浪费；铺张。2.过分讲究，过分的要求，奢望。3.实现了所能期望的最好状态，在此之上多做要求是贪得无厌了。奢侈。",
+         "deformation":[]
+   },
+
+    "31": {
+         "character":"余計",
+         "partOfSpeech":2,
+         "rome":"よけい",
+         "translate":"1.多余，剩下。2.多余，无用。3.富余，多余。4.更多，更加，格外，分外。",
+         "deformation":[]
+   },
+
+    "32": {
+         "character":"貧しい",
+         "partOfSpeech":1,
+         "rome":"まずしい",
+         "translate":"贫穷的；贫乏的；粗劣的。",
+         "deformation":[]
+   },
+
+    "33": {
+         "character":"ひもじい",
+         "partOfSpeech":1,
+         "translate":"饿，饥饿",
+         "deformation":[]
+   },
+
+    "34": {
+         "character":"有難い",
+         "partOfSpeech":1,
+         "rome":"ありがたい",
+         "translate":"1.值得高兴，值得感谢，不胜感谢。2.尊贵，可贵，难得一见的。",
+         "deformation":[]
+   },
+
+    "35": {
+         "character":"辛い",
+         "partOfSpeech":1,
+         "rome":"つらい",
+         "translate":"1.辛苦的，艰苦的，吃不消的，身心上感到苦痛。2.薄情的，残忍的，冷酷的，待人处事没有同情心的。3.为难的，困惑的，不知如何是好。",
+         "deformation":[]
+   },
+
+    "36": {
+         "character":"さりげない ",
+         "partOfSpeech":1,
+         "translate":"若无其事，毫不在意。",
+         "deformation":[]
+   },
+
+    "37": {
+         "character":"親切",
+         "partOfSpeech":2,
+         "rome":"しんせつ",
+         "translate":"亲切，恳切，好心。",
+         "deformation":[]
+   },
+
+    "38": {
+         "character":"喧しい",
+         "partOfSpeech":1,
+         "rome":"やかましい",
+         "translate":"1.吵闹，嘈杂；喧闹，喧嚣，喧嚷。2.挑剔的。吹毛求疵的。严厉的。严格的。3.议论纷纷的。轰动一时的。",
+         "deformation":[]
+   },
+
+    "39": {
+         "character":"煌びやか",
+         "partOfSpeech":2,
+         "rome":"きらびやか",
+         "translate":"光辉灿烂，灿烂夺目，华丽。",
+         "deformation":[]
+    },
+
+    "40": {
+         "character":"平凡",
+         "partOfSpeech":2,
+         "rome":"へいぼん",
+         "translate":"平凡",
+         "deformation":[]
+    },
+
+    "41": {
+         "character":"気の毒",
+         "partOfSpeech":2,
+         "rome":"きのどく",
+         "translate":"1.（感到）可怜，悲惨。2.对不起，过意不去。",
+         "deformation":[]
+   },
+
+    "42": {
+         "character":"安易",
+         "partOfSpeech":2,
+         "rome":"あんい",
+         "translate":"容易的；不费劲的，马马虎虎的。",
+         "deformation":[]
+    },
+
+    "43": {
+         "character":"御尤も",
+         "partOfSpeech":2,
+         "rome":"ごもっとも",
+         "translate":"「もっとも」的礼貌语。肯定，理所当然。",
+         "deformation":[]
+   },
+
+    "44": {
+         "character":"有利",
+         "partOfSpeech":2,
+         "rome":"ゆうり",
+         "translate":"1.有利。2.时机好，形势好。",
+         "deformation":[]
+   },
+
+    "45": {
+         "character":"正しい",
+         "partOfSpeech":1,
+         "rome":"ただしい",
+         "translate":"1.正确，对。确切，合理。2.正，正当，正直。3.端正，周正，整体，雅正。4.正，正统。合情合理，来理清楚。",
+         "deformation":[]
+   },
+
+    "46": {
+         "character":"不愉快",
+         "partOfSpeech":2,
+         "rome":"ふゆかい",
+         "translate":"不愉快，不痛快，不舒服，不高兴。",
+         "deformation":[]
+   },
+
+    "47": {
+         "character":"陽気",
+         "partOfSpeech":2,
+         "rome":"ようき",
+         "translate":"1.季节，时令。2.阳气。3.开朗，朝气蓬勃。",
+         "deformation":[]
+   },
+
+    "48": {
+         "character":"稀・希",
+         "partOfSpeech":2,
+         "rome":"まれ",
+         "translate":"稀少，稀罕，稀奇。",
+         "deformation":[]
+   },
+
+    "49": {
+         
+   },
+
+    "50": {
+         "character":"駄目",
+         "partOfSpeech":2,
+         "rome":"だめ",
+         "translate":"【名・形容动词】1.无用。白费。不成。2.不行，不许。3.不顶用，不起作用。4.无望。不行。处在恶劣的状态中。",
+         "deformation":[]
+   },
+
+    "51": {
+         "character":"豊富",
+         "partOfSpeech":2,
+         "rome":"ほうふ",
+         "translate":"丰富。丰足，富有。",
+         "deformation":[]
+   },
+
+    "52": {
+         "character":"間接的",
+         "partOfSpeech":2,
+         "rome":"かんせつてき",
+         "translate":"间接的。",
+         "deformation":[]
+   },
+
+    "53": {
+         "character":"不可欠",
+         "partOfSpeech":2,
+         "rome":"ふかけつ",
+         "translate":"不可缺少，必需，必须。",
+         "deformation":[]
+   },
+
+    "54": {
+         "character":"物質的",
+         "partOfSpeech":2,
+         "rome":"ぶっしつてき",
+         "translate":"物质的，物质方面的，金钱方面的。",
+         "deformation":[]
+   },
+
+    "55": {
+         "character":"容易",
+         "partOfSpeech":2,
+         "rome":"ようい",
+         "translate":"容易，简单。",
+         "deformation":[]
+   },
+
+    "56": {
+         "character":"膨大",
+         "partOfSpeech":2,
+         "rome":"ぼうだい",
+         "translate":"肿胀，肿大，膨胀，庞大，巨大。",
+         "deformation":[]
+   },
+
+    "57": {
+         "character":"持続的",
+         "partOfSpeech":2,
+         "rome":"じぞくてき",
+         "translate":"可持续，持续性的。",
+         "deformation":[]
+   },
+
+    "58": {
+         "character":"可能",
+         "partOfSpeech":2,
+         "rome":"かのう",
+         "translate":"可能",
+         "deformation":[]
+   },
+
+    "59": {
+         "character":"無駄",
+         "partOfSpeech":2,
+         "rome":"むだ",
+         "translate":"徒劳，无用，无益，白搭。",
+         "deformation":[]
+    },
+
+    "60": {
+         "character":"細かい",
+         "partOfSpeech":1,
+         "rome":"こまかい",
+         "translate":"小，细，零碎；详细，微细，入微，精密，仔细；吝啬，花钱精打细算。",
+         "deformation":[]
+    },
+
+    "61": {
+         "character":"自動的",
+         "partOfSpeech":2,
+         "rome":"じどうてき",
+         "translate":"自动的，自发的；自动，无条件。",
+         "deformation":[]
+    },
+
+    "62": {
+         "character":"半永久的",
+         "partOfSpeech":2,
+         "rome":"はんえいきゅうてき",
+         "translate":"半永久性的",
+         "deformation":[]
+    },
+
+    "63": {
+         "character":"漠然",
+         "partOfSpeech":2,
+         "isAdv":1,
+         "rome":"ばくぜん",
+         "translate":"含混，含糊；笼统。",
+         "deformation":[]
+    },
+
+    "64": {
+         "character":"密接",
+         "partOfSpeech":2,
+         "rome":"みっせつ",
+         "translate":"1.密切。2.密接，紧连。",
+         "deformation":[]
+    },
+
+    "65": {
+         "character":"清々しい",
+         "partOfSpeech":1,
+         "rome":"すがすがしい",
+         "translate":"神清气爽的，清爽的。",
+         "deformation":[]
+    },
+
+    "66": {
+         "character":"瑞々しい",
+         "partOfSpeech":1,
+         "rome":"みずみずしい",
+         "translate":"水灵，鲜嫩，清新，娇艳美丽。",
+         "deformation":[]
+    },
+
+    "67": {
+         "character":"適度",
+         "partOfSpeech":2,
+         "rome":"てきど",
+         "translate":"适度，适当，程度恰好。",
+         "deformation":[]
+    },
+
+    "68": {
+         "character":"純粋",
+         "partOfSpeech":2,
+         "rome":"じゅんすい",
+         "translate":"1.纯净。2.完全。3.纯粹。",
+         "deformation":[]
+    },
+
+    "69": {
+         "character":"身近",
+         "partOfSpeech":2,
+         "rome":"みぢか",
+         "translate":"切身；身边。",
+         "deformation":[]
+    },
+
+    "70": {
+         "character":"同様",
+         "partOfSpeech":2,
+         "rome":"どうよう",
+         "translate":"同样，一个样。",
+         "deformation":[]
+    },
+
+    "71": {
+         "character":"主",
+         "partOfSpeech":2,
+         "rome":"おも",
+         "translate":"主要；第一；同“重”。",
+         "deformation":[]
+    },
+
+    "72": {
+         "character":"公正",
+         "partOfSpeech":2,
+         "rome":"こうせい",
+         "translate":"公正，公平，公允，不偏。",
+         "deformation":[]
+    },
+
+    "73": {
+         "character":"無責任",
+         "partOfSpeech":2,
+         "rome":"むせきにん",
+         "translate":"1.缺乏责任感。2.没有责任，不负责任。",
+         "deformation":[]
+    },
+
+    "74": {
+         "character":"人騒がせ",
+         "partOfSpeech":2,
+         "rome":"ひとさわがせ",
+         "translate":"（无故）惊扰别人。",
+         "deformation":[]
+    },
+
+    "75": {
+         "character":"根強い",
+         "partOfSpeech":1,
+         "rome":"ねづよい",
+         "translate":"根深蒂固，坚忍不拔，顽强。",
+         "deformation":[]
+    },
+
+    "76": {
+         "character":"依然",
+         "partOfSpeech":2,
+         "isAdv":1,
+         "rome":"いぜん",
+         "translate":"依然，仍然，仍旧，照旧。",
+         "deformation":[]
+    },
+
+    "77": {
+         "character":"基本的",
+         "partOfSpeech":2,
+         "rome":"きほんてき",
+         "translate":"基本的。",
+         "deformation":[]
+    },
+
+    "78": {
+         "character":"明らか",
+         "partOfSpeech":2,
+         "rome":"あきらか",
+         "translate":"1.明亮。2.清楚状；没有疑问。3.精通学问；通晓道理。4.明朗；开朗。",
+         "deformation":[]
+    },
+
+    "79": {
+         "character":"無関係",
+         "partOfSpeech":2,
+         "rome":"むかんけい",
+         "translate":"无关，没关系。",
+         "deformation":[]
+    },
+
+    "80": {
+         "character":"不明",
+         "partOfSpeech":2,
+         "rome":"ふめい",
+         "translate":"1.不详，不明。2.蠢，无能。",
+         "deformation":[]
+    },
+
+    "81": {
+         "character":"率直",
+         "partOfSpeech":2,
+         "rome":"そっちょく",
+         "translate":"直率；坦率。",
+         "deformation":[]
+    },
+
+    "82": {
+         "character":"不思議",
+         "partOfSpeech":2,
+         "rome":"ふしぎ",
+         "translate":"怪，奇，奇怪，奇异；难以想象，不可思议。",
+         "deformation":[]
+    },
+
+    "83": {
+         "character":"特殊",
+         "partOfSpeech":2,
+         "rome":"とくしゅ",
+         "translate":"特殊，不一般，与众不同。",
+         "deformation":[]
+    },
+
+    "84": {
+         "character":"当然",
+         "partOfSpeech":2,
+         "rome":"とうぜん",
+         "translate":"【名・副・形容动词/ナ形容词】当然，应当；应该，理所当然。",
+         "deformation":[]
+    },
+
+    "85": {
+         "character":"無用",
+         "partOfSpeech":2,
+         "rome":"むよう",
+         "translate":"1.没有用处，无用，不起作用 。2.没必要，无需。3.没事，无事。4.不许，不得，不准，禁止。",
+         "deformation":[]
+    },
+
+    "86": {
+         "character":"間近",
+         "partOfSpeech":2,
+         "rome":"まぢか",
+         "translate":"临近，接近，跟前，眼前。",
+         "deformation":[]
+    },
+
+	"87": {
+         "character":"合理的",
+         "partOfSpeech":2,
+         "rome":"ごうりてき",
+         "translate":"1.合乎常理。2.合理的，有效的。",
+         "deformation":[]
+	},
+
+   "88": {
+         "character":"完全",
+         "partOfSpeech":2,
+         "rome":"かんぜん",
+         "translate":"完全；完整；完善，完美；圆满。",
+         "deformation":[]
+   },
+
+   "89": {
+         "character":"極まりない",
+         "partOfSpeech":1,
+         "rome":"きわまりない",
+         "translate":"再也没有～；非常…；极其～",
+         "deformation":[]
+   },
+
+   "90": {
+         "character":"地域的",
+         "partOfSpeech":2,
+         "rome":"ちいきてき",
+         "translate":"地区性的",
+         "deformation":[]
+   },
+
+   "91": {
+         "character":"爆発的",
+         "partOfSpeech":2,
+         "rome":"ばくはつてき",
+         "translate":"爆炸性的，惊人的。",
+         "deformation":[]
+   },
+
+   "92": {
+         "character":"有効",
+         "partOfSpeech":2,
+         "rome":"ゆうこう",
+         "translate":"有效，有效能；有效，在法律上有效力。",
+         "deformation":[]
+   },
+
+   "93": {
+         "character":"正確",
+         "partOfSpeech":2,
+         "rome":"せいかく",
+         "translate":"正确。准确。准。",
+         "deformation":[]
+   },
+
+   "94": {
+         "character":"永久的",
+         "partOfSpeech":2,
+         "rome":"えいきゅうてき",
+         "translate":"半永久性的",
+         "deformation":[]
+   },
+
+   "95": {
+         "character":"困難",
+         "partOfSpeech":2,
+         "rome":"こんなん",
+         "translate":"困难。",
+         "deformation":[]
+   },
+
+   "96": {
+         "character":"余儀ない",
+         "partOfSpeech":1,
+         "rome":"よぎない",
+         "translate":"不得已，无奈何，没办法。",
+         "deformation":[]
+   },
+
+   "97": {
+         "character":"基礎的",
+         "partOfSpeech":2,
+         "rome":"きそてき",
+         "translate":"基础的。",
+         "deformation":[]
+   },
+
+   "98": {
+         "character":"画期的",
+         "partOfSpeech":2,
+         "rome":"かっきてき",
+         "translate":"划期的，划时代的。出现划分时代性的新生事物。",
+         "deformation":[]
+   },
+
+   "99": {
+         "character":"堅苦しい",
+         "partOfSpeech":1,
+         "rome":"かたくるしい",
+         "translate":"严格，限制过严，没有通融余地，死板， 郑重其事，拘泥形式。",
+         "deformation":[]
+   }
+}

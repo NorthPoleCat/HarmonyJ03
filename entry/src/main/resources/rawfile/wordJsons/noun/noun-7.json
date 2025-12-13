@@ -1,0 +1,643 @@
+{
+   "0":{
+    	  "character":"バイオリン",
+        "partOfSpeech":0,
+        "translate":"【英】violin；小提琴。"
+   },
+
+   "1":{
+        "character":"習い事",
+        "partOfSpeech":0,
+        "rome":"ならいごと",
+        "translate":"要学习的技艺（武术等），（茶道、插花等技艺学过一遍后）经特别许可才能学习的项目。" 
+	},
+
+	"2":{
+        "character":"レッスン",
+        "partOfSpeech":0,
+        "translate":"【英】lesson ;课，功课，课业，课程。" 
+	},
+
+	"3":{
+        "character":"コンクール",
+        "partOfSpeech":0,
+        "translate":"【英】concours；竞赛会，会演，观摩演出，音乐、电影等艺术和体育的竞演、竞技会，在日本，也移用于物产和商品的竞评等级。" 
+	},
+
+	"4":{
+         "character":"ソリスト",
+         "partOfSpeech":0,
+         "translate":"独唱者，独奏者。"
+	},
+
+	"5":{
+         "character":"アルバム",
+         "partOfSpeech":0,
+         "translate":"【英】album；1.相片簿，照相簿，影集；纪念册。2.歌曲唱片集。专辑。"
+	},
+
+	"6":{
+         "character":"リリース",
+         "partOfSpeech":0,
+         "translate":"【英】release；发布，发行；释放。"
+	},
+
+	"7":{
+         "character":"ジャズ",
+         "partOfSpeech":0,
+         "translate":"【英】jazz ;爵士乐。"
+	},
+
+	"8":{
+         "character":"フランス",
+         "partOfSpeech":0,
+         "translate":"【英】France ;法国，法兰西共和国。"
+	},
+
+	"9":{
+         "character":"リーダー",
+         "partOfSpeech":0,
+         "translate":"1.【英】（reader） ;读本；课本。2.【英】（leader） ;指导者；干部；先驱。3.报纸等的社论。"
+	},
+
+   "10":{
+         "character":"シリーズ",
+         "partOfSpeech":0,
+         "translate":"【英】series ;连续，一套，丛书，辑录。"
+   },
+
+	"11":{
+         "character":"コラボレーション",
+         "partOfSpeech":0,
+         "translate":"【英】collaboration ;合作，共同打造，共同制作，协力合作。"
+	},
+
+	"12":{
+         "character":"リクエスト",
+         "partOfSpeech":0,
+         "translate":"【英】request；要求，希望；点播。"
+	},
+
+	"13":{
+         "character":"前売り",
+         "partOfSpeech":0,
+         "rome":"まえうり",
+         "translate":"预售；预先售票。"
+	},
+
+	"14":{
+         "character":"シルクロード",
+         "partOfSpeech":0,
+         "translate":"【英】silk road ；丝绸之路。"
+	},
+
+	"15":{
+         "character":"語り物",
+         "partOfSpeech":0,
+         "rome":"かたりもの",
+         "translate":"说唱的故事。"
+	},
+
+	"16":{
+         "character":"セッション",
+         "partOfSpeech":0,
+         "translate":"【英】session;1.会议等的一部分日程。2.人们聚集起来的演奏会。"
+	},
+
+	"17":{
+         "character":"欧米",
+         "partOfSpeech":0,
+         "rome":"おうべい",
+         "translate":"欧美。"
+	},
+
+	"18":{
+         "character":"クリスマス",
+         "partOfSpeech":0,
+         "translate":"【英】Christmas；圣诞节。"
+	},
+
+	"19":{
+         "character":"日頃",
+         "partOfSpeech":0,
+         "rome":"ひごろ",
+         "translate":"平时，素日，平常。"
+	},
+
+	"20":{
+         "character":"メンバー",
+         "partOfSpeech":0,
+         "translate":"【英】member；成员，分子。"
+	},
+
+	"21":{
+         "character":"インターハイ",
+         "partOfSpeech":0,
+         "translate":"高中校际比赛。"
+   },
+
+	"22":{
+         "character":"ブザービート",
+         "partOfSpeech":0,
+         "translate":"压哨球。"
+	},
+
+	"23":{
+         "character":"チームワーク",
+         "partOfSpeech":0,
+         "translate":"【英】teamwork；团队合作，配合，协作。"
+	},
+
+	"24":{
+         "character":"コロッケ",
+         "partOfSpeech":0,
+         "translate":"【法】croquette ;炸牛肉薯饼。肉末、蔬菜、鱼虾贝类等与土豆泥或白汁沙司搅拌，然后裹上面包粉油炸的菜肴。"
+	},
+
+	"25":{
+         "character":"献立",
+         "partOfSpeech":0,
+         "rome":"こんだて",
+         "translate":"1.筹备，准备。2.菜单。"
+	},
+
+	"26":{
+         "character":"一足",
+         "partOfSpeech":0,
+         "rome":"ひとあし",
+         "translate":"1.一步。2.一会儿。"
+   },
+
+	"27":{
+         "character":"一通り",
+         "partOfSpeech":0,
+         "rome":"ひととおり",
+         "translate":"1.大概，大略，粗略。2.普通，一般。3.一套，整套，全部。"
+   },
+
+	"28":{
+         "character":"塾",
+         "partOfSpeech":0,
+         "rome":"じゅく",
+         "translate":"1.塾，学校，学堂。私塾，私人学堂；补习班，教授技艺和学问的地方。2.大门两侧的房间。"
+	},
+
+	"29":{
+         "character":"満喫",
+         "partOfSpeech":0,
+         "rome":"まんきつ",
+         "translate":"1.饱尝，玩味，享受。2.吃足，饱尝。"
+	},
+
+	"30":{
+         "character":"トーナメント",
+         "partOfSpeech":0,
+         "translate":"【英】tournament；淘汰赛。"
+	},
+
+	"31":{
+         "character":"球児",
+         "partOfSpeech":0,
+         "rome":"きゅうじ",
+         "translate":"青少年球员。"
+	},
+
+	"32":{
+         "character":"ツアー",
+         "partOfSpeech":0,
+         "translate":"【英】tour;旅行，旅游，游览。"
+	},
+
+	"33":{
+         "character":"寄付",
+         "partOfSpeech":0,
+         "rome":"きふ",
+         "translate":"捐赠。捐助。"
+	},
+
+	"34":{
+         "character":"筋書き",
+         "partOfSpeech":0,
+         "rome":"すじがき",
+         "translate":"1.梗概，情节，概要。2.节目表。3.计划，预想。"
+	},
+
+	"35":{
+         "character":"情熱",
+         "partOfSpeech":0,
+         "rome":"じょうねつ",
+         "translate":"热情，激情。"
+	},
+
+	"36":{
+         "character":"想起",
+         "partOfSpeech":0,
+         "rome":"そうき",
+         "translate":"想起，回忆，追忆。"
+	},
+
+	"37":{
+         "character":"ラグビー",
+         "partOfSpeech":0,
+         "translate":"【英】rugby ;橄榄球。"
+	},
+
+	"38":{
+         "character":"一握り",
+         "partOfSpeech":0,
+         "rome":"ひとにぎり",
+         "translate":"1.一把；少量。2.一小撮，少数。"
+	},
+
+	"39":{
+         "character":"アマチュア",
+         "partOfSpeech":0,
+         "translate":"【英】amateur ;1.业余爱好者，业余艺术家，业余运动员。2.并非该行道专家的人，外行，门外汉。3.业余爱好者，外行。"
+	},
+
+	"40":{
+         "character":"アピール",
+         "partOfSpeech":0,
+         "translate":"【英】appeal；1.呼吁，控诉，告…书，诉诸社会舆论及人们的同情心，唤起舆论的运动。2.吸引，引起人们的兴趣。3.（有）魅力，打动人心。"
+	},
+
+	"41":{
+         "character":"掛け替え",
+         "partOfSpeech":0,
+         "rome":"かけがえ",
+         "translate":"代替的东西，替换的东西。"
+	},
+
+	"42":{
+         "character":"持ち味",
+         "partOfSpeech":0,
+         "rome":"もちあじ",
+         "translate":"1.原味，固有的味道。2.固有的特色，独特的风格。"
+	},
+
+	"43":{
+         "character":"折り紙",
+         "partOfSpeech":0,
+         "rome":"おりがみ",
+         "translate":"1.折纸手工，折纸游戏。2.证明书，保证书，社会上的定评。"
+	},
+
+	"44":{
+         "character":"ディフェンス ",
+         "partOfSpeech":0,
+         "translate":"【英】defence;防御。防守。"
+	},
+
+	"45":{
+         "character":"パフォーマンス",
+         "partOfSpeech":0,
+         "translate":"【英】performance；1.演出，演奏。2.（在街头巷尾进行的）即兴演出。3.行为表现。有意识地给群众留下印象的言行。4.性能，特性。用计算机进行处理的能力。"
+	},
+
+	"46":{
+         "character":"ゴール",
+         "partOfSpeech":0,
+         "translate":"【英】goal;终点；球门，球篮；目标。"
+	},
+
+	"47":{
+         "character":"ドイツ",
+         "partOfSpeech":0,
+         "translate":"【荷】Duitch;德意志，德国。"
+	},
+
+	"48":{
+         "character":"オファー",
+         "partOfSpeech":0,
+         "translate":"1.【英】offer;提供。（提案。）2.[贸易]报价。"
+	},
+
+	"49":{
+         "character":"プレー",
+         "partOfSpeech":0,
+         "translate":"【英】play;1.玩耍，游戏。2.比赛，技巧。3.表演技艺，演剧，戏剧。4.演奏。"
+	},
+
+	"50":{
+         "character":"サボーター",
+         "partOfSpeech":0,
+         "translate":"【英】supporter;1.护身，防护具。进行体育活动时，保护关节及要害之处用的橡胶制皮带或内衣。2.支持者，后援者，支撑物。特指球迷。"
+	},
+
+	"51":{
+         "character":"格上",
+         "partOfSpeech":0,
+         "rome":"かくうえ",
+         "translate":"等级·地位·力量等在上层（的人或事物）"
+	},
+
+	"52":{
+         "character":"一丸",
+         "partOfSpeech":0,
+         "rome":"いちがん",
+         "translate":"一团，一个整体，抱团。一块，集中在一起。"
+	},
+
+	"53":{
+         "character":"ワールドカップ",
+         "partOfSpeech":0,
+         "translate":"【英】World Cup；世界杯。世界杯比赛。足球、滑雪、排球、田径等运动项目的国际比赛。"
+	},
+
+	"54":{
+         "character":"ベスト",
+         "partOfSpeech":0,
+         "translate":"1.【英】vest ;马甲；背心。2.【英】best ;最好的；最优秀的；最上等的。"
+	},
+
+	"55":{
+         "character":"マグニチュード",
+         "partOfSpeech":0,
+         "translate":"【英】magnitude；震级，级。"
+	},
+
+	"56":{
+         "character":"御出で",
+         "partOfSpeech":0,
+         "rome":"おいで",
+         "translate":"(いる,おる的尊敬语)在;在家;(出る,来る,行く的尊敬语)去;往;出席;(おいでなさい,来い的尊敬语)来。"
+	},
+
+	"57":{
+         "character":"親馬鹿",
+         "partOfSpeech":0,
+         "rome":"おやばか",
+         "translate":"（过分溺爱子女的）糊涂父母，糊涂爹娘；痴爱子女。"
+	},
+
+	"58":{
+         "character":"レンタルビデオショップ",
+         "partOfSpeech":0,
+         "translate":"rental video shop 出租录像店。"
+	},
+
+	"59":{
+         "character":"実家",
+         "partOfSpeech":0,
+         "rome":"じっか",
+         "translate":"父母之家，老家；娘家；婆家。"
+	},
+
+	"60":{
+         "character":"余韻",
+         "partOfSpeech":0,
+         "rome":"よいん",
+         "translate":"1.余音。2.余味，余韵。"
+	},
+
+	"61":{
+         "character":"インタビュー",
+         "partOfSpeech":0,
+         "translate":"【英】 interview；采访，访问。"
+	},
+
+	"62":{
+         "character":"スポンサー",
+         "partOfSpeech":0,
+         "translate":"【英】sponsor；1.出资做广告者，广告主，节目提供者。2.资助者，赞助单位，财东。" 
+	},
+
+	"63":{
+         "character":"未曾有",
+         "partOfSpeech":0,
+         "rome":"みぞう",
+         "translate":"空前，未曾有过。"
+	},
+
+	"64":{
+         "character":"行方不明者",
+         "partOfSpeech":0,
+         "rome":"ゆくえふめいしゃ",
+         "translate":"失踪者"
+	},
+
+	"65":{
+         "character":"勢い",
+         "partOfSpeech":0,
+         "rome":"いきおい",
+         "translate":"【副词】1.势必；自然而然地，当然如此的。【名词】1.威势，权势；压制他人的气势。2.气焰；劲头，干劲；精力。3.势头；趋势；形势。4.势力；力量；伴随事物的运动而产生的力量。"
+	},
+
+	"66":{
+         "character":"直後",
+         "partOfSpeech":0,
+         "rome":"ちょくご",
+         "translate":"【名词・副词】1.刚……之后，……之后不久，紧跟着，紧接着。2.正后面。"
+	},
+
+	"67":{
+         "character":"目の当たり",
+         "partOfSpeech":0,
+         "rome":"まのあたり",
+         "translate":"1.眼前，亲眼。2.直接。"
+	},
+
+	"68":{
+         "character":"普段",
+         "partOfSpeech":0,
+         "rome":"ふだん",
+         "translate":"【名词・副词】平素，平时，平常，平日，日常。"
+	},
+
+	"69":{
+         "character":"テーブル",
+         "partOfSpeech":0,
+         "translate":"【英】table ;桌子，台子（桌），饭桌，餐桌（食桌）；表格，目录。"
+	},
+
+	"70":{
+         "character":"瓦礫",
+         "partOfSpeech":0,
+         "rome":"がれき",
+         "translate":"瓦砾。瓦和小石，尤指建筑物毁坏的残骸。"
+	},
+
+	"71":{
+         "character":"蛇口",
+         "partOfSpeech":0,
+         "rome":"じゃぐち",
+         "translate":"水龙头。"
+	},
+
+	"72":{
+         "character":"ペットボトル",
+         "partOfSpeech":0,
+         "translate":"【英】PET bottle；聚酯瓶，塑料瓶，涤纶。"
+	},
+
+	"73":{
+         "character":"本分",
+         "partOfSpeech":0,
+         "rome":"ほんぶん",
+         "translate":"本分，应尽的责任。"
+	},
+
+	"74":{
+         "character":"所以",
+         "partOfSpeech":0,
+         "rome":"ゆえん",
+         "translate":"原因，理由，来由。"
+	},
+
+	"75":{
+         "character":"惑星",
+         "partOfSpeech":0,
+         "rome":"わくせい",
+         "translate":"1.行星。2.前途不可限量的人。"
+	},
+
+	"76":{
+         "character":"匙",
+         "partOfSpeech":0,
+         "rome":"さじ",
+         "translate":"匙，匙子，小勺。"
+	},
+
+	"77":{
+         "character":"配慮",
+         "partOfSpeech":0,
+         "rome":"はいりょ",
+         "translate":"关怀，照顾，照料，关照。"
+	},
+
+	"78":{
+         "character":"通り道",
+         "partOfSpeech":0,
+         "rome":"とおりみち",
+         "translate":"通（行）路；通过的路。"
+	},
+
+	"79":{
+         "character":"反対",
+         "partOfSpeech":0,
+         "rome":"はんたい",
+         "translate":"反对；相反；反，倒，颠倒。"
+	},
+
+	"80":{
+         "character":"ハイブリッド",
+         "partOfSpeech":0,
+         "translate":"【英】hybrid ;混合物。"
+	},
+
+	"81":{
+         "character":"エンジン",
+         "partOfSpeech":0,
+         "translate":"【英】engine ;发动机，引擎。"
+	},
+
+	"82":{
+         "character":"ガソリン",
+         "partOfSpeech":0,
+         "translate":"【英】gasoline ;汽油。"
+	},
+
+	"83":{
+         "character":"パニック",
+         "partOfSpeech":0,
+         "translate":"【英】panic ;恐慌。"
+	},
+
+	"84":{
+         "character":"スマートグリッド",
+         "partOfSpeech":0,
+         "translate":"智能电网。"
+	},
+
+	"85":{
+         "character":"システム",
+         "partOfSpeech":0,
+         "translate":"【英】system;1.组织。2.体系。3.制度。"
+	},
+
+	"86":{
+         "character":"融通",
+         "partOfSpeech":0,
+         "rome":"ゆうずう",
+         "translate":"1.融通，顺利通过。2.通融。3.随机应变。"
+	},
+
+	"87":{
+         "character":"スマートメーター",
+         "partOfSpeech":0,
+         "translate":"智能电表"
+	},
+
+   "88":{
+         "character":"ネットワーク",
+         "partOfSpeech":0,
+         "translate":"【英】network ;广播网；电视网；网络；织网工艺；网状组织。"
+   },
+
+   "89":{
+         "character":"制御",
+         "partOfSpeech":0,
+         "rome":"せいぎょ",
+         "translate":"1.驾驭；支配，控制。2.控制，操纵，调节。"
+   },
+
+   "90":{
+         "character":"ゼロ",
+         "partOfSpeech":0,
+         "translate":"【英】zero ;零。"
+   },
+
+   "91":{
+         "character":"ピーク",
+         "partOfSpeech":0,
+         "translate":"【英】peak；1.山顶，山巅，顶峰。2.最高峰，最高潮。3.峰值，最大量。"
+   },
+
+   "92":{
+         "character":"パンク",
+         "partOfSpeech":0,
+         "translate":"【英】puncture ;1.放炮，刺破，扎破，破裂，爆胎。2.撑破，胀破。3.拥挤不堪，爆满。4.【英】punk ;破格摇摆乐，朋克。"
+   },
+
+   "93":{
+         "character":"コスト",
+         "partOfSpeech":0,
+         "translate":"【英】cost ;成本，生产费；物价。"
+   },
+
+   "94":{
+         "character":"インフラ",
+         "partOfSpeech":0,
+         "translate":"【英】infrastructure；（简称）公共基础设施。"
+   },
+
+   "95":{
+         "character":"プラント",
+         "partOfSpeech":0,
+         "translate":"【英】plant ;机械设备，工厂设备，成套设备。"
+   },
+
+   "96":{
+         "character":"シェア",
+         "partOfSpeech":0,
+         "translate":"【英】share；1.份额，市场占有率。共有，分享。"
+   },
+
+   "97":{
+         "character":"マイクロ",
+         "partOfSpeech":0,
+         "translate":"微，百万分之一。"
+   },
+
+   "98":{
+         "character":"メリット",
+         "partOfSpeech":0,
+         "translate":"【英】merit ；优点，好处，有利之点，价值。"
+   },
+
+   "99":{
+         "character":"コントロールパネル",
+         "partOfSpeech":0,
+         "translate":"【英】control panel ;控制面板。"
+   }
+}

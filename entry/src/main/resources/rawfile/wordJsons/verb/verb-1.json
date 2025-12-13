@@ -13,7 +13,7 @@
         "partOfSpeech": 3,
         "isAutoVerb": 1,
         "rome": "よる",
-        "translate": "1.靠近；挨近。2.（交易所）开盘。3.顺便去；顺路到。",
+        "translate": "1.靠近；挨近。2.（交易所）开盘。3.顺便去；顺路到。4.凭；靠。5.偏；倾向于。",
         "deformation": []
     },
     
@@ -112,7 +112,7 @@
          "partOfSpeech":3,
          "isAutoVerb":1,
          "rome":"つく",
-         "translate":"达到；运到；到达，抵达。",
+         "translate":"1.达到；运到；到达，抵达。2.就餐。",
          "deformation":[]
    },
 
@@ -548,11 +548,11 @@
    },
 
 	"61": {
-         "character":"咬む",
+         "character":"咬む・噛む",
          "partOfSpeech":3,
          "isAutoVerb":0,
          "rome":"かむ",
-         "translate":"咬。",
+         "translate":"咬；嚼，咀嚼；有关；咬合；击岸，拍岸；冲击（岩石）；冲刷；嚼。",
          "deformation":[]
    },
 

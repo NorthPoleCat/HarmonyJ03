@@ -1,0 +1,15 @@
+{
+    "Tips": [{
+    		"grammarName":"'でしたら'：'〜だったら'的礼貌表达方式。",
+    		"grammarNum":"Tip:63-03"
+			},"まだ：【副词】尚，还。"],
+    "translate": "武井：那个资料啊，说是明天才要，所以我还没做呢。",
+    "character": "武井：その資料でしたら，明日中ということでしたので，まだ…。",
+    "involvedGrammar": [{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"小句＋ので",
+        "grammarNum":"30-02"
+    }]
+}

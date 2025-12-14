@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "是单向的、送走了就完事大吉的极其简单的系统。", 
+	"character": "一方通行で，一度送ったら送ったきりという単純極まりないシステムだ。",
+    "involvedGrammar":[{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    },{
+        "grammarName":"〜きり・きりだ",
+        "grammarNum":"91-02"
+    },{
+        "grammarName":"二类形容词・名 ＋ 極まる・極まりない",
+        "grammarNum":"91-03"
+    }]
+}

@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "彻平：妈，你回来了。", 
+	"character": "徹平：お母さん，お帰りなさーい。",
+    "involvedGrammar":[{
+        "grammarName":"[动ます形去掉ます]＋なさい",
+        "grammarNum":"29-02"
+    }]
+}

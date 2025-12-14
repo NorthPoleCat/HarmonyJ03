@@ -1,0 +1,18 @@
+{
+	"Tips": [{
+    		"grammarName":"なぜ〜かというと〜からだ / なぜかというと〜からだ:陈述与某个事项相关的理由。",
+    		"grammarNum":"Tip:94-02"
+			},{
+    		"grammarName":"'～である'：'〜だ'的书面形式，更加正式。",
+    		"grammarNum":"Tip:62-04"
+			}], 
+	"translate": "这是为了在法律等国家重大问题上，能从两个不同角度双重把关。", 
+	"character": "なぜ二院制を取っているかというと，法律など国にとって大事な問題について，2つの視点でダブルチェックできるからである。",
+    "involvedGrammar":[{
+        "grammarName":"～にとって，～",
+        "grammarNum":"51-01"
+    },{
+        "grammarName":"〜に　ついて",
+        "grammarNum":"24-04"
+    }]
+}

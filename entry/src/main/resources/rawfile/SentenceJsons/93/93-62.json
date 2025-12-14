@@ -1,0 +1,12 @@
+{
+	"Tips": ["まるで：【副词】1.好像；宛如。2.[后接否定性词语]完全；全然。"], 
+	"translate": "就像是从土壤中得到了“元气”。", 
+	"character": "まるで土から「気」をもらっているようだ。",
+    "involvedGrammar":[{
+        "grammarName":"名[人]は　名[人]に　名[物]を　もらいます",
+        "grammarNum":"08-02"
+    },{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

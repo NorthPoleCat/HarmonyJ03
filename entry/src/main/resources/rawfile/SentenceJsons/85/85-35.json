@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "想必有人为此发出了惊呼吧。",
+    "character": "思わず驚きの声を上げてしまった人もいたのではないか。",
+    "involvedGrammar": [{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    },{
+        "grammarName":"～のではないか",
+        "grammarNum":"52-01"
+    }]
+}

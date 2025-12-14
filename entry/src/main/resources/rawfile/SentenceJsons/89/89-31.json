@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'AはBである'可以写成'BであるA'的形式。",
+    		"grammarNum":"Tip:64-03"
+			}], 
+	"translate": "日本作为岛国，古往今来一直置身于地震与海啸的淫威之下。", 
+	"character": "島国である日本は，昔から，地震と津波の被害を受けてきた。",
+    "involvedGrammar": [{
+        "grammarName":"动[て]　いきます・きました",
+        "grammarNum":"45-01"
+    }]
+}

@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"って：1.表示传闻。2.是'〜と','〜とは','〜という人は'等在会话中的缩略形式。",
+    		"grammarNum":"Tip:53-04"
+			}], 
+	"translate": "岩崎：就是说，在工厂里建造水坝那样的设施吗？", 
+	"character": "岩崎：ということは，工場内にダムのようなものを作るってことですか。",
+    "involvedGrammar":[{
+        "grammarName":"～というものは・～ということは",
+        "grammarNum":"49-01"
+    },{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

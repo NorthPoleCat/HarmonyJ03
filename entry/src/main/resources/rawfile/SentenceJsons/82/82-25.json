@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "前几天，下班以后，一位叫小张的同事约我和其他同事出去吃饭。",
+    "character": "この間，仕事の後，張さんという同僚が，わたしやほかの同僚を食事に誘ってくれました。",
+    "involvedGrammar": [{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    }]
+}

@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "尽管租借国有限，但据说有无熊猫，来动物园参观的人数有天壤之别。", 
+	"character": "借りる国は限られているが，パンダがいるか否かで，動物園の来園者数が極端に違ってくるらしい。",
+    "involvedGrammar":[{
+        "grammarName":"〜か否か",
+        "grammarNum":"102-01"
+    },{
+        "grammarName":"小句[简体] らしいです",
+        "grammarNum":"44-03"
+    }]
+}

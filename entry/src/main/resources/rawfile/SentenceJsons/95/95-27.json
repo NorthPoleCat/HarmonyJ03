@@ -1,0 +1,15 @@
+{
+	"Tips": ["しかし：然而,但是。"], 
+	"translate": "但是，近年来随着社会的变化，这样的想法也正在逐渐发生改变。", 
+	"character": "しかし，近年，社会の変化に伴い，このような考え方は変わりつつある。",
+    "involvedGrammar":[{
+        "grammarName":"〜に伴って・に伴い・に伴う",
+        "grammarNum":"67-04"
+    },{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    },{
+        "grammarName":"动[连用形]＋つつある",
+        "grammarNum":"67-02"
+    }]
+}

@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "正如俗话所说：“有备无患”。", 
+	"character": "「備えあれば憂いなし」という言葉もあるように。",
+    "involvedGrammar": [{
+        "grammarName":"小句ば，小句",
+        "grammarNum":"37-02"
+    },{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    }]
+}

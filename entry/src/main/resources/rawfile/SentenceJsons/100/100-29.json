@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "福山：告诉您说吧，我们是3小时之前放了冰。", 
+	"character": "福山：実は，3時間ほど前に氷を入れておいたんです。",
+    "involvedGrammar":[{
+        "grammarName":"动[て]　おきます",
+        "grammarNum":"34-02"
+    }]
+}

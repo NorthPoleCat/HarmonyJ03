@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "张：还没约好，近藤部长好像正在开会。",
+    "character": "張：いえ，まだです。近藤部長が会議中のようなので。",
+    "involvedGrammar": [{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    },{
+        "grammarName":"小句＋ので",
+        "grammarNum":"30-02"
+    }]
+}

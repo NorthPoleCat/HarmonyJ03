@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'动[连用形] ＋ っぱなし'表示:1.放任不管…，置之不理。2.一直，总是。。",
+    		"grammarNum":"Tip:100-03"
+			}], 
+	"translate": "福山：对。所以，把冰放到里面水分也不会残留。", 
+	"character": "福山：ええ。ですから，氷を入れっぱなしにしておいても，水分は残らないというわけです。",
+    "involvedGrammar":[{
+        "grammarName":"动[て]　おきます",
+        "grammarNum":"34-02"
+    },{
+        "grammarName":"〜わけだ",
+        "grammarNum":"72-03"
+    }]
+}

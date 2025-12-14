@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'～である'：'〜だ'的书面形式，更加正式。",
+    		"grammarNum":"Tip:62-04"
+			}], 
+	"translate": "法院的职责是解决纠纷、判定是否有罪。", 
+	"character": "争いごとを解決したり，罪のあるなしを判断したりするのが裁判所の仕事である。",
+    "involvedGrammar":[{
+        "grammarName":"〜たり　〜たり",
+        "grammarNum":"23-01"
+    }]
+}

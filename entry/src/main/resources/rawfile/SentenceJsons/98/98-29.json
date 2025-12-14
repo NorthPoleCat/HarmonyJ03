@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'決して〜ない'：对否定的强调，'绝对不是这样'，'绝对不能那样做'等意思。",
+    		"grammarNum":"Tip:63-05"
+			}], 
+	"translate": "为了不把周围的人置于险境，决不可掉以轻心。", 
+	"character": "周りの人を危険にさらさないために，決して注意を怠るべきではありません。",
+    "involvedGrammar":[{
+        "grammarName":"為に（ために）",
+        "grammarNum":"34-04"
+    },{
+        "grammarName":"〜べき・べきだ",
+        "grammarNum":"79-02"
+    }]
+}

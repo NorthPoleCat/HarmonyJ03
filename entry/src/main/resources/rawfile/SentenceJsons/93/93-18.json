@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "健太郎：对了，明天你们怎么打算的？", 
+	"character": "健太郎：そうそう，明日は？どうするつもり？",
+    "involvedGrammar":[{
+        "grammarName":"动词[基本形/ない形] つもりです",
+        "grammarNum":"32-01"
+    }]
+}

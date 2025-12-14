@@ -1,0 +1,18 @@
+{
+	"Tips": [{
+    		"grammarName":"'ございます'是'あります'的郑重说法，而'〜でございます'是'〜です'的郑重说法。",
+    		"grammarNum":"Tip:96-01"
+			}], 
+	"translate": "前田：很抱歉。关于这样的问题，恕难回答。", 
+	"character": "前田：申し訳ございません。そういった点につきましては，お答えしかねます。",
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"〜に　ついて",
+        "grammarNum":"24-04"
+    },{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    }]
+}

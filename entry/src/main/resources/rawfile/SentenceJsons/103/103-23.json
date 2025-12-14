@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "望儿：（眼圈里含着泪）再见！下次一定中国见！", 
+	"character": "望：（涙を浮かべながら）再见。下次一定中国见！",
+    "involvedGrammar":[{
+        "grammarName":"[动ます形去掉ます]＋ながら",
+        "grammarNum":"27-02"
+    }]
+}

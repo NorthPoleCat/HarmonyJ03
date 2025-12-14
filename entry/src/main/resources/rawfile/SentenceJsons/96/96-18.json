@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "星野：请进。", 
+	"character": "星野：お入りください。",
+    "involvedGrammar":[{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    }]
+}

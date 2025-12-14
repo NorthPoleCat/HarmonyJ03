@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'AはBである'可以写成'BであるA'的形式。",
+    		"grammarNum":"Tip:64-03"
+			}], 
+	"translate": "以结婚为分界线，女性的家务劳动时间是未婚时的两倍以上。", 
+	"character": "結婚を機に，女性の家事労働時間は未婚である場合の倍以上に増える。",
+    "involvedGrammar":[{
+        "grammarName":"名 ＋ を機に",
+        "grammarNum":"95-02"
+    }]
+}

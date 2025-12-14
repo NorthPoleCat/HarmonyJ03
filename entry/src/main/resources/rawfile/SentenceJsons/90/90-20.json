@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'～である'：'〜だ'的书面形式，更加正式。",
+    		"grammarNum":"Tip:62-04"
+			}], 
+	"translate": "日本雨量丰沛，一直被认为是一个水资源丰富的国家。", 
+	"character": "日本は水量が多く，従来から水資源に恵まれた国であると考えられてきた。",
+    "involvedGrammar": [{
+        "grammarName":"～といわれています・と考えられています",
+        "grammarNum":"51-02"
+    },{
+        "grammarName":"动[て]　いきます・きました",
+        "grammarNum":"45-01"
+    }]
+}

@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "近藤：光凭我一个人的意见恐怕定不下来，所以我无法马上答应您...",
+    "character": "近藤：わたしの一存では決めかねますので，ここではお約束できませんが…。",
+    "involvedGrammar": [{
+        "grammarName":"动[连用形] ＋ かねない・かねる 【N2拓展】",
+        "grammarNum":"74-06"
+    },{
+        "grammarName":"小句＋ので",
+        "grammarNum":"30-02"
+    }]
+}

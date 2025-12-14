@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"表示观点、立场的词组--としては。",
+    		"grammarNum":"Tip:51-01"
+			},{
+    		"grammarName":"'さながら'与'まるで'一样，表示比喻，意思是'正如...'。",
+    		"grammarNum":"Tip:97-01"
+			}], 
+	"translate": "在当时，就相当于现在的超高层建筑了吧？", 
+	"character": "当時としては，さながら現代の超高層ビルといったところだったのだろう。",
+    "involvedGrammar":[{
+        "grammarName":"〜といったところだ",
+        "grammarNum":"97-02"
+    }]
+}

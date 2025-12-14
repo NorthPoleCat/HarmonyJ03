@@ -1,0 +1,12 @@
+{
+    "Tips": ["そう:【副词】,那样，是，不错，那样地。"],
+    "translate": "于是，对方表现得突然疏远起来。",
+    "character": "そうしたら，先方は急によそよそしくなってしまったのです。",
+    "involvedGrammar": [{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    },{
+        "grammarName":"动[て]　しまいます",
+        "grammarNum":"33-02"
+    }]
+}

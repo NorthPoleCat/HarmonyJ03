@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'时间・金钱・工夫 をかける'表示花费。",
+    		"grammarNum":"Tip:78-02"
+			}], 
+	"translate": "慢说是种植蔬菜所花的工夫，就是早起也全然不觉其苦。", 
+	"character": "野菜作りにかける手間はおろか，早起きも全く苦にならない。",
+    "involvedGrammar":[{
+        "grammarName":"名 ＋ はおろか",
+        "grammarNum":"93-05"
+    }]
+}

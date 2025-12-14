@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "然而另一方面，现实是全球的地下水和水源都在不断遭受污染。", 
+	"character": "しかし，一方で世界中の地下水や水源が汚染され続けているという現実がある。",
+    "involvedGrammar":[{
+        "grammarName":"一方 【N2拓展】",
+        "grammarNum":"51-04"
+    },{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    }]
+}

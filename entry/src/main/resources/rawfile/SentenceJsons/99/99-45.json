@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "如上所述，LED可谓尽善尽美，但其最大的课题是生产成本。", 
+	"character": "このように，いいことずくめのLEDだが，最大の課題はコストだ。",
+    "involvedGrammar":[{
+        "grammarName":"名 ＋ ずくめ",
+        "grammarNum":"85-04"
+    }]
+}

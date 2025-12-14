@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "瑛士：哥，我知道。要能让妈妈高兴就好了！", 
+	"character": "瑛士：分かっているよ，お兄ちゃん。お母さん喜んでくれたらいいね。",
+    "involvedGrammar":[{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    },{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    }]
+}

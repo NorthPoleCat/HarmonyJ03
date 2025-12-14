@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'～である'：'〜だ'的书面形式，更加正式。",
+    		"grammarNum":"Tip:62-04"
+			}], 
+	"translate": "不断增长的人类为了确保粮食供给，保护水资源是当务之急。", 
+	"character": "増え続ける人類が食料を確保するためには，水資源の保護が急務である。",
+    "involvedGrammar":[{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    },{
+        "grammarName":"為に（ために）",
+        "grammarNum":"34-04"
+    }]
+}

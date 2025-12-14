@@ -1,0 +1,12 @@
+{
+    "Tips": [{
+    		"grammarName":"'何かと'均表示'想方设法'，'各方面'。",
+    		"grammarNum":"Tip:82-02"
+			}],
+    "translate": "他虽然年轻，但工作很能干，我一直仰仗于他。",
+    "character": "彼は若いけど，仕事ができて，わたしは何かと頼りにしています。",
+    "involvedGrammar": [{
+        "grammarName":"句けど　句",
+        "grammarNum":"22-02"
+    }]
+}

@@ -1,0 +1,9 @@
+{
+    "Tips": [],
+    "translate": "张：这我明白。您可以改天再答复。请您们一定考虑。",
+    "character": "張：承知しております。お返事は後日で結構です。ご検討いただければ…。",
+    "involvedGrammar": [{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

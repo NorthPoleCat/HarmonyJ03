@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "利用下一代输电网，按照电力需求自动调节发电量，就可以减少这样的浪费。", 
+	"character": "次世代送電網により電力需要に合わせて発電量を自動的に調節することで，このような無駄を省くことができる。",
+    "involvedGrammar":[{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    },{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

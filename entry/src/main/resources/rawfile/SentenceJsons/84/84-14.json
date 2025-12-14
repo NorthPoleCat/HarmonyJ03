@@ -1,0 +1,9 @@
+{
+    "Tips": ["また：又，再，还。"],
+    "translate": "张：我知道了。我再打打电话。",
+    "character": "張：分かりました。また電話してみます。",
+    "involvedGrammar": [{
+        "grammarName":"动[て]　みます",
+        "grammarNum":"34-03"
+    }]
+}

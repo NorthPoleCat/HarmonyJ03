@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "地铁、列车等交通工具坐不成。", 
+	"character": "地下鉄や電車などの交通機関を利用しようにもできない。",
+    "involvedGrammar":[{
+        "grammarName":"动[意志形] ＋ にも ＋ 动[ない形]",
+        "grammarNum":"91-01"
+    }]
+}

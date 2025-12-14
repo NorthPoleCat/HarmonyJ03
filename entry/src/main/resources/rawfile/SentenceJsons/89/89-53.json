@@ -1,0 +1,12 @@
+{
+    "Tips": [{
+            "grammarName":"～てある・～ている・～ておく",
+            "grammarNum":"Tip:57-01"
+            }], 
+	"translate": "记住地震发生时的行为准则", 
+	"character": "地震が起こった時の行動を身に付けておく。",
+    "involvedGrammar": [{
+        "grammarName":"动[て]　おきます",
+        "grammarNum":"34-02"
+    }]
+}

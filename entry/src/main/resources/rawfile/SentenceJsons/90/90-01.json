@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "健太郎：这样吧，我来洗，彻平你就帮着把盘子擦干吧。", 
+	"character": "健太郎：じゃあ，お父さんが洗うから，徹平は，皿拭いてくれるか。",
+    "involvedGrammar": [{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    }]
+}

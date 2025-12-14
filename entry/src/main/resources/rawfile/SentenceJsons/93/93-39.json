@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "我把位于住宅区的寒舍改造成了一个坐5个人就客满的小馆。", 
+	"character": "住宅街にある拙宅を改装した，5人で満席になるような小さな店です。",
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

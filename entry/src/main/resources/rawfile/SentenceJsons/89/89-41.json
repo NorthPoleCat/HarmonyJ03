@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "这或许是因为人们尽管明知海啸的可怕，仍然选择了依靠大海的恩泽谋生。", 
+	"character": "それは，津波の恐ろしさを承知しながらも，海の恵みによって生計を立てることを選んだからなのかもしれない。",
+    "involvedGrammar": [{
+        "grammarName":"动[连用形]・形容词＋ながら（も）",
+        "grammarNum":"70-01"
+    },{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    },{
+        "grammarName":"小句[简体]＋かもしれません",
+        "grammarNum":"26-03"
+    }]
+}

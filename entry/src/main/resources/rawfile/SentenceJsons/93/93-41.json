@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "但我很满足了。即便只有一个人来吃我手擀的荞麦面。", 
+	"character": "でも，わたしは満足です。たとえ1人だけでも，わたしが打ったそばを食ベに来てくれる人がいれば。",
+    "involvedGrammar":[{
+        "grammarName":"たとえ〜でも・ても〜",
+        "grammarNum":"93-02"
+    },{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    }]
+}

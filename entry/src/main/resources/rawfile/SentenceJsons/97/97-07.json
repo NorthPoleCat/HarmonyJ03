@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "光一：别闹！安静点儿！", 
+	"character": "光一：こらっ！静かにしなさい。",
+    "involvedGrammar":[{
+        "grammarName":"[动ます形去掉ます]＋なさい",
+        "grammarNum":"29-02"
+    }]
+}

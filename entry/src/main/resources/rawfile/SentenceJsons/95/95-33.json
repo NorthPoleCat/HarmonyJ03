@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'AはBである'可以写成'BであるA'的形式。",
+    		"grammarNum":"Tip:64-03"
+			}], 
+	"translate": "这一数字超过了妻子做专职主妇的825万户，并且今后可能继续增加。", 
+	"character": "この数字は妻が専業主婦である家庭の825万世帯を上回っており，今後も増加していくとみられている。",
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

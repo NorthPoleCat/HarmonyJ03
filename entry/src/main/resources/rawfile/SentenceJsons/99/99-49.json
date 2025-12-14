@@ -1,0 +1,12 @@
+{
+	"Tips": ["さらに：【副词】愈发。更加。"], 
+	"translate": "而且，只要想办法，例如并用太阳能电池等，降低成本是可以实现的。", 
+	"character": "さらに，太陽電池を併用するなど，工夫次第でコストの軽減は図れるはずだ。",
+    "involvedGrammar":[{
+        "grammarName":"～次第",
+        "grammarNum":"67-01"
+    },{
+        "grammarName":"小句[简体]　はずです",
+        "grammarNum":"42-03"
+    }]
+}

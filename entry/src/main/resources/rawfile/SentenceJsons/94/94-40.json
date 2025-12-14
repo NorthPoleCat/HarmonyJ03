@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "为使政治体现国民意志，国会议员从国民中选举产生。", 
+	"character": "国会議員は，国民の意思が政治に反映されるように，国民の中から選挙によって選ばれている。",
+    "involvedGrammar":[{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    },{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    }]
+}

@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "日本的双职工家庭逐年增加，到2007年已经达到1000万户。", 
+	"character": "日本の共働き世帯は年々増え続けており，2007年には1，000万世帯に達した。",
+    "involvedGrammar":[{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    },{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

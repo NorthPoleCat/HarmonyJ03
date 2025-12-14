@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "她对我说，在天南地北的交谈中，她开始对中国感兴趣了。", 
+	"character": "いろいろ話すうちに，彼女は中国のことに興味を持つようになったと言ってくれました。",
+    "involvedGrammar":[{
+        "grammarName":"～うちに・うちは 【N2拓展】",
+        "grammarNum":"52-02"
+    },{
+        "grammarName":"～ように",
+        "grammarNum":"38-02"
+    },{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    }]
+}

@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'たいした'直接修饰名词，表示事物的程度很高。",
+    		"grammarNum":"Tip:65-02"
+			}], 
+	"translate": "而应该用“不是什么了不起的好东西，请你们品尝。”等说法比较好。", 
+	"character": "「たいしたものではありませんが，お召し上がりください。」などと言ったほうがいいということでした。",
+    "involvedGrammar":[{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    },{
+        "grammarName":"尊他语->特殊尊他语",
+        "grammarNum":"47-01"
+    }]
+}

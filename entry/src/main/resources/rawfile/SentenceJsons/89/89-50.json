@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "常言道：天灾总是在人们淡忘时再次发生。天灾是无法预防的。", 
+	"character": "「天災は忘れたころにやってくる」という言葉がある。天災ばかりは防ぎようがない。",
+    "involvedGrammar": [{
+        "grammarName":"名 ＋ ばかりは",
+        "grammarNum":"89-01"
+    },{
+        "grammarName":"〜(よ)うがない",
+        "grammarNum":"89-02"
+    }]
+}

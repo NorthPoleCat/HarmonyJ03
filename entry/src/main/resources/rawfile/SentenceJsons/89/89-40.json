@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "尽管不断遭受海啸引发的灾难，这一地区的人们仍然一代一代在沿岸地带生活下来。", 
+	"character": "繰り返し津波による被害を受けてきたにも関わらず，この地域の人々は沿岸部で生活を営んできた。",
+    "involvedGrammar": [{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    },{
+        "grammarName":"～に関わる",
+        "grammarNum":"68-02"
+    },{
+        "grammarName":"动[て]　いきます・きました",
+        "grammarNum":"45-01"
+    }]
+}

@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "光一：那不是因为我的投篮！那是你把球传给我的功劳嘛。",
+    "character": "光一：シュートのおかげじゃないよ。あれは，ボールをパスしてくれたおまえのおかげ。",
+    "involvedGrammar": [{
+        "grammarName":"～おかげ",
+        "grammarNum":"60-02"
+    },{
+        "grammarName":"动[て] くれます",
+        "grammarNum":"28-01"
+    }]
+}

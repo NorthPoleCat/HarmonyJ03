@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "为养活持续增长的世界人口，确保粮食供给是个重大课题。", 
+	"character": "増え続ける世界人口を養うには食料の確保が大きな課題だ。",
+    "involvedGrammar":[{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    }]
+}

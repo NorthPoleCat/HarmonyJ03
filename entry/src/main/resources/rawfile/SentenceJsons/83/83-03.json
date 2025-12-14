@@ -1,0 +1,9 @@
+{
+    "Tips": [],
+    "translate": "秀丽：回来啦。饭做好了。",
+    "character": "秀麗：お帰りなさい。ご飯できてるけど…。",
+    "involvedGrammar": [{
+        "grammarName":"[动ます形去掉ます]＋なさい",
+        "grammarNum":"29-02"
+    }]
+}

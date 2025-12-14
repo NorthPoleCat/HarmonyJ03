@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "现在，LED已经广泛应用于上述各种场合，但在80年代却只有红色和黄绿色两种。", 
+	"character": "現在では，このようにさまざまな場所で実用化されているLEDだが，1980年代には赤色と黄緑色のものしかなかった。",
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    },{
+        "grammarName":"名　しか＋否定形式",
+        "grammarNum":"35-04"
+    }]
+}

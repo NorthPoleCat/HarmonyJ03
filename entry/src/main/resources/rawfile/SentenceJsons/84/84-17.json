@@ -1,0 +1,9 @@
+{
+    "Tips": [],
+    "translate": "张：说好明天下午2点去拜访。",
+    "character": "張：はい。明日の14時に伺うことになりました。",
+    "involvedGrammar": [{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

@@ -1,0 +1,15 @@
+{
+    "Tips": [{
+    		"grammarName":"って：1.表示传闻。2.是'〜と','〜とは','〜という人は'等在会话中的缩略形式。",
+    		"grammarNum":"Tip:53-04"
+			}],
+    "translate": "秀丽：不，那倒不是，不过，也不知望想不想学。",
+    "character": "秀麗：ううん。そんなことないけど。でも，望がやりたいって言うかなあ。",
+    "involvedGrammar": [{
+        "grammarName":"句けど　句",
+        "grammarNum":"22-02"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

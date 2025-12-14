@@ -1,0 +1,12 @@
+{
+    "Tips": [],
+    "translate": "张：知道了，您就放心吧。",
+    "character": "張：承知しました。お任せください。",
+    "involvedGrammar": [{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    }]
+}

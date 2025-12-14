@@ -1,0 +1,12 @@
+{
+	"Tips": ["べちゃっと：【副词】软塌塌。"], 
+	"translate": "高岛：这么一来，烧烤章鱼丸就不会有那种软塌塌的感觉了。", 
+	"character": "高島：ということは，あの，べちゃっとした感じがなくなるわけですね。",
+    "involvedGrammar":[{
+        "grammarName":"～というものは・～ということは",
+        "grammarNum":"49-01"
+    },{
+        "grammarName":"〜わけだ",
+        "grammarNum":"72-03"
+    }]
+}

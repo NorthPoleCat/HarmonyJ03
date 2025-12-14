@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "秀丽：是吗？期待已久的地方却去不成，真是抱歉。", 
+	"character": "秀麗：そうだったの。楽しみにしていたのに，ごめんね。",
+    "involvedGrammar":[{
+        "grammarName":"小句[简体]のに，小句",
+        "grammarNum":"42-02"
+    }]
+}

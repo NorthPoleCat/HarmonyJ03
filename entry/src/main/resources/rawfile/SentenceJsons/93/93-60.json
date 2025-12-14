@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "我们是三年前离开东京来到这里租赁农田开始种菜的。", 
+	"character": "3年前に東京から移り住んで，畑を借りて野菜を作り始めた。",
+    "involvedGrammar":[{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    }]
+}

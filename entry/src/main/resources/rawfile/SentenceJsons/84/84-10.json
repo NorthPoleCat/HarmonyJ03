@@ -1,0 +1,9 @@
+{
+    "Tips": [],
+    "translate": "武井：5份是吧？我明白了。",
+    "character": "武井：5部ですね。承知しました。",
+    "involvedGrammar": [{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    }]
+}

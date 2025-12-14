@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'一口に〜といっても，〜'表示提到的词语所表达的含义深而广。",
+    		"grammarNum":"Tip:98-02"
+			},{
+    		"grammarName":"'〜ほど・くらい〜はない'表示'没有比...更...了'。",
+    		"grammarNum":"Tip:102-03"
+			}], 
+	"translate": "不过，虽说都叫饲养，但没有比熊猫更费事的动物了。", 
+	"character": "ただし，一口に飼育といっても，パンダほど手間のかかる動物はないようだ。",
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

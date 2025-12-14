@@ -1,0 +1,15 @@
+{
+    "Tips": [],
+    "translate": "张：哟，部长有会来着吧？不好意思，近藤部长说只有那个时间有空，所以...。",
+    "character": "張：あっ，部長は会議でしたね。すみません。近藤部長，その時間しか空いていないということでしたので…。",
+    "involvedGrammar": [{
+        "grammarName":"名　しか＋否定形式",
+        "grammarNum":"35-04"
+    },{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    },{
+        "grammarName":"小句＋ので",
+        "grammarNum":"30-02"
+    }]
+}

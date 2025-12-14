@@ -1,0 +1,12 @@
+{
+	"Tips": [], 
+	"translate": "由于人口增长、工业化以及物质生活的提高等因素，全球的水需求量在持续增加。", 
+	"character": "人口の増加，工業化，生活の物質的な向上などによって，世界の水需要は拡大し続けている。",
+    "involvedGrammar":[{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    },{
+        "grammarName":"修饰动词的动词",
+        "grammarNum":"40-03"
+    }]
+}

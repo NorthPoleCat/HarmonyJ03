@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'所以':表示理由。'...的原因'。",
+    		"grammarNum":"Tip:90-01"
+			}], 
+	"translate": "这就是水资源危机被认为直接关系着世界粮食危机的原因。", 
+	"character": "水の危機が世界的な食料危機に直結しているといわれる所以だ。",
+    "involvedGrammar":[{
+        "grammarName":"～といわれています・と考えられています",
+        "grammarNum":"51-02"
+    }]
+}

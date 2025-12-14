@@ -1,0 +1,9 @@
+{
+	"Tips": ["ところで：转换话题时使用。"], 
+	"translate": "您听说过“工厂化蔬菜”找个词吗？", 
+	"character": "ところで，「工場野菜」という言葉を聞いたことがあるだろうか。",
+    "involvedGrammar":[{
+        "grammarName":"名＋という＋名",
+        "grammarNum":"29-05"
+    }]
+}

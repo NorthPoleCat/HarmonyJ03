@@ -1,0 +1,9 @@
+{
+	"Tips": [], 
+	"translate": "森母：哪里，我还可以再走一走的。", 
+	"character": "森の母：あら，わたしはまだまだ歩けそうよ。",
+    "involvedGrammar":[{
+        "grammarName":"～そうです",
+        "grammarNum":"32-03"
+    }]
+}

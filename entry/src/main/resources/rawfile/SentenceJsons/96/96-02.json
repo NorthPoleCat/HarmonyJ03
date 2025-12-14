@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "徐：我姓徐，看到贵社主页上的招聘启事，我打电话是想询问一些情况。", 
+	"character": "徐：私，徐と申しますが，御社のホームページで求人案内を見て，お伺いしたいことがあり，お電話いたしました。",
+    "involvedGrammar":[{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'ございます'是'あります'的郑重说法，而'〜でございます'是'〜です'的郑重说法。",
+    		"grammarNum":"Tip:96-01"
+			}], 
+	"translate": "前田：哪里。有什么不明白的地方，欢迎随时来问。", 
+	"character": "前田：いいえ。ご不明な点がございましたら，いつでもお問い合わせください。",
+    "involvedGrammar":[{
+        "grammarName":"小句たら，小句",
+        "grammarNum":"35-01"
+    },{
+        "grammarName":"尊他语->お・ご～ください",
+        "grammarNum":"47-01"
+    }]
+}

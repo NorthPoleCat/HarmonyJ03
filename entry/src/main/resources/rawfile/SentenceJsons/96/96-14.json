@@ -1,0 +1,15 @@
+{
+	"Tips": [], 
+	"translate": "徐：好的。最后再问一下，请问可否对工作岗位等提出愿望？", 
+	"character": "徐：はい。それと，最後にもう1つお伺いしたいのですが，勤務先などの希望は出せますか。",
+    "involvedGrammar":[{
+        "grammarName":"自谦语->お・ご～します",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"自谦语->特殊自谦语",
+        "grammarNum":"48-01"
+    },{
+        "grammarName":"名　を　[动ます形去掉ます]たいです",
+        "grammarNum":"17-02"
+    }]
+}

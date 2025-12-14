@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"'ございます'是'あります'的郑重说法，而'〜でございます'是'〜です'的郑重说法。",
+    		"grammarNum":"Tip:96-01"
+			}], 
+	"translate": "前田：谢谢！请问您想了解什么？", 
+	"character": "前田：ありがとうございます。どのようなご質問でしょうか。",
+    "involvedGrammar":[{
+        "grammarName":"～ようです",
+        "grammarNum":"44-01"
+    }]
+}

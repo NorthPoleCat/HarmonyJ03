@@ -1,0 +1,15 @@
+{
+	"Tips": [{
+    		"grammarName":"'〜と'有表示假定的意思。",
+    		"grammarNum":"Tip:53-03"
+			}], 
+	"translate": "仔细观察，可以发现显示部分分为7条短线，每个数字由这些短线的组合显示出来。", 
+	"character": "よく見てみると，表示される部分は7つに分かれていて，1つ1つの数字はその組み合わせによって表示されている。",
+    "involvedGrammar":[{
+        "grammarName":"动[て]　みます",
+        "grammarNum":"34-03"
+    },{
+        "grammarName":"〜に　よって",
+        "grammarNum":"23-03"
+    }]
+}

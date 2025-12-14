@@ -1,0 +1,9 @@
+{
+    "Tips": [],
+    "translate": "张：那能不能请贵公司代理我们这款产品呢？",
+    "character": "張：御社で扱っていただけないでしょうか。",
+    "involvedGrammar": [{
+        "grammarName":"自谦语->动[て]いただけますか",
+        "grammarNum":"48-01"
+    }]
+}

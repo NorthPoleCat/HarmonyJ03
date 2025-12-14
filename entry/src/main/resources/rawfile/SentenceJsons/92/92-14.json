@@ -1,0 +1,12 @@
+{
+	"Tips": [{
+    		"grammarName":"って：1.表示传闻。2.是'〜と','〜とは','〜という人は'等在会话中的缩略形式。",
+    		"grammarNum":"Tip:53-04"
+			}], 
+	"translate": "西乡：哦！原来这样能减轻环境负荷的呀！", 
+	"character": "西郷：へえ，環境負荷の低減が図れるってわけか。",
+    "involvedGrammar":[{
+        "grammarName":"〜わけだ",
+        "grammarNum":"72-03"
+    }]
+}

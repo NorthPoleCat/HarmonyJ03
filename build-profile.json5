@@ -5,13 +5,13 @@
         "name": "default",
         "type": "HarmonyOS",
         "material": {
-          "storeFile": "/Users/xunliu/KeyStore.p12",
-          "storePassword": "00000018AC111CA24EB2FF0E05A9032B4D5BCBDF53221F9647CC2E831019F3DE0165D9F3C370AC43",
+          "certpath": "/Users/xunliu/Downloads/Release_Cert.cer",
           "keyAlias": "developer_liuxun_japanese",
-          "keyPassword": "0000001830D0F8F1BAD84BAC91A29F7ACAE26D2542654874D018B6AC910D0A34D804CF26C9450FA0",
-          "signAlg": "SHA256withECDSA",
+          "keyPassword": "00000018751E7AA97DA7CA16CC2930B0F73B86D5856AB676F12EDEF05A381152AF2E92DA4C90B23B",
           "profile": "/Users/xunliu/Downloads/Japanese03ProfileRelease.p7b",
-          "certpath": "/Users/xunliu/Downloads/Release_Cert.cer"
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/xunliu/KeyStore.p12",
+          "storePassword": "00000018D8C0C8E6009942A9CAB42FAB45D17D5B9B1D3E5D67D213DA1C393D82B5BBF45B1E44BD61"
         }
       }
     ],

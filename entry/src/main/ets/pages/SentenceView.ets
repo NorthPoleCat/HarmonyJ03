@@ -37,7 +37,7 @@ struct SentenceView {
       Divider()
         .padding({bottom: 8})
 
-      if (this.senModel.Tips.length > 0) {
+      if (this.senModel.Tips && this.senModel.Tips.length > 0) {
         Text('词组')
           .fontColor($r('app.color.J01_theme'))
           .padding({left: 16, bottom: 8})
@@ -60,7 +60,7 @@ struct SentenceView {
         })
       }
 
-      if (this.senModel.involvedGrammar.length > 0) {
+      if (this.senModel.involvedGrammar && this.senModel.involvedGrammar.length > 0) {
         Text('语法')
           .fontColor($r('app.color.J01_theme'))
           .padding({left: 16, bottom: 16})

@@ -27,6 +27,7 @@ div {
 
 ruby {
     font-size: 2.5rem;
+    line-height: 2.2;
 }
 
 rt {
@@ -41,7 +42,7 @@ rt {
 p {
     font-size: 2.5rem;
 /*    font-family: "Heiti SC";*/
-    line-height: 3.5rem;
+    line-height: 2.2;
     font-weight:400;
     padding-left: .5em;
     padding-right: .5em;
